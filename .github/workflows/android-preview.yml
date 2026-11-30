@@ -1,5 +1,9 @@
 name: Android free preview build
 on:
+  push:
+    paths:
+      - "mobile/**"
+      - ".github/workflows/android-preview.yml"
   workflow_dispatch:
 permissions:
   contents: read
