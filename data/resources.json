@@ -617,5 +617,3303 @@
       "networking",
       "security"
     ]
+  },
+  {
+    "id": "ai-source-001",
+    "name": "Anthropic",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://anthropic.com/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Anthropic site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-002",
+    "name": "DeepMind",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://deepmind.google/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official DeepMind site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-003",
+    "name": "Meta AI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://ai.meta.com/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Meta AI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-004",
+    "name": "Microsoft AI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://microsoft.com/ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Microsoft AI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-005",
+    "name": "NVIDIA AI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://nvidia.com/en-us/ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official NVIDIA AI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-006",
+    "name": "Cohere",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://cohere.com/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Cohere site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-007",
+    "name": "Mistral AI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://mistral.ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Mistral AI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-008",
+    "name": "Stability AI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://stability.ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Stability AI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-009",
+    "name": "ElevenLabs",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://elevenlabs.io/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official ElevenLabs site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-010",
+    "name": "Perplexity",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://perplexity.ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Perplexity site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-011",
+    "name": "Replicate",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://replicate.com/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Replicate site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-012",
+    "name": "Together AI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://together.ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Together AI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-013",
+    "name": "Groq",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://groq.com/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Groq site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-014",
+    "name": "Weights & Biases",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://wandb.ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Weights & Biases site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-015",
+    "name": "LangChain",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://langchain.com/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official LangChain site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-016",
+    "name": "LlamaIndex",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://llamaindex.ai/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official LlamaIndex site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-017",
+    "name": "Pinecone",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://pinecone.io/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Pinecone site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-018",
+    "name": "Weaviate",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://weaviate.io/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Weaviate site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-019",
+    "name": "Milvus",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://milvus.io/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Milvus site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "ai-source-020",
+    "name": "Kaggle",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website",
+    "url": "https://kaggle.com/",
+    "description": "AI research, models, datasets, developer tools and applied machine learning.",
+    "uses": "Use the official Kaggle site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-001",
+    "name": "ABB",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://global.abb/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official ABB site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-002",
+    "name": "Schneider Electric",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://se.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Schneider Electric site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-003",
+    "name": "Rockwell Automation",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://rockwellautomation.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Rockwell Automation site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-004",
+    "name": "Honeywell",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://honeywell.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Honeywell site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-005",
+    "name": "Emerson",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://emerson.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Emerson site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-006",
+    "name": "Mitsubishi Electric",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://mitsubishielectric.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Mitsubishi Electric site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-007",
+    "name": "Omron",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://omron.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Omron site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-008",
+    "name": "Bosch Rexroth",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://boschrexroth.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Bosch Rexroth site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-009",
+    "name": "FANUC",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://fanuc.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official FANUC site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-010",
+    "name": "KUKA",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://kuka.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official KUKA site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-011",
+    "name": "Dassault Systemes",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://3ds.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Dassault Systemes site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-012",
+    "name": "PTC",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://ptc.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official PTC site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-013",
+    "name": "AVEVA",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://aveva.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official AVEVA site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-014",
+    "name": "Inductive Automation",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://inductiveautomation.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Inductive Automation site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-015",
+    "name": "Cognite",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://cognite.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Cognite site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-016",
+    "name": "IFS",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://ifs.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official IFS site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-017",
+    "name": "Infor",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://infor.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Infor site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-018",
+    "name": "Oracle NetSuite",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://netsuite.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Oracle NetSuite site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-019",
+    "name": "Odoo",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://odoo.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Odoo site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "industry-source-020",
+    "name": "Epicor",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Official website",
+    "url": "https://epicor.com/",
+    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
+    "uses": "Use the official Epicor site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-001",
+    "name": "Hitachi Energy",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://hitachienergy.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Hitachi Energy site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-002",
+    "name": "GE Vernova",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://gevernova.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official GE Vernova site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-003",
+    "name": "Eaton",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://eaton.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Eaton site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-004",
+    "name": "Legrand",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://legrand.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Legrand site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-005",
+    "name": "Schweitzer Engineering Labs",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://selinc.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Schweitzer Engineering Labs site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-006",
+    "name": "DIgSILENT",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://digsilent.de/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official DIgSILENT site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-007",
+    "name": "PowerWorld",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://powerworld.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official PowerWorld site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-008",
+    "name": "PSCAD",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://pscad.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official PSCAD site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-009",
+    "name": "MathWorks",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://mathworks.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official MathWorks site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-010",
+    "name": "Energy Exemplar",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://energyexemplar.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Energy Exemplar site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-011",
+    "name": "OpenDSS",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://opendss.epri.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official OpenDSS site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-012",
+    "name": "EPRI",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://epri.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official EPRI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-013",
+    "name": "CIGRE",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://cigre.org/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official CIGRE site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-014",
+    "name": "NEMA",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://nema.org/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official NEMA site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-015",
+    "name": "UL Solutions",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://ul.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official UL Solutions site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-016",
+    "name": "T&D World",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://tdworld.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official T&D World site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-017",
+    "name": "Electrical4U",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://electrical4u.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Electrical4U site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-018",
+    "name": "All About Circuits",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://allaboutcircuits.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official All About Circuits site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-019",
+    "name": "Electronics Tutorials",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://electronics-tutorials.ws/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Electronics Tutorials site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "electrical-source-020",
+    "name": "Fluke",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Official website",
+    "url": "https://fluke.com/",
+    "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
+    "uses": "Use the official Fluke site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-001",
+    "name": "International Hydropower Association",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://hydropower.org/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official International Hydropower Association site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-002",
+    "name": "Andritz Hydro",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://andritz.com/hydro/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official Andritz Hydro site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-003",
+    "name": "Voith Hydro",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://voith.com/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official Voith Hydro site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-004",
+    "name": "Gilkes",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://gilkes.com/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official Gilkes site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-005",
+    "name": "WWS Wasserkraft",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://wws-wasserkraft.at/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official WWS Wasserkraft site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-006",
+    "name": "Hydro Review",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://hydroreview.com/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official Hydro Review site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-007",
+    "name": "HydroWorld",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://hydroworld.com/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official HydroWorld site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-008",
+    "name": "US Bureau of Reclamation",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://usbr.gov/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official US Bureau of Reclamation site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-009",
+    "name": "USACE",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://usace.army.mil/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official USACE site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-010",
+    "name": "ICOLD",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://icold-cigb.org/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official ICOLD site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-011",
+    "name": "World Bank Energy",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://worldbank.org/en/topic/energy/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official World Bank Energy site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-012",
+    "name": "Hydropower Sustainability Alliance",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://hs-alliance.org/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official Hydropower Sustainability Alliance site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-013",
+    "name": "ESHA",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://esha.be/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official ESHA site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-014",
+    "name": "Nepal Electricity Authority",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://nea.org.np/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official Nepal Electricity Authority site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-015",
+    "name": "IRENA",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://irena.org/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official IRENA site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-016",
+    "name": "National Hydropower Association",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://hydro.org/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official National Hydropower Association site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-017",
+    "name": "NREL",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://nrel.gov/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official NREL site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-018",
+    "name": "Energy Institute",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://energyinst.org/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official Energy Institute site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "hydropower-source-019",
+    "name": "International Energy Agency",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website",
+    "url": "https://iea.org/",
+    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
+    "uses": "Use the official International Energy Agency site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-001",
+    "name": "Autodesk",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://autodesk.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Autodesk site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-002",
+    "name": "SolidWorks",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://solidworks.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official SolidWorks site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-003",
+    "name": "Siemens NX",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://plm.sw.siemens.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Siemens NX site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-004",
+    "name": "Ansys",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://ansys.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Ansys site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-005",
+    "name": "COMSOL",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://comsol.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official COMSOL site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-006",
+    "name": "Altair",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://altair.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Altair site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-007",
+    "name": "Hexagon",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://hexagon.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Hexagon site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-008",
+    "name": "Onshape",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://onshape.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Onshape site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-009",
+    "name": "FreeCAD",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://freecad.org/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official FreeCAD site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-010",
+    "name": "GrabCAD",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://grabcad.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official GrabCAD site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-011",
+    "name": "McMaster-Carr",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://mcmaster.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official McMaster-Carr site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-012",
+    "name": "Misumi",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://misumi-ec.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Misumi site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-013",
+    "name": "ASME",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://asme.org/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official ASME site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-014",
+    "name": "SAE International",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://sae.org/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official SAE International site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-015",
+    "name": "TWI",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://twi-global.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official TWI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-016",
+    "name": "SME",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://sme.org/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official SME site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-017",
+    "name": "NIST Manufacturing",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://nist.gov/programs-projects/manufacturing/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official NIST Manufacturing site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-018",
+    "name": "Machinery's Handbook",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://industrialpress.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Machinery's Handbook site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "mechanical-source-019",
+    "name": "Engineering.com",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Official website",
+    "url": "https://engineering.com/",
+    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
+    "uses": "Use the official Engineering.com site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-001",
+    "name": "Autodesk Construction Cloud",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://construction.autodesk.com/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official Autodesk Construction Cloud site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-002",
+    "name": "Bentley Systems",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://bentley.com/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official Bentley Systems site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-003",
+    "name": "Trimble",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://trimble.com/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official Trimble site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-004",
+    "name": "Tekla",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://tekla.com/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official Tekla site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-005",
+    "name": "CSI ETABS",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://csiamerica.com/products/etabs/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official CSI ETABS site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-006",
+    "name": "CSI SAP2000",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://csiamerica.com/products/sap2000/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official CSI SAP2000 site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-007",
+    "name": "CSI SAFE",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://csiamerica.com/products/safe/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official CSI SAFE site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-008",
+    "name": "Civil 3D",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://autodesk.com/products/civil-3d/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official Civil 3D site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-009",
+    "name": "OpenRoads",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://bentley.com/software/openroads/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official OpenRoads site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-010",
+    "name": "PLAXIS",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://bentley.com/software/plaxis/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official PLAXIS site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-011",
+    "name": "GeoStudio",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://seequent.com/products-solutions/geostudio/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official GeoStudio site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-012",
+    "name": "USGS",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://usgs.gov/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official USGS site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-013",
+    "name": "FHWA",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://fhwa.dot.gov/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official FHWA site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-014",
+    "name": "AASHTO",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://transportation.org/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official AASHTO site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-015",
+    "name": "ACI",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://concrete.org/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official ACI site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-016",
+    "name": "ICC",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://iccsafe.org/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official ICC site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-017",
+    "name": "ICE",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://ice.org.uk/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official ICE site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-018",
+    "name": "ASCE Library",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://ascelibrary.org/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official ASCE Library site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-019",
+    "name": "ENR",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://enr.com/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official ENR site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "civil-source-020",
+    "name": "The Concrete Centre",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website",
+    "url": "https://concretecentre.com/",
+    "description": "Civil infrastructure, structural design, geotechnical engineering and construction technology.",
+    "uses": "Use the official The Concrete Centre site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-001",
+    "name": "Texas Instruments",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://ti.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Texas Instruments site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-002",
+    "name": "Analog Devices",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://analog.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Analog Devices site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-003",
+    "name": "NXP Semiconductors",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://nxp.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official NXP Semiconductors site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-004",
+    "name": "STMicroelectronics",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://st.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official STMicroelectronics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-005",
+    "name": "Microchip Technology",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://microchip.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Microchip Technology site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-006",
+    "name": "Infineon",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://infineon.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Infineon site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-007",
+    "name": "Renesas",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://renesas.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Renesas site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-008",
+    "name": "onsemi",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://onsemi.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official onsemi site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-009",
+    "name": "Arm",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://arm.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Arm site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-010",
+    "name": "Raspberry Pi",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://raspberrypi.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Raspberry Pi site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-011",
+    "name": "Arduino",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://arduino.cc/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Arduino site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-012",
+    "name": "KiCad",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://kicad.org/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official KiCad site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-013",
+    "name": "Altium",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://altium.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Altium site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-014",
+    "name": "Cadence",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://cadence.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Cadence site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-015",
+    "name": "Synopsys",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://synopsys.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Synopsys site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-016",
+    "name": "SiFive",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://sifive.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official SiFive site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-017",
+    "name": "RISC-V International",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://riscv.org/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official RISC-V International site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-018",
+    "name": "SparkFun",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://sparkfun.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official SparkFun site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-019",
+    "name": "Adafruit",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://adafruit.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official Adafruit site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "electronics-source-020",
+    "name": "DigiKey",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website",
+    "url": "https://digikey.com/",
+    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
+    "uses": "Use the official DigiKey site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-001",
+    "name": "Boston Dynamics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://bostondynamics.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Boston Dynamics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-002",
+    "name": "ABB Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://new.abb.com/products/robotics/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official ABB Robotics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-003",
+    "name": "Universal Robots",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://universal-robots.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Universal Robots site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-004",
+    "name": "FANUC Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://fanucamerica.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official FANUC Robotics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-005",
+    "name": "Yaskawa",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://yaskawa.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Yaskawa site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-006",
+    "name": "Intrinsic",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://intrinsic.ai/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Intrinsic site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-007",
+    "name": "ROS",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://ros.org/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official ROS site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-008",
+    "name": "Open Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://openrobotics.org/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Open Robotics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-009",
+    "name": "Gazebo",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://gazebosim.org/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Gazebo site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-010",
+    "name": "NVIDIA Isaac",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://developer.nvidia.com/isaac/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official NVIDIA Isaac site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-011",
+    "name": "MoveIt",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://moveit.ai/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official MoveIt site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-012",
+    "name": "Roboflow",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://roboflow.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Roboflow site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-013",
+    "name": "UFACTORY",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://ufactory.cc/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official UFACTORY site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-014",
+    "name": "Agility Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://agilityrobotics.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Agility Robotics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-015",
+    "name": "ANYbotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://anybotics.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official ANYbotics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-016",
+    "name": "Clearpath Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://clearpathrobotics.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official Clearpath Robotics site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-017",
+    "name": "RobotShop",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://robotshop.com/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official RobotShop site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-018",
+    "name": "FIRST",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://firstinspires.org/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official FIRST site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "robotics-source-019",
+    "name": "IEEE Robotics and Automation Society",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Official website",
+    "url": "https://ieee-ras.org/",
+    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
+    "uses": "Use the official IEEE Robotics and Automation Society site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-001",
+    "name": "GitLab",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://gitlab.com/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official GitLab site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-002",
+    "name": "Bitbucket",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://bitbucket.org/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Bitbucket site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-003",
+    "name": "Stack Overflow",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://stackoverflow.com/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Stack Overflow site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-004",
+    "name": "W3C",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://w3.org/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official W3C site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-005",
+    "name": "Python",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://python.org/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Python site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-006",
+    "name": "Java",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://java.com/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Java site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-007",
+    "name": "Rust",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://rust-lang.org/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Rust site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-008",
+    "name": "Go",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://go.dev/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Go site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-009",
+    "name": "Node.js",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://nodejs.org/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Node.js site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-010",
+    "name": "React",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://react.dev/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official React site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-011",
+    "name": "Vue.js",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://vuejs.org/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Vue.js site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-012",
+    "name": "Angular",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://angular.dev/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Angular site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-013",
+    "name": "Django",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://djangoproject.com/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Django site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-014",
+    "name": "PostgreSQL",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://postgresql.org/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official PostgreSQL site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-015",
+    "name": "MySQL",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://mysql.com/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official MySQL site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-016",
+    "name": "Redis",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://redis.io/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Redis site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-017",
+    "name": "Docker",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://docker.com/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Docker site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "software-source-018",
+    "name": "Kubernetes",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Official website",
+    "url": "https://kubernetes.io/",
+    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
+    "uses": "Use the official Kubernetes site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-001",
+    "name": "Microsoft Azure",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://azure.microsoft.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Microsoft Azure site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-002",
+    "name": "Google Cloud",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://cloud.google.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Google Cloud site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-003",
+    "name": "Oracle Cloud",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://oracle.com/cloud/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Oracle Cloud site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-004",
+    "name": "IBM Cloud",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://ibm.com/cloud/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official IBM Cloud site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-005",
+    "name": "Cloudflare",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://cloudflare.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Cloudflare site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-006",
+    "name": "Akamai",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://akamai.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Akamai site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-007",
+    "name": "Fastly",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://fastly.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Fastly site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-008",
+    "name": "DigitalOcean",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://digitalocean.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official DigitalOcean site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-009",
+    "name": "Hetzner",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://hetzner.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Hetzner site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-010",
+    "name": "Cisco",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://cisco.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Cisco site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-011",
+    "name": "Juniper Networks",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://juniper.net/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Juniper Networks site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-012",
+    "name": "Arista Networks",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://arista.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Arista Networks site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-013",
+    "name": "Palo Alto Networks",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://paloaltonetworks.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Palo Alto Networks site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-014",
+    "name": "Fortinet",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://fortinet.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Fortinet site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-015",
+    "name": "CrowdStrike",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://crowdstrike.com/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official CrowdStrike site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-016",
+    "name": "Wiz",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://wiz.io/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Wiz site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-017",
+    "name": "Snyk",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://snyk.io/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official Snyk site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-018",
+    "name": "OWASP",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://owasp.org/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official OWASP site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
+  },
+  {
+    "id": "cloud-source-019",
+    "name": "NIST Cybersecurity Framework",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website",
+    "url": "https://nist.gov/cyberframework/",
+    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
+    "uses": "Use the official NIST Cybersecurity Framework site to access products, technical resources, tools, standards or learning materials.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official source"
+    ]
   }
 ]
