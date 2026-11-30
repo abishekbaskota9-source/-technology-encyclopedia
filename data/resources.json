@@ -19708,5 +19708,166 @@
       "cloud",
       "official website"
     ]
+  },
+  {
+    "id": "ai-open-001",
+    "name": "Elephant-Goldfish",
+    "department": "ai",
+    "subcategory": "Agentic software planning and review",
+    "type": "Open source",
+    "url": "https://github.com/google/elephant-goldfish-model",
+    "repository": "https://github.com/google/elephant-goldfish-model",
+    "description": "Open-source agent workflow for designing and reviewing software plans with specialized reviewer agents before implementation.",
+    "uses": "Break complex software plans into reviewable parts and surface assumptions, gaps and risks before coding.",
+    "audience": "Software architects, developers and AI-agent builders",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "Claude Code",
+      "multi-agent",
+      "planning",
+      "code review"
+    ]
+  },
+  {
+    "id": "ai-open-002",
+    "name": "Honcho",
+    "department": "ai",
+    "subcategory": "Agent memory and context",
+    "type": "Open source",
+    "url": "https://github.com/plastic-labs/honcho",
+    "repository": "https://github.com/plastic-labs/honcho",
+    "description": "Memory library for building stateful AI agents that can retain and use relevant user and project context.",
+    "uses": "Add persistent memory and context retrieval to multi-agent applications; requires application integration and configuration.",
+    "audience": "AI engineers and developers building stateful agents",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "agent memory",
+      "context",
+      "multi-agent",
+      "LLM"
+    ]
+  },
+  {
+    "id": "ai-open-003",
+    "name": "OpenUI",
+    "department": "ai",
+    "subcategory": "Generative user interfaces",
+    "type": "Open source",
+    "url": "https://github.com/thesysdev/openui",
+    "repository": "https://github.com/thesysdev/openui",
+    "description": "Open standard and toolkit for generating user interfaces from AI responses, enabling more interactive experiences than plain text.",
+    "uses": "Prototype AI-driven interfaces, dynamic components and interactive data presentation; review current project docs for supported integrations.",
+    "audience": "Frontend developers and AI product teams",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "generative UI",
+      "interactive UI",
+      "dashboard",
+      "AI interface"
+    ]
+  },
+  {
+    "id": "ai-open-004",
+    "name": "BAMA — Build Any Mac App",
+    "department": "ai",
+    "subcategory": "Native macOS app development",
+    "type": "Open source",
+    "url": "https://github.com/daveebbelaar/bama",
+    "repository": "https://github.com/daveebbelaar/bama",
+    "description": "Agent skills and workflow for researching, designing, building and testing native macOS applications with Swift and SwiftUI.",
+    "uses": "Explore native Mac app prototypes and productivity utilities; macOS-specific and not an Android or iOS app builder.",
+    "audience": "Mac developers and AI-assisted software builders",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "macOS",
+      "Swift",
+      "SwiftUI",
+      "Claude Code"
+    ]
+  },
+  {
+    "id": "ai-open-005",
+    "name": "Claude SEO",
+    "department": "ai",
+    "subcategory": "Technical SEO and content audits",
+    "type": "Open source",
+    "url": "https://github.com/AgriciDaniel/claude-seo",
+    "repository": "https://github.com/AgriciDaniel/claude-seo",
+    "description": "Claude Code SEO skill with specialist workflows for technical SEO, content, structured data and search visibility analysis.",
+    "uses": "Audit website metadata, technical SEO, content structure and related search optimization opportunities; suggested fixes still need human review.",
+    "audience": "Website owners, SEO specialists and developers",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "SEO",
+      "Claude Code",
+      "technical SEO",
+      "schema"
+    ]
+  },
+  {
+    "id": "ai-platform-001",
+    "name": "Exa",
+    "department": "ai",
+    "subcategory": "AI web search and retrieval",
+    "type": "Official platform",
+    "url": "https://exa.ai/",
+    "docs": "https://docs.exa.ai/",
+    "description": "Web search and retrieval infrastructure designed for applications and AI agents that need to discover and retrieve online information.",
+    "uses": "Build research agents for competitor research, source discovery and web-grounded reports; check current API pricing and limits.",
+    "audience": "AI developers, researchers and product teams",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "web search",
+      "retrieval",
+      "research",
+      "API"
+    ]
+  },
+  {
+    "id": "ai-open-006",
+    "name": "Hallmark",
+    "department": "ai",
+    "subcategory": "AI-assisted interface design",
+    "type": "Open source",
+    "url": "https://github.com/Nutlope/hallmark",
+    "repository": "https://github.com/Nutlope/hallmark",
+    "description": "Anti-generic-design skill for Claude Code, Cursor and Codex that guides AI coding agents toward more intentional interface design.",
+    "uses": "Improve design direction, visual hierarchy and interface quality in AI-assisted website development.",
+    "audience": "Web designers, frontend developers and AI coding users",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "design skill",
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "UI"
+    ]
+  },
+  {
+    "id": "ai-open-007",
+    "name": "MotionSites Claude Skill",
+    "department": "ai",
+    "subcategory": "Motion design for websites",
+    "type": "Open source",
+    "url": "https://github.com/Motionsites-AI/claude-skill",
+    "repository": "https://github.com/Motionsites-AI/claude-skill",
+    "description": "Claude skill for creating cinematic landing pages and more advanced motion-led website experiences.",
+    "uses": "Explore animated hero sections, scroll-linked motion and cinematic landing-page patterns; optimize effects for accessibility and mobile performance.",
+    "audience": "Frontend developers, creative studios and web designers",
+    "status": "Pending verification",
+    "lastChecked": "Not yet verified",
+    "tags": [
+      "motion design",
+      "landing pages",
+      "animation",
+      "Claude skill"
+    ]
   }
 ]
