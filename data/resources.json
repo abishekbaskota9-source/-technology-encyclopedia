@@ -3915,5 +3915,1620 @@
       "cloud",
       "official source"
     ]
+  },
+  {
+    "id": "ai-web-001",
+    "name": "Stanford CRFM",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://crfm.stanford.edu/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Stanford CRFM for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-002",
+    "name": "Institute for Foundations of Machine Learning",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://ifml.institute/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Institute for Foundations of Machine Learning for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-003",
+    "name": "Institute of Foundation Models (IFM)",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://mbzuai.ac.ae/research/our-institutes-centers/institute-foundation-models",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Institute of Foundation Models (IFM) for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-004",
+    "name": "Homepage - Institute of Foundation Models – MBZUAI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://ifm.ai/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Homepage - Institute of Foundation Models – MBZUAI for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-005",
+    "name": "About | Stanford HAI",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://hai.stanford.edu/about",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit About | Stanford HAI for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-006",
+    "name": "Stanford Artificial Intelligence Laboratory",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://ai.stanford.edu/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Stanford Artificial Intelligence Laboratory for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-007",
+    "name": "S-Lab for Advanced Intelligence",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://researchdata.ntu.edu.sg/dataverse.xhtml?alias=slabai",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit S-Lab for Advanced Intelligence for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-008",
+    "name": "NYU AI Institute | Artificial Intelligence at NYU | The NYU AI Institute",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://aiinstitute.nyu.edu/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit NYU AI Institute | Artificial Intelligence at NYU | The NYU AI Institute for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-009",
+    "name": "Heurimind Lab",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://webs.um.es/jcadenas/heurimind/heurimind/6-datasets-repository.php",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Heurimind Lab for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-010",
+    "name": "Indic-LLM-Eval-Suite",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://ai4bharat.github.io/indic-llm-eval-suite-blog/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Indic-LLM-Eval-Suite for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-011",
+    "name": "MLflow - Open Source AI Platform for Agents, LLMs & Models",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://mlflow.org/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit MLflow - Open Source AI Platform for Agents, LLMs & Models for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-012",
+    "name": "N/A",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://docs.hopsworks.ai/latest/llms-full.txt",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit N/A for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-013",
+    "name": "Modelplane · The open source control plane for AI inference",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://modelplane.ai/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Modelplane · The open source control plane for AI inference for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-014",
+    "name": "Bento: Run Inference at Scale",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://bentoml.com/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Bento: Run Inference at Scale for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-015",
+    "name": "Introduction | KAITO",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://kaito-project.github.io/kaito/docs/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Introduction | KAITO for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-016",
+    "name": "Cake Platform Overview - Cake",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://www.cake.ai/platform",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Cake Platform Overview - Cake for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-017",
+    "name": "Intel® Software Catalog",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://swcatalog.intel.com/developer/docs/toolkit-manager/meet/meet",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Intel® Software Catalog for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-018",
+    "name": "Open-Source AI Control Plane for Kubernetes | Polyaxon",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://polyaxon.com/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Open-Source AI Control Plane for Kubernetes | Polyaxon for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-019",
+    "name": "Intel® Software Catalog",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://aiswcatalog.intel.com/developer/docs/toolkit-manager/meet/meet",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Intel® Software Catalog for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-020",
+    "name": "Deploy models using Model Serving",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/index.md",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Deploy models using Model Serving for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-021",
+    "name": "AI Platform | NVIDIA Enterprise AI Factory Reference Design",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://docs.nvidia.com/ai-enterprise/ai-factory/core-reference-design/ai-platform",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit AI Platform | NVIDIA Enterprise AI Factory Reference Design for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-022",
+    "name": "AI / ML Platform — Vaani AI Technologies LLP",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://vaanitech.ai/Platform/MLPlatform",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit AI / ML Platform — Vaani AI Technologies LLP for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-023",
+    "name": "Open Source Dev Infrastructure & LLMOps Tools",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://getanaiforthat.com/llmops-tools/open-source/",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit Open Source Dev Infrastructure & LLMOps Tools for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "ai-web-024",
+    "name": "N/A",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Website / technical resource",
+    "url": "https://raw.githubusercontent.com/mlrun/mlrun/development/README.md",
+    "description": "AI models, research, data, evaluation and developer infrastructure.",
+    "uses": "Visit N/A for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-001",
+    "name": "Industrial automation and control products | Schneider Electric Global",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www-pre.se.com/ww/en/work/products/industrial-automation-control/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Industrial automation and control products | Schneider Electric Global for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-002",
+    "name": "Distributed Control System (DCS) | Yokogawa America",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.yokogawa.com/us/solutions/products-and-services/control/control-and-safety-system/distributed-control-systems-dcs/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Distributed Control System (DCS) | Yokogawa America for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-003",
+    "name": "Hybrid SCADA",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://process.honeywell.com/us/en/products/process-automation/distributed-control-systems-dcs/experion-hs/hybrid-scada",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Hybrid SCADA for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-004",
+    "name": "Industrial Control Systems | Calgary & Houston | Allied Industrial Dynamics",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.alliedindyn.com/processandcontrol",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Industrial Control Systems | Calgary & Houston | Allied Industrial Dynamics for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-005",
+    "name": "Industry4.0, Smart Manufacturing, Smart SCADA Systems, Diverse Industries - Parijat Controlware Inc.",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://parijat.com/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Industry4.0, Smart Manufacturing, Smart SCADA Systems, Diverse Industries - Parijat Controlware Inc. for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-006",
+    "name": "Automation Projects | Turnkey PLC, SCADA, DCS & HMI Engineering — INCON Automation",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.inconautomation.com/projects.html",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Automation Projects | Turnkey PLC, SCADA, DCS & HMI Engineering — INCON Automation for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-007",
+    "name": "Control Southern | Industrial Automation & Process Solutions",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.controlsouthern.com/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Control Southern | Industrial Automation & Process Solutions for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-008",
+    "name": "Manufacturing X.0 Platform | Cantier MES X.0 - Cantier Systems",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.cantier.com/platform/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Manufacturing X.0 Platform | Cantier MES X.0 - Cantier Systems for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-009",
+    "name": "metys – Industrial Metaverse Platform for Industrial Companies | EDAG Group - EDAG Group",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.edag.com/en/metys",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit metys – Industrial Metaverse Platform for Industrial Companies | EDAG Group - EDAG Group for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-010",
+    "name": "Manufacturing Data Unification | Scaylor",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.scaylor.com/industries/manufacturing",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Manufacturing Data Unification | Scaylor for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-011",
+    "name": "TETHER SMP | Smart Manufacturing Platform | Tata Elxsi",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.tataelxsi.com/platforms/tether-smart-manufacturing-platform",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit TETHER SMP | Smart Manufacturing Platform | Tata Elxsi for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-012",
+    "name": "Fuuz | Industrial Operations Platform: MES, WMS, QMS, CMMS",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.fuuz.com/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Fuuz | Industrial Operations Platform: MES, WMS, QMS, CMMS for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-013",
+    "name": "Factory flow for superior performance | Digitalsoft",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.digitalsoft.com/done-factory-management-system/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Factory flow for superior performance | Digitalsoft for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-014",
+    "name": "Manufacturo | Integrated manufacturing management software",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://manufacturo.com/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Manufacturo | Integrated manufacturing management software for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-015",
+    "name": "Smart Manufacturing MES Software | OLSOM AGW",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.olsom.com/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Smart Manufacturing MES Software | OLSOM AGW for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-016",
+    "name": "Automotive Manufacturing",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://interact.rockwellautomation.com/automotive-manufacturing-online/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Automotive Manufacturing for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-017",
+    "name": "Digital Asset Management (DAM) | CORENATE",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://corenate.com/solutions/digital-asset-management",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Digital Asset Management (DAM) | CORENATE for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-018",
+    "name": "Manufacturing",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://lutech.group/en/markets/manufacturing",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Manufacturing for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-019",
+    "name": "Manufacturing Quality Management Software | OperaHive",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://operahive.com/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Manufacturing Quality Management Software | OperaHive for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-020",
+    "name": "Cloud MES for Manufacturers: Live in Hours | SYMESTIC",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.symestic.com/en-us/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Cloud MES for Manufacturers: Live in Hours | SYMESTIC for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-021",
+    "name": "PME – Energy Efficiency Software",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.geprom.com/en/products/energy-efficiency/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit PME – Energy Efficiency Software for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-022",
+    "name": "Nominated companies - Manufacturing Today",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://manufacturing-today.com/nominated-companies-us/",
+    "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
+    "uses": "Visit Nominated companies - Manufacturing Today for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-001",
+    "name": "Grid Components | ABB",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.abb.com/global/en/areas/electrification/medium-voltage/grid-components",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit Grid Components | ABB for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-002",
+    "name": "Home | Beckwith Electric",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.hubbell.com/beckwithelectric/en",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit Home | Beckwith Electric for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-003",
+    "name": "IEEE PES T&D | Omterra",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.omterra.com/global/en/home/events/ieeet-d.html",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit IEEE PES T&D | Omterra for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-004",
+    "name": "Power Systems Simulation | Grid Integration Group",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://gridintegration.lbl.gov/power-systems-simulation",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit Power Systems Simulation | Grid Integration Group for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-005",
+    "name": "Analytic Methods for Power Systems Committee (AMPS)",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://ieee-pes.org/technical-activities/committees/analytic-methods-for-power-systems-committee-amps/",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit Analytic Methods for Power Systems Committee (AMPS) for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-006",
+    "name": "Grid Electromagnetic Transient Simulation Initiative – An ORNL site",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://emt-initiative.ornl.gov/",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit Grid Electromagnetic Transient Simulation Initiative – An ORNL site for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-007",
+    "name": "IEEE Power and Energy Society Task Force on Interfacing Techniques for Simulation Tools",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://site.ieee.org/pes-itst/",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit IEEE Power and Energy Society Task Force on Interfacing Techniques for Simulation Tools for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-008",
+    "name": "Academic | EMTP",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://emtp.com/academic",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit Academic | EMTP for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-009",
+    "name": "2781-2022 - IEEE Guide for Load Modeling and Simulations for Power Systems | IEEE Standard | IEEE Xplore",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://ieeexplore.ieee.org/document/9905546",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit 2781-2022 - IEEE Guide for Load Modeling and Simulations for Power Systems | IEEE Standard | IEEE Xplore for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-010",
+    "name": "Requirements for Software Tools used for Engineering Simulation and Modelling",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://standards.transport.nsw.gov.au/_entity/annotation/907a0bd3-f072-ee11-8179-000d3ae176bb",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit Requirements for Software Tools used for Engineering Simulation and Modelling for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-011",
+    "name": "XTAP - The Smart Grid Simulator",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.xtap.org/",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit XTAP - The Smart Grid Simulator for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-012",
+    "name": "RTDS Technologies FAQs",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.rtds.com/about-rtds-technologies/faqs",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit RTDS Technologies FAQs for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electrical-web-013",
+    "name": "TE Challenge",
+    "department": "electrical",
+    "subcategory": "Electrical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://pages.nist.gov/TEChallenge/toolchest/toolstable/",
+    "description": "Power generation, grid infrastructure, electrical equipment, protection and engineering tools.",
+    "uses": "Visit TE Challenge for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electrical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-001",
+    "name": "Hydroelectric : Hitachi Power Systems America, Ltd.",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.hitachipowersystems.us/products/hydroelectric/index.html",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Hydroelectric : Hitachi Power Systems America, Ltd. for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-002",
+    "name": "Power Control Solutions | Hydro Solutions | ISO 9001",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://lselectric.com/power-control-solutions/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Power Control Solutions | Hydro Solutions | ISO 9001 for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-003",
+    "name": "Hydropower | VEO Optimal hydro-turbine efficiency",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://veo.fi/segments/hydropower/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Hydropower | VEO Optimal hydro-turbine efficiency for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-004",
+    "name": "HYDROELECTRIC INDUSTRY",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://h2einc.com/hydroelectric",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit HYDROELECTRIC INDUSTRY for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-005",
+    "name": "Hydropower - GFT",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.gftinc.com/services/hydropower/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Hydropower - GFT for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-006",
+    "name": "Hydro Generation Engineering - Fagerstrom Engineering Inc",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://fagerstrom.engineering/services/advanced-technical/hydro-generation/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Hydro Generation Engineering - Fagerstrom Engineering Inc for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-007",
+    "name": "Capability Statement - Hydropower Technical Service",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://hydropts.com/capability-statement/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Capability Statement - Hydropower Technical Service for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-008",
+    "name": "HpAEC",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://hpaec.com/Experience.html",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit HpAEC for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-009",
+    "name": "siapro hydroelectric power plants",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://siapro-hydro.com/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit siapro hydroelectric power plants for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-010",
+    "name": "Dam Safety - CEATI",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.ceati.com/programs/dam-safety",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Dam Safety - CEATI for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-011",
+    "name": "Dam Safety and Inspections | Federal Energy Regulatory Commission",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://ferc.gov/dam-safety-and-inspections",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Dam Safety and Inspections | Federal Energy Regulatory Commission for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-012",
+    "name": "Home - US Society on Dams",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.ussdams.org/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Home - US Society on Dams for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-013",
+    "name": "Hydropower Research | Water Research | NLR",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.nlr.gov/water/hydropower-research",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Hydropower Research | Water Research | NLR for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-014",
+    "name": "HERI Selection Tool",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://hydro-consultation.eu/hydropower-europe-consultation-programme/HERI---Research-Organisations-Database/?s=Hydraulics",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit HERI Selection Tool for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-015",
+    "name": "National Labs and Water Power | Department of Energy",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.energy.gov/cmei/water/national-labs-and-water-power",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit National Labs and Water Power | Department of Energy for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-016",
+    "name": "National Hydrological Service - Canada.ca",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/national-hydrological-service.html",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit National Hydrological Service - Canada.ca for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-017",
+    "name": "2024 ASDSO Annual Conference Proceedings | Association of State Dam Safety",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://damsafety.org/reference/2024-asdso-annual-conference-proceedings",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit 2024 ASDSO Annual Conference Proceedings | Association of State Dam Safety for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-018",
+    "name": "Engineering Guidelines for the Evaluation of Hydropower Projects: Chapter 8- Determination of the Probable Maximum Flood - ASDSO Dam Safety Toolbox",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://damtoolbox.org/wiki/Engineering_Guidelines_for_the_Evaluation_of_Hydropower_Projects:_Chapter_8-_Determination_of_the_Probable_Maximum_Flood",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Engineering Guidelines for the Evaluation of Hydropower Projects: Chapter 8- Determination of the Probable Maximum Flood - ASDSO Dam Safety Toolbox for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-019",
+    "name": "Current State-of-Practice in Dam Safety",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.osti.gov/servlets/purl/1592163/",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Current State-of-Practice in Dam Safety for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-020",
+    "name": "Planning Community Toolbox: Planning Guidance",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://planning.erdc.dren.mil/toolbox/guidance.cfm?BL=Hydropower&Option=BL&Sort=YearDesc&Type=None",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Planning Community Toolbox: Planning Guidance for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-021",
+    "name": "Dam Safety Performance Monitoring and Data Management – Best Practices (2024 Update) | MyCEATI Portal",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://my.ceati.com/reader/bltf2304c0feed556dc/b44bccfa-54d1-4428-96e4-9e38b651a95b",
+    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
+    "uses": "Visit Dam Safety Performance Monitoring and Data Management – Best Practices (2024 Update) | MyCEATI Portal for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-001",
+    "name": "bobcad-cam v29 cad-cam cnc software",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://bobcad.com/store/bobcad-cam",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit bobcad-cam v29 cad-cam cnc software for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-002",
+    "name": "CAD & CAM Software Solution For Mechanical Engineering | Engineering Services, Product Design, Testing & Digital Solutions",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.saracasolutions.com/service/mechanical/cad-cam",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit CAD & CAM Software Solution For Mechanical Engineering | Engineering Services, Product Design, Testing & Digital Solutions for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-003",
+    "name": "Ma²JIC Laboratory & Capability Information | Manufacturing & Materials Joining Innovation Center (Mₐ²JIC)",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://ma2jic.osu.edu/about-ma2jic/ma2jic-laboratory-capability-information",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Ma²JIC Laboratory & Capability Information | Manufacturing & Materials Joining Innovation Center (Mₐ²JIC) for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-004",
+    "name": "Machine Tools | Southwest Research Institute",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.swri.org/markets/chemistry-materials/materials/mechanics-materials/machine-tools",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Machine Tools | Southwest Research Institute for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-005",
+    "name": "Hobart Institute of Welding Technology - Welding Training & CWI Prep",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.welding.org/",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Hobart Institute of Welding Technology - Welding Training & CWI Prep for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-006",
+    "name": "Featured Capabilities - Manufacturing | Georgia Tech Manufacturing Institute",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://gtmi.gatech.edu/facilities/manufacturing",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Featured Capabilities - Manufacturing | Georgia Tech Manufacturing Institute for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-007",
+    "name": "Central Institute Of Tool Design (CITD), Hyderabad | MSME Tool Room Hyderabad",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.citd.in/",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Central Institute Of Tool Design (CITD), Hyderabad | MSME Tool Room Hyderabad for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-008",
+    "name": "Imagineering Lab | IIT Kanpur",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://iitk.ac.in/imlab/",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Imagineering Lab | IIT Kanpur for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-009",
+    "name": "Equipment | Center for Design and Manufacturing Excellence",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://cdme.osu.edu/equipment",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Equipment | Center for Design and Manufacturing Excellence for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-010",
+    "name": "INDO DANISH TOOL ROOM | MSME TOOL ROOM | JAMSHEDPUR",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://idtr.gov.in/index.php",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit INDO DANISH TOOL ROOM | MSME TOOL ROOM | JAMSHEDPUR for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-011",
+    "name": "Manufacturing Programs | WSU Tech | Programs of Study | Wichita Kansas",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://wsutech.edu/manufacturing/",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Manufacturing Programs | WSU Tech | Programs of Study | Wichita Kansas for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-012",
+    "name": "Advanced Machining & Prototyping",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.wichita.edu/industry_and_defense/NIAR/Laboratories/advanced-machining-prototyping.php",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Advanced Machining & Prototyping for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-013",
+    "name": "Services | Machining and Technical Services",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.clemson.edu/cecas/research/mts/services/",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Services | Machining and Technical Services for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-014",
+    "name": "Engineering Services Fabrication Center | Office of Research and Technology Management | Case Western Reserve University",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://case.edu/research/resources-facilities/core-research-facilities/engineering-services-fabrication-center",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Engineering Services Fabrication Center | Office of Research and Technology Management | Case Western Reserve University for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-015",
+    "name": "Manufacturing Services Department – EMDI Akure, Nigeria",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://emdi.gov.ng/departments/manufacturing-services-department/",
+    "description": "Mechanical design, simulation, manufacturing, materials and machine tools.",
+    "uses": "Visit Manufacturing Services Department – EMDI Akure, Nigeria for official technical information, products, tools, standards, research or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
   }
 ]
