@@ -15067,5 +15067,1059 @@
       "cloud",
       "technical resource"
     ]
+  },
+  {
+    "id": "electronics-web-601",
+    "name": "Leading Technologies, Innovative Products, Dedicated Employees",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.macom.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Leading Technologies, Innovative Products, Dedicated Employees technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-602",
+    "name": "Automotive Semiconductor Solutions | CoreHW",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.corehw.com/applications/automotive/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Automotive Semiconductor Solutions | CoreHW technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-603",
+    "name": "Products - Aldec",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.aldec.com/en/products",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Products - Aldec technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-604",
+    "name": "FPGA Development | TEWS Technologies GmbH",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.tews.com/capabilities/fpga-development/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official FPGA Development | TEWS Technologies GmbH technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-605",
+    "name": "Hardware & Product Development, FPGA, PCB | GigiSys",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://gigisys.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Hardware & Product Development, FPGA, PCB | GigiSys technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-606",
+    "name": "PCB Design, Assembly & Firmware Development Company | millpcbs",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.millpcbs.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official PCB Design, Assembly & Firmware Development Company | millpcbs technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-607",
+    "name": "Embedded System Design Services - Hardware and Software India USA UK Germany France Australia",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.sysargus.com/embedded-systems",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Embedded System Design Services - Hardware and Software India USA UK Germany France Australia technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-608",
+    "name": "Services",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "http://www.zpci.com/services/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Services technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-609",
+    "name": "Linux and System-On-Modules: i.MX RT1050, STM32F7, SmartFusion2, i.MX 8M, i.MX 6ULL, i.MX 6SoloX",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.emcraft.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Linux and System-On-Modules: i.MX RT1050, STM32F7, SmartFusion2, i.MX 8M, i.MX 6ULL, i.MX 6SoloX technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-610",
+    "name": "Embedded Hardware Development, PCB Layout & Firmware | Flight Circuits",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.flightcircuits.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Embedded Hardware Development, PCB Layout & Firmware | Flight Circuits technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-611",
+    "name": "Custom Hardware | Tailored Embedded Solutions for Your Needs",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.phytec.com/design-services/custom-hardware/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Custom Hardware | Tailored Embedded Solutions for Your Needs technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-612",
+    "name": "PCB Design | PADS Professional | Xpedition Enterprise | HyperLynx | Netlist Converter | InnoFour",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.innofour.com/solutions/electronic-system-design-products/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official PCB Design | PADS Professional | Xpedition Enterprise | HyperLynx | Netlist Converter | InnoFour technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-613",
+    "name": "FPGA & DSP Design Company | MCU Design Services | Ascenten",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://ascenten.net/mcu-fpga-dsp-design.html",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official FPGA & DSP Design Company | MCU Design Services | Ascenten technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-614",
+    "name": "Design Services | D3 Embedded",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.d3embedded.com/design-services/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Design Services | D3 Embedded technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-615",
+    "name": "Hardware Development - Performance Software",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.psware.com/hardware-development/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Hardware Development - Performance Software technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-616",
+    "name": "S2C Partners Japan Circuit Co-Developing Next Generation Ultra High-Performance SoC Prototyping Solution - S2C.",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.s2cinc.com/s2c-partners-japan-circuit-co-developing-next-gene.html",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official S2C Partners Japan Circuit Co-Developing Next Generation Ultra High-Performance SoC Prototyping Solution - S2C. technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-617",
+    "name": "All Products",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.tek.com/en/products",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official All Products technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-618",
+    "name": "Test and measurement | Rohde & Schwarz",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.rohde-schwarz.com/us/products/test-and-measurement_229579.html",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Test and measurement | Rohde & Schwarz technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-619",
+    "name": "Test and Measurement | Anritsu America",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.anritsu.com/en-us/test-measurement",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Test and Measurement | Anritsu America technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-620",
+    "name": "test, measurement and safety instruments @ benning",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://benning.de/products-en/testing-measuring-and-safety-equipment.html",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official test, measurement and safety instruments @ benning technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-621",
+    "name": "saf test & measurement solutions",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://saftehnika.com/business-lines/test-measurement",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official saf test & measurement solutions technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-622",
+    "name": "| Lilliput (OWON)",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://owonna.com/list_benchtop_oscilloscopes",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official | Lilliput (OWON) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-623",
+    "name": "Test Instruments - Diverse Electronics",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.diverseelectronics.com/Test-Instruments-c1006/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Test Instruments - Diverse Electronics technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-624",
+    "name": "XGY Test and Measurement Products | RF, Photonics and Power",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://xgytek.com/products",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official XGY Test and Measurement Products | RF, Photonics and Power technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-601",
+    "name": "iC7-Automation | Danfoss",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.danfoss.com/en-us/products/dds/low-voltage-drives/ic7-drives/ic7-automation/",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official iC7-Automation | Danfoss technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-602",
+    "name": "Process Automation - ABCONTROL 2026",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://abcontrol.com.mx/en/process-automation/",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Process Automation - ABCONTROL 2026 technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-603",
+    "name": "pima-rockwell automation partnership",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://pima.in/our-offering/technology-partners/rockwell-automation",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official pima-rockwell automation partnership technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-604",
+    "name": "Plex Smart Manufacturing Platform Capabilities | Rockwell Automation | Plex | US",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://plex.rockwellautomation.com/en-us/smart-manufacturing-platform.html",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Plex Smart Manufacturing Platform Capabilities | Rockwell Automation | Plex | US technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-605",
+    "name": "Epsilon3 | Operations Platform for Complex Hardware",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.epsilon3.io/",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Epsilon3 | Operations Platform for Complex Hardware technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-606",
+    "name": "Manufacturing Solutions | Databricks",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.databricks.com/solutions/industries/manufacturing-industry-solutions",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Manufacturing Solutions | Databricks technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-607",
+    "name": "Aptean: Industry-Specific, AI-Powered Enterprise Software",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.aptean.com/en-US",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Aptean: Industry-Specific, AI-Powered Enterprise Software technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-608",
+    "name": "Optimize Quality Management with QMS Integrations | AlisQI",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.alisqi.com/en/product/technology/qms-integrations",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Optimize Quality Management with QMS Integrations | AlisQI technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-609",
+    "name": "Our Platform - TME-MES",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.massgroup.com/our-platform/tme-mes",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Our Platform - TME-MES technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-610",
+    "name": "Manufacturing Software Options 2026",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.viewpointanalysis.com/post/manufacturing-software-options-2026",
+    "description": "Industrial automation, manufacturing software, control systems and factory operations.",
+    "uses": "Official Manufacturing Software Options 2026 technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-601",
+    "name": "AASHTOWare Bridge",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.aashtowarebridge.com/",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official AASHTOWare Bridge technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-602",
+    "name": "2024 Aec Technology Products Services And Design Software Guide - Informed Infrastructure",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://informedinfrastructure.com/post/2024-aec-technology-products-services-and-design-software-guide",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official 2024 Aec Technology Products Services And Design Software Guide - Informed Infrastructure technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-603",
+    "name": "N/A",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.bimforbridgesus.com/download_file/37/0",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official N/A technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-604",
+    "name": "Home - Standards and Codes (Engineering) Research Guide - Research Guides at University of Cincinnati",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://guides.libraries.uc.edu/ceasstandards",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official Home - Standards and Codes (Engineering) Research Guide - Research Guides at University of Cincinnati technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-605",
+    "name": "Construction Material Testing & Accreditation | A2LA",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://a2la.org/accreditation/construction-materials/",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official Construction Material Testing & Accreditation | A2LA technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-606",
+    "name": "National Master Specification (NMS) table of contents: 2026-04 update | National Research Council Canada",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.cnrc.canada.ca/en/certifications-evaluations-standards/canadian-national-master-construction-specification/extranet/nms-sections",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official National Master Specification (NMS) table of contents: 2026-04 update | National Research Council Canada technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-607",
+    "name": "Impact of the built environment - Geospatial Survey Association",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.gsa-uk.org.uk/impact-of-the-built-environment/",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official Impact of the built environment - Geospatial Survey Association technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-608",
+    "name": "Masonry Standards - Standards Products - Standards & Publications - Products & Services",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://store.astm.org/products-services/standards-and-publications/standards/masonry-standards.html",
+    "description": "Structural, geotechnical, transportation, surveying and construction engineering.",
+    "uses": "Official Masonry Standards - Standards Products - Standards & Publications - Products & Services technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-601",
+    "name": "Services | xTom",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://xtom.com/services/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Services | xTom technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-602",
+    "name": "Cloud Infrastructure | IP Transit, Colocation, CDN | LETO",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.leto.kr/en/cloud",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Cloud Infrastructure | IP Transit, Colocation, CDN | LETO technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-603",
+    "name": "Low Latency DDoS Protected Data Centers In America, Europe, Africa, Asia",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.psychz.net/index.html",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Low Latency DDoS Protected Data Centers In America, Europe, Africa, Asia technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-604",
+    "name": "Data Center Colocation Services Provider | Flexential",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.flexential.com/products-services/colocation",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Data Center Colocation Services Provider | Flexential technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-605",
+    "name": "Aptum Data Center Colocation Services",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://aptum.com/services/colocation/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Aptum Data Center Colocation Services technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-606",
+    "name": "Network Colocation and Data Center | Lumen Technologies",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.lumen.com/en-us/services/colocation.html",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Network Colocation and Data Center | Lumen Technologies technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-607",
+    "name": "Data Center Services | TierPoint",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.tierpoint.com/services/data-center-services/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Data Center Services | TierPoint technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-608",
+    "name": "데이터센터 서비스 | kt cloud",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.kt-idc.com/colocation/viewcolocationPage",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official 데이터센터 서비스 | kt cloud technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-609",
+    "name": "1BGUIDELINES FOR THE FORMATION OF COMPUTER SECURITY INCIDENT RESPONSE TEAMS (CSIRTs)",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.oas.org/citelevents/en/Documents/DocumentsFile/1283",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official 1BGUIDELINES FOR THE FORMATION OF COMPUTER SECURITY INCIDENT RESPONSE TEAMS (CSIRTs) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-610",
+    "name": "Publications (2021)",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.first.org/resources/papers/2021",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official Publications (2021) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-611",
+    "name": "CSIRT vs. CERT: Similarities, Differences, and 8 Examples of CERTs | Exabeam",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.exabeam.com/explainers/information-security/csirt-vs-cert-similarities-differences-and-8-examples-of-certs/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and threat response.",
+    "uses": "Official CSIRT vs. CERT: Similarities, Differences, and 8 Examples of CERTs | Exabeam technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-601",
+    "name": "Full Lifecycle Management | Anypoint Platform | Mulesoft",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.mulesoft.com/api",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Full Lifecycle Management | Anypoint Platform | Mulesoft technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-602",
+    "name": "AI Observability Platform for APM, Logs, RUM & SIEM | Atatus",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.atatus.com/",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official AI Observability Platform for APM, Logs, RUM & SIEM | Atatus technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-603",
+    "name": "Gatling — Continuous Performance Intelligence, powered by AI",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://gatling.io/",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Gatling — Continuous Performance Intelligence, powered by AI technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-604",
+    "name": "Dynatrace observability platform",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.dynatrace.com/platform/",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Dynatrace observability platform technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-605",
+    "name": "Unified API Management Secure & Scalable Platform",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://yappes.com/",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Unified API Management Secure & Scalable Platform technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-606",
+    "name": "Developer Platform Solutions: Build, Manage and Govern  | Kong Inc.",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://konghq.com/solutions/building-developer-platform",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Developer Platform Solutions: Build, Manage and Govern  | Kong Inc. technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-607",
+    "name": "Routebase keeps your docs, mocks, and tests in sync with your API — Routebase",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://routebase.dev/",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Routebase keeps your docs, mocks, and tests in sync with your API — Routebase technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-608",
+    "name": "Find the Right Tool for Every Release",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://smartbear.com/product/?solutions=API+Lifecycle",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Find the Right Tool for Every Release technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-609",
+    "name": "Treblle - Runtime Intelligence Platform",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://treblle.com/",
+    "description": "Software development, API platforms, testing, monitoring and developer infrastructure.",
+    "uses": "Official Treblle - Runtime Intelligence Platform technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
   }
 ]
