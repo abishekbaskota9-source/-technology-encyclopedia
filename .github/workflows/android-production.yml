@@ -1,0 +1,35 @@
+name: Android Play Store production bundle
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  android-production:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - name: Check required Expo secrets
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          EXPO_PROJECT_ID: ${{ secrets.EXPO_PROJECT_ID }}
+        run: |
+          test -n "$EXPO_TOKEN" || (echo "Missing GitHub Actions secret: EXPO_TOKEN" && exit 1)
+          test -n "$EXPO_PROJECT_ID" || (echo "Missing GitHub Actions secret: EXPO_PROJECT_ID" && exit 1)
+      - name: Install dependencies
+        working-directory: mobile
+        run: npm install
+      - name: Build signed Android App Bundle
+        working-directory: mobile
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          EXPO_PROJECT_ID: ${{ secrets.EXPO_PROJECT_ID }}
+        run: npx eas-cli build --platform android --profile production --non-interactive --wait
+      - name: Show EAS build instructions
+        if: always()
+        run: echo "If the build succeeded, download the .aab from the EAS build URL printed above. Submit it through Google Play Console after completing the store listing and policy declarations."
