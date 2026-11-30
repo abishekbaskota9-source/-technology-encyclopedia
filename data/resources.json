@@ -12993,5 +12993,1076 @@
       "mechanical",
       "technical resource"
     ]
+  },
+  {
+    "id": "civil-web-401",
+    "name": "LiDAR, survey and civil engineering software built for people who measure the world.",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://geo-plus.com/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official LiDAR, survey and civil engineering software built for people who measure the world. technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-402",
+    "name": "GIS & Database Management Services | Shannon & Wilson Engineering",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.shannonwilson.com/specialty-services/gis-database-management",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official GIS & Database Management Services | Shannon & Wilson Engineering technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-403",
+    "name": "Transportation — Rhea Engineers & Consultants, Inc.",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.rhea.us/transportation",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official Transportation — Rhea Engineers & Consultants, Inc. technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-404",
+    "name": "25 Best Civil Engineering Software Tools (2026)",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.constructionplacements.com/civil-engineering-software/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official 25 Best Civil Engineering Software Tools (2026) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-405",
+    "name": "About Us",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.awwa.org/who-we-are/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official About Us technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-406",
+    "name": "PIARC | World Road Association",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.piarc.org/en/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official PIARC | World Road Association technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-407",
+    "name": "Associations, Organizations and Societies - Civil and Environmental Engineering - Subject Guides at University of Maine",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://libguides.library.umaine.edu/cie/orgs",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official Associations, Organizations and Societies - Civil and Environmental Engineering - Subject Guides at University of Maine technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-408",
+    "name": "Appendix B. Acronyms | FHWA",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://highways.dot.gov/laws-regulations/directives/orders/correspondence-manual/appendix-b-acronyms",
+    "description": "Structural, transportation, geotechnical, water and construction engineering resources.",
+    "uses": "Official Appendix B. Acronyms | FHWA technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-401",
+    "name": "Home Page - Tower Semiconductor",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://towersemi.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Home Page - Tower Semiconductor technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-402",
+    "name": "Company Profile",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.diodes.com/about/company/company-profile",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Company Profile technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-403",
+    "name": "Your foundry partner for industrial applications with quality built in.: X-FAB",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.xfab.com/industrial",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Your foundry partner for industrial applications with quality built in.: X-FAB technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-404",
+    "name": "Analog IP the way you want it | Agile Analog",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.agileanalog.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Analog IP the way you want it | Agile Analog technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-405",
+    "name": "Semiconductors, AGS-Electronics",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.ags-electronics.com/semiconductors",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Semiconductors, AGS-Electronics technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-406",
+    "name": "Test and Measurement",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://digilent.com/reference/test-and-measurement/start",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Test and Measurement technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-407",
+    "name": "Design and Test Software | Keysight",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.keysight.com/au/en/products/software.html",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Design and Test Software | Keysight technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-408",
+    "name": "Semiconductor & Embedded Systems | Yokogawa Test&Measurement",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://tmi.yokogawa.com/us/industries/semiconductor-embedded-systems/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Semiconductor & Embedded Systems | Yokogawa Test&Measurement technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-409",
+    "name": "TestInsight | ATE Test Program Software Tools",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.testinsight.com/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official TestInsight | ATE Test Program Software Tools technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-410",
+    "name": "Supported Instruments | TestFlow",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://testflowinc.com/supported-instruments",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Supported Instruments | TestFlow technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-401",
+    "name": "ARM ROBOTICS",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://veromaxglobal.com/arm",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official ARM ROBOTICS technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-402",
+    "name": "Collaborative Robots | DUCO Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.ducorobots.com/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Collaborative Robots | DUCO Robotics technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-403",
+    "name": "About Us",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.pudurobotics.com/en/company",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official About Us technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-404",
+    "name": "COMPANY | RENATUS ROBOTICS",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.renatus-robotics.com/en/company/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official COMPANY | RENATUS ROBOTICS technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-405",
+    "name": "Industries | Orion Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.orionrobotics.com.au/industries/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Industries | Orion Robotics technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-406",
+    "name": "ZREK Inc. | Physical AI & AI Robots for Manufacturing",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.zrek.com/en",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official ZREK Inc. | Physical AI & AI Robots for Manufacturing technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-407",
+    "name": "Intelligent Machine Companies: Robotics, Drones, Vehicles & XR | unit.report",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://unit.report/companies",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Intelligent Machine Companies: Robotics, Drones, Vehicles & XR | unit.report technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-408",
+    "name": "Company & Robot DB | The Dynamics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://thedynamics.ai/companies",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Company & Robot DB | The Dynamics technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-409",
+    "name": "Collaborative Mobile Robots",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.drobot.io/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Collaborative Mobile Robots technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-410",
+    "name": "Research – Robotic Embedded Systems Lab",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://uscresl.org/research/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Research – Robotic Embedded Systems Lab technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-411",
+    "name": "QuanRobotics | Intelligence Layer for Robotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.quanrobotics.org/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official QuanRobotics | Intelligence Layer for Robotics technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-412",
+    "name": "Robotics Software | CoMMA Lab @ Purdue",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://commalab.org/projects/software/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Robotics Software | CoMMA Lab @ Purdue technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-413",
+    "name": "Cognitive Robotics and Autonomous Systems (CoRAS) Lab - Robotics and Assistive technologies CEntre (RACE)",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://research.kent.ac.uk/race/coras/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Cognitive Robotics and Autonomous Systems (CoRAS) Lab - Robotics and Assistive technologies CEntre (RACE) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-414",
+    "name": "NVIDIA Unveils Generative AI Tools, New Simulation and Perception Workflows to ROS Developer Ecosystem | NVIDIA Blog",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://blogs.nvidia.com/blog/generative-ai-simulation-roscon/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official NVIDIA Unveils Generative AI Tools, New Simulation and Perception Workflows to ROS Developer Ecosystem | NVIDIA Blog technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-415",
+    "name": "ERDC TR-25-9 \"Robot Operating System innovations in autonomous navigation\"",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://erdc-library.erdc.dren.mil/server/api/core/bitstreams/8a8d1b19-aa62-4a96-9093-a144712aa443/content",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official ERDC TR-25-9 \"Robot Operating System innovations in autonomous navigation\" technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-416",
+    "name": "Organizations building robotics | OSRobotics",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://osrobotics.com/profile",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Organizations building robotics | OSRobotics technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-417",
+    "name": "Duckietown Technology: a complete platform to learn autonomy",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://duckietown.com/platform/",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Duckietown Technology: a complete platform to learn autonomy technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-418",
+    "name": "THEMIS Development Reference | WR Library",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://docs.westwoodrobotics.io/themis/development-reference.html",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official THEMIS Development Reference | WR Library technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "robotics-web-419",
+    "name": "Link-U-OS",
+    "department": "robotics",
+    "subcategory": "Robotics & Automation",
+    "type": "Website / technical resource",
+    "url": "https://www.agibot.com/DOCS/OS/link-u-os",
+    "description": "Industrial and autonomous robots, simulation, robotics research and software.",
+    "uses": "Official Link-U-OS technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "robotics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-401",
+    "name": "Learn OCaml",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://ocaml.org/docs",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Learn OCaml technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-402",
+    "name": "The Rust Programming Language - The Rust Programming Language",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://doc.rust-lang.org/stable/book/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official The Rust Programming Language - The Rust Programming Language technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-403",
+    "name": "Welcome to Compiler Programming! — Compiler Programming",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://compilerprogramming.github.io/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Welcome to Compiler Programming! — Compiler Programming technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-404",
+    "name": "The Scheme Programming Language",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.scheme.org/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official The Scheme Programming Language technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-405",
+    "name": "Lema documentation · Lema",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.lema-lang.org/docs/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Lema documentation · Lema technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-406",
+    "name": "Introduction to Compilers and Language Design | Prof. Douglas Thain at Notre Dame",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://dthain.github.io/books/compiler/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Introduction to Compilers and Language Design | Prof. Douglas Thain at Notre Dame technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-407",
+    "name": "Documentation",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://lento-lang.org/docs/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Documentation technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-408",
+    "name": "PLP 4e Table of Contents",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.cs.rochester.edu/~scott/pragmatics/4e/toc.shtml",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official PLP 4e Table of Contents technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-409",
+    "name": "The Wyn Programming Language - The Book - Wyn",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://wynlang.com/book/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official The Wyn Programming Language - The Book - Wyn technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-410",
+    "name": "Meta, a Human-Friendly Programming Language",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://language.metaproject.frl/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Meta, a Human-Friendly Programming Language technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-411",
+    "name": "Compiler - Prism",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://sdiehl.github.io/prism/compiler.html",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Compiler - Prism technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-412",
+    "name": "Ferret Programmer's Manual",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://ferret-lang.org/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Ferret Programmer's Manual technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-413",
+    "name": "BY PROGRAMMING LANGUAGE | free-programming-books",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://ebookfoundation.github.io/free-programming-books/books/free-programming-books-langs.html",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official BY PROGRAMMING LANGUAGE | free-programming-books technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-414",
+    "name": "The Ξ Programming Language",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://code-by-sia.github.io/xi/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official The Ξ Programming Language technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-415",
+    "name": "Quality That Compounds | Postman",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.postman.com/postman-enterprise/solutions/sdlc-automation/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Quality That Compounds | Postman technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-416",
+    "name": "OpenText Application Delivery Management Cloud",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.opentext.com/products/devops-cloud",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official OpenText Application Delivery Management Cloud technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-417",
+    "name": "The 31 BEST Software Development Tools To Use (IN 2026)",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://www.cloudzero.com/blog/software-development-tools/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official The 31 BEST Software Development Tools To Use (IN 2026) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-418",
+    "name": "The State of CI/CD in 2026: Key Findings, Trends, and What They Mean for Your Team - The JetBrains Blog",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://blog.jetbrains.com/teamcity/2026/10/state-of-cicd-2026-report/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official The State of CI/CD in 2026: Key Findings, Trends, and What They Mean for Your Team - The JetBrains Blog technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "software-web-419",
+    "name": "Unified CI/CD, Observability & Incident Platform - Yeinz",
+    "department": "software",
+    "subcategory": "Software & Computer Science",
+    "type": "Website / technical resource",
+    "url": "https://yeinz.net/product/",
+    "description": "Programming, databases, software development platforms and open-source infrastructure.",
+    "uses": "Official Unified CI/CD, Observability & Incident Platform - Yeinz technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "software",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-401",
+    "name": "European Cloud & AI. | Scaleway",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.scaleway.com/en/",
+    "description": "Cloud hosting, networking, data centers, cybersecurity and threat response.",
+    "uses": "Official European Cloud & AI. | Scaleway technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-402",
+    "name": "Hosting and Data Center - Server Hosting | Orange Egypt",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.orange.eg/en/business/business-solutions/hosting-and-data-center",
+    "description": "Cloud hosting, networking, data centers, cybersecurity and threat response.",
+    "uses": "Official Hosting and Data Center - Server Hosting | Orange Egypt technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-403",
+    "name": "CERT-EU - Cyber Threat Intelligence Framework",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework/",
+    "description": "Cloud hosting, networking, data centers, cybersecurity and threat response.",
+    "uses": "Official CERT-EU - Cyber Threat Intelligence Framework technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-404",
+    "name": "Hyperlink: Security: Centers",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.mhavila.com/link/security/centers.html",
+    "description": "Cloud hosting, networking, data centers, cybersecurity and threat response.",
+    "uses": "Official Hyperlink: Security: Centers technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-405",
+    "name": "MeitY, CERT-In, DST collaborate on quantum-safe network framework | Communications Today",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.communicationstoday.co.in/meity-cert-in-dst-collaborate-on-quantum-safe-network-framework/",
+    "description": "Cloud hosting, networking, data centers, cybersecurity and threat response.",
+    "uses": "Official MeitY, CERT-In, DST collaborate on quantum-safe network framework | Communications Today technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-406",
+    "name": "CHAPTER 6—CYBERSECURITY - US Code",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://uscode.house.gov/us/usc/t6/chapter6.html",
+    "description": "Cloud hosting, networking, data centers, cybersecurity and threat response.",
+    "uses": "Official CHAPTER 6—CYBERSECURITY - US Code technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-407",
+    "name": "CERT-In and BITS Pilani Unite to Launch India’s First Government-Endorsed Cybersecurity Program | Law-Order",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.devdiscourse.com/article/law-order/3499990-cert-in-and-bits-pilani-unite-to-launch-indias-first-government-endorsed-cybersecurity-program",
+    "description": "Cloud hosting, networking, data centers, cybersecurity and threat response.",
+    "uses": "Official CERT-In and BITS Pilani Unite to Launch India’s First Government-Endorsed Cybersecurity Program | Law-Order technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
   }
 ]
