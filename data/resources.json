@@ -1,0 +1,621 @@
+[
+  {
+    "id": "ai-001",
+    "name": "OpenAI",
+    "department": "ai",
+    "subcategory": "Generative AI",
+    "type": "Official platform",
+    "url": "https://openai.com/",
+    "docs": "https://platform.openai.com/docs/",
+    "description": "AI research and deployment platform providing models and tools for language, reasoning, image, audio and developer applications.",
+    "uses": "Build AI assistants, analyze information, generate content and integrate AI into software.",
+    "audience": "Developers, researchers, businesses and learners",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "LLM",
+      "AI models",
+      "API"
+    ]
+  },
+  {
+    "id": "ai-002",
+    "name": "Hugging Face",
+    "department": "ai",
+    "subcategory": "Machine learning ecosystem",
+    "type": "Official platform",
+    "url": "https://huggingface.co/",
+    "docs": "https://huggingface.co/docs",
+    "description": "Platform for discovering, sharing and using machine-learning models, datasets and interactive demos.",
+    "uses": "Explore pretrained models, datasets and demos.",
+    "audience": "ML engineers, researchers and students",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "models",
+      "datasets",
+      "transformers"
+    ]
+  },
+  {
+    "id": "ai-003",
+    "name": "Google AI for Developers",
+    "department": "ai",
+    "subcategory": "AI development",
+    "type": "Documentation",
+    "url": "https://ai.google.dev/",
+    "docs": "https://ai.google.dev/gemini-api/docs",
+    "description": "Developer documentation for building applications with Google's generative AI models.",
+    "uses": "Prototype generative AI applications and integrate model APIs.",
+    "audience": "Developers and product teams",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "Gemini",
+      "API"
+    ]
+  },
+  {
+    "id": "ai-004",
+    "name": "PyTorch",
+    "department": "ai",
+    "subcategory": "Deep learning framework",
+    "type": "Open source",
+    "url": "https://pytorch.org/",
+    "docs": "https://pytorch.org/docs/stable/",
+    "repository": "https://github.com/pytorch/pytorch",
+    "description": "Open-source machine-learning framework for building and training neural networks.",
+    "uses": "Research, train and deploy deep-learning models.",
+    "audience": "Researchers and ML engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "deep learning",
+      "Python"
+    ]
+  },
+  {
+    "id": "ai-005",
+    "name": "TensorFlow",
+    "department": "ai",
+    "subcategory": "Machine learning framework",
+    "type": "Open source",
+    "url": "https://www.tensorflow.org/",
+    "docs": "https://www.tensorflow.org/learn",
+    "repository": "https://github.com/tensorflow/tensorflow",
+    "description": "End-to-end open-source platform for machine learning and model deployment.",
+    "uses": "Build and deploy ML models across web, mobile and edge.",
+    "audience": "Developers and data scientists",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "ML",
+      "deployment"
+    ]
+  },
+  {
+    "id": "industry-001",
+    "name": "Siemens Digital Industries",
+    "department": "industry",
+    "subcategory": "Industrial automation",
+    "type": "Official platform",
+    "url": "https://www.siemens.com/global/en/company/topic-areas/digital-enterprise.html",
+    "description": "Industrial portfolio connecting automation, industrial software, digital twins and manufacturing.",
+    "uses": "Plan digital factories and connect production systems.",
+    "audience": "Manufacturers and industrial engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "Industry 4.0",
+      "digital twin"
+    ]
+  },
+  {
+    "id": "industry-002",
+    "name": "SAP",
+    "department": "industry",
+    "subcategory": "Enterprise resource planning",
+    "type": "Official platform",
+    "url": "https://www.sap.com/",
+    "docs": "https://help.sap.com/",
+    "description": "Enterprise software for ERP, finance, supply chain, procurement and business operations.",
+    "uses": "Manage enterprise processes, finance, inventory and supply chains.",
+    "audience": "Enterprises and IT teams",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "ERP",
+      "SCM"
+    ]
+  },
+  {
+    "id": "industry-003",
+    "name": "Microsoft Dynamics 365",
+    "department": "industry",
+    "subcategory": "CRM and ERP",
+    "type": "Official platform",
+    "url": "https://www.microsoft.com/en-us/dynamics-365",
+    "docs": "https://learn.microsoft.com/en-us/dynamics365/",
+    "description": "Cloud business applications for customer engagement, finance, supply chain and operations.",
+    "uses": "Coordinate sales, customer service and operational workflows.",
+    "audience": "Businesses and consultants",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "CRM",
+      "ERP"
+    ]
+  },
+  {
+    "id": "industry-004",
+    "name": "Rockwell Automation",
+    "department": "industry",
+    "subcategory": "Industrial control",
+    "type": "Official platform",
+    "url": "https://www.rockwellautomation.com/",
+    "docs": "https://www.rockwellautomation.com/en-us/support/documentation.html",
+    "description": "Industrial automation and information solutions for control systems and connected production.",
+    "uses": "Design and maintain factory automation and control systems.",
+    "audience": "Manufacturers and control engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "PLC",
+      "SCADA"
+    ]
+  },
+  {
+    "id": "industry-005",
+    "name": "OPC Foundation",
+    "department": "industry",
+    "subcategory": "Industrial interoperability",
+    "type": "Standards",
+    "url": "https://opcfoundation.org/",
+    "docs": "https://reference.opcfoundation.org/",
+    "description": "Industry consortium developing OPC interoperability specifications for industrial data exchange.",
+    "uses": "Connect industrial devices, control systems and enterprise applications.",
+    "audience": "Automation engineers and integrators",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "OPC UA",
+      "IIoT"
+    ]
+  },
+  {
+    "id": "electrical-001",
+    "name": "IEEE Standards Association",
+    "department": "electrical",
+    "subcategory": "Electrical and power standards",
+    "type": "Standards",
+    "url": "https://standards.ieee.org/",
+    "description": "Standards organization developing technical standards across electrical, electronics, computing and communications.",
+    "uses": "Find standards for power systems, electrical equipment and communications.",
+    "audience": "Electrical engineers and researchers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "standards",
+      "power systems"
+    ]
+  },
+  {
+    "id": "electrical-002",
+    "name": "International Electrotechnical Commission",
+    "department": "electrical",
+    "subcategory": "Electrotechnical standards",
+    "type": "Standards",
+    "url": "https://www.iec.ch/",
+    "description": "International organization publishing consensus standards for electrical and electronic technologies.",
+    "uses": "Identify standards for electrical equipment, installations and safety.",
+    "audience": "Engineers, manufacturers and regulators",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "IEC",
+      "electrical safety"
+    ]
+  },
+  {
+    "id": "electrical-003",
+    "name": "NREL",
+    "department": "electrical",
+    "subcategory": "Energy research",
+    "type": "Learning",
+    "url": "https://www.nrel.gov/",
+    "description": "National laboratory focused on renewable energy, energy efficiency and grid integration research.",
+    "uses": "Access energy research, technical reports and grid studies.",
+    "audience": "Energy engineers and researchers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "renewables",
+      "grid"
+    ]
+  },
+  {
+    "id": "electrical-004",
+    "name": "ETAP",
+    "department": "electrical",
+    "subcategory": "Power system analysis",
+    "type": "Official platform",
+    "url": "https://etap.com/",
+    "description": "Power-system analysis software for network design, simulation and protection coordination.",
+    "uses": "Perform load flow, short-circuit and protection studies.",
+    "audience": "Power system engineers and utilities",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "load flow",
+      "protection"
+    ]
+  },
+  {
+    "id": "hydropower-001",
+    "name": "Department of Electricity Development — Nepal",
+    "department": "hydropower",
+    "subcategory": "Nepal hydropower regulation",
+    "type": "Government resource",
+    "url": "https://doed.gov.np/",
+    "docs": "https://doed.gov.np/category/manuals/",
+    "description": "Nepal government department publishing hydropower project information, guidelines and manuals.",
+    "uses": "Consult national hydropower guidelines and technical publications.",
+    "audience": "Hydropower developers and engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "Nepal",
+      "hydropower"
+    ]
+  },
+  {
+    "id": "hydropower-002",
+    "name": "Nepal Hydropower Study Guidelines 2018",
+    "department": "hydropower",
+    "subcategory": "Project study and design",
+    "type": "Government resource",
+    "url": "https://giwmscdntwo.gov.np/media/pdf_upload/guidelines-for-study-of-hydropower-projects-2018_iplnyqz.pdf",
+    "description": "Government-published guidance for studying hydropower projects in Nepal.",
+    "uses": "Reference national study requirements during project investigation and development.",
+    "audience": "Hydropower engineers and consultants",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "Nepal",
+      "project study"
+    ]
+  },
+  {
+    "id": "hydropower-003",
+    "name": "Hydropower Plant O&M Guidelines — Nepal",
+    "department": "hydropower",
+    "subcategory": "Operations and maintenance",
+    "type": "Government resource",
+    "url": "https://www.doed.gov.np/storage/listies/December2019/guidelines-for-operation-and-maintenance-of-hydropower-plants.pdf",
+    "description": "Department of Electricity Development guidance for hydropower plant operation and maintenance.",
+    "uses": "Support O&M planning, plant procedures and maintenance reviews.",
+    "audience": "Plant operators and O&M engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "O&M",
+      "plant operations"
+    ]
+  },
+  {
+    "id": "hydropower-004",
+    "name": "US Bureau of Reclamation — Hydropower FIST",
+    "department": "hydropower",
+    "subcategory": "Equipment and maintenance",
+    "type": "Documentation",
+    "url": "https://www.usbr.gov/power/data/fist_pub.html",
+    "description": "Technical manuals and facility instructions for hydropower equipment and power operations.",
+    "uses": "Reference inspection, maintenance and testing practices.",
+    "audience": "Hydropower maintenance engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "hydropower",
+      "maintenance"
+    ]
+  },
+  {
+    "id": "hydropower-005",
+    "name": "USACE Hydroelectric Powerplant Design Manual",
+    "department": "hydropower",
+    "subcategory": "Powerhouse engineering",
+    "type": "Documentation",
+    "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM%201110-2-3006_2024Apr22.pdf",
+    "description": "Engineering manual addressing design considerations for hydroelectric power plants.",
+    "uses": "Study powerhouse layout and engineering design considerations.",
+    "audience": "Civil, mechanical and electrical hydropower engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "powerhouse",
+      "design"
+    ]
+  },
+  {
+    "id": "hydropower-006",
+    "name": "ANSI Hydroelectric Energy Standards",
+    "department": "hydropower",
+    "subcategory": "Hydropower standards",
+    "type": "Standards",
+    "url": "https://webstore.ansi.org/industry/energy/hydroelectric",
+    "description": "Catalog of standards relevant to hydroelectric energy systems and engineering practices.",
+    "uses": "Identify standards for hydroelectric design, installation and commissioning.",
+    "audience": "Hydropower engineers and consultants",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "standards",
+      "commissioning"
+    ]
+  },
+  {
+    "id": "mechanical-001",
+    "name": "ASME",
+    "department": "mechanical",
+    "subcategory": "Mechanical engineering standards",
+    "type": "Standards",
+    "url": "https://www.asme.org/",
+    "description": "Professional engineering organization publishing codes, standards and technical resources.",
+    "uses": "Research codes for pressure equipment, piping and mechanical systems.",
+    "audience": "Mechanical engineers and manufacturers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "codes",
+      "pressure vessels"
+    ]
+  },
+  {
+    "id": "mechanical-002",
+    "name": "MIT OpenCourseWare",
+    "department": "mechanical",
+    "subcategory": "Engineering education",
+    "type": "Learning",
+    "url": "https://ocw.mit.edu/",
+    "description": "Open educational materials from MIT courses, including engineering lectures and assignments.",
+    "uses": "Study engineering fundamentals independently.",
+    "audience": "Students and educators",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "education",
+      "courses"
+    ]
+  },
+  {
+    "id": "civil-001",
+    "name": "American Society of Civil Engineers",
+    "department": "civil",
+    "subcategory": "Civil engineering standards",
+    "type": "Standards",
+    "url": "https://www.asce.org/",
+    "description": "Professional organization supporting civil engineering through standards and technical resources.",
+    "uses": "Explore civil engineering standards and technical publications.",
+    "audience": "Civil engineers and students",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "civil",
+      "infrastructure"
+    ]
+  },
+  {
+    "id": "civil-002",
+    "name": "USACE Publications",
+    "department": "civil",
+    "subcategory": "Civil and water infrastructure",
+    "type": "Documentation",
+    "url": "https://www.publications.usace.army.mil/",
+    "description": "Engineering manual library covering dams, waterways, geotechnical and water-resource engineering.",
+    "uses": "Reference technical manuals for civil and water infrastructure.",
+    "audience": "Civil engineers and researchers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "dams",
+      "geotechnical"
+    ]
+  },
+  {
+    "id": "electronics-001",
+    "name": "KiCad",
+    "department": "electronics",
+    "subcategory": "PCB design",
+    "type": "Open source",
+    "url": "https://www.kicad.org/",
+    "docs": "https://docs.kicad.org/",
+    "repository": "https://gitlab.com/kicad/code/kicad",
+    "description": "Open-source electronic design automation suite for schematics and printed circuit boards.",
+    "uses": "Create circuit schematics, design PCBs and prepare manufacturing files.",
+    "audience": "Electronics engineers and makers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "PCB",
+      "EDA"
+    ]
+  },
+  {
+    "id": "electronics-002",
+    "name": "Arduino",
+    "department": "electronics",
+    "subcategory": "Embedded development",
+    "type": "Official platform",
+    "url": "https://www.arduino.cc/",
+    "docs": "https://docs.arduino.cc/",
+    "description": "Open hardware and software ecosystem for prototyping electronics and embedded projects.",
+    "uses": "Build sensor systems, prototypes and educational electronics projects.",
+    "audience": "Students and embedded developers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "microcontroller",
+      "IoT"
+    ]
+  },
+  {
+    "id": "robotics-001",
+    "name": "ROS — Robot Operating System",
+    "department": "robotics",
+    "subcategory": "Robotics software",
+    "type": "Open source",
+    "url": "https://www.ros.org/",
+    "docs": "https://docs.ros.org/",
+    "repository": "https://github.com/ros2/ros2",
+    "description": "Open-source ecosystem and tools for building robot applications and integrating components.",
+    "uses": "Develop robot applications, sensor integration and navigation systems.",
+    "audience": "Robotics engineers and students",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "ROS 2",
+      "robotics"
+    ]
+  },
+  {
+    "id": "robotics-002",
+    "name": "Universal Robots",
+    "department": "robotics",
+    "subcategory": "Industrial robotics",
+    "type": "Official platform",
+    "url": "https://www.universal-robots.com/",
+    "description": "Collaborative industrial robot arms and automation ecosystem for manufacturing.",
+    "uses": "Automate machine tending, assembly and packaging tasks.",
+    "audience": "Manufacturers and automation engineers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "cobots",
+      "robot arms"
+    ]
+  },
+  {
+    "id": "software-001",
+    "name": "GitHub",
+    "department": "software",
+    "subcategory": "Code collaboration",
+    "type": "Official platform",
+    "url": "https://github.com/",
+    "docs": "https://docs.github.com/",
+    "description": "Developer platform for hosting code repositories, collaboration and version control.",
+    "uses": "Manage source code, review changes and automate development workflows.",
+    "audience": "Developers and open-source communities",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "Git",
+      "repositories"
+    ]
+  },
+  {
+    "id": "software-002",
+    "name": "Python",
+    "department": "software",
+    "subcategory": "Programming language",
+    "type": "Documentation",
+    "url": "https://www.python.org/",
+    "docs": "https://docs.python.org/3/",
+    "description": "Official home and documentation for the Python programming language.",
+    "uses": "Build applications, automate tasks, analyze data and develop AI systems.",
+    "audience": "Developers and learners",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "programming",
+      "automation"
+    ]
+  },
+  {
+    "id": "software-003",
+    "name": "MDN Web Docs",
+    "department": "software",
+    "subcategory": "Web development",
+    "type": "Documentation",
+    "url": "https://developer.mozilla.org/",
+    "description": "Developer documentation for HTML, CSS, JavaScript and core web platform technologies.",
+    "uses": "Learn web standards and reference browser APIs.",
+    "audience": "Web developers and students",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": "cloud-001",
+    "name": "Amazon Web Services",
+    "department": "cloud",
+    "subcategory": "Cloud computing",
+    "type": "Official platform",
+    "url": "https://aws.amazon.com/",
+    "docs": "https://docs.aws.amazon.com/",
+    "description": "Cloud platform offering infrastructure, databases, analytics, AI and application services.",
+    "uses": "Deploy applications and build scalable cloud and data systems.",
+    "audience": "Cloud engineers and enterprises",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "cloud",
+      "AWS"
+    ]
+  },
+  {
+    "id": "cloud-002",
+    "name": "Microsoft Learn — Azure",
+    "department": "cloud",
+    "subcategory": "Cloud documentation",
+    "type": "Documentation",
+    "url": "https://learn.microsoft.com/en-us/azure/",
+    "description": "Microsoft technical documentation and learning paths for Azure cloud services.",
+    "uses": "Learn cloud architecture and configure Azure services.",
+    "audience": "Cloud administrators and developers",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "Azure",
+      "cloud"
+    ]
+  },
+  {
+    "id": "cloud-003",
+    "name": "NIST Cybersecurity Framework",
+    "department": "cloud",
+    "subcategory": "Cybersecurity framework",
+    "type": "Standards",
+    "url": "https://www.nist.gov/cyberframework",
+    "description": "NIST framework resources for managing and communicating cybersecurity risk.",
+    "uses": "Structure cybersecurity risk-management programs.",
+    "audience": "Security teams and organizations",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "cybersecurity",
+      "risk"
+    ]
+  },
+  {
+    "id": "cloud-004",
+    "name": "Cloudflare Learning Center",
+    "department": "cloud",
+    "subcategory": "Networking and security",
+    "type": "Learning",
+    "url": "https://www.cloudflare.com/learning/",
+    "description": "Educational explanations of internet infrastructure, networking, performance and cybersecurity.",
+    "uses": "Understand DNS, CDN, DDoS protection and web security.",
+    "audience": "Students, developers and IT professionals",
+    "status": "Pending",
+    "lastChecked": "2026-11-30",
+    "tags": [
+      "DNS",
+      "networking",
+      "security"
+    ]
+  }
+]
