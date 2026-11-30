@@ -43,3 +43,18 @@ No license has been selected yet; add one before accepting external contribution
 The directory currently contains 1,158 resource records across the 10 departments. Resource URLs and optional documentation/repository fields are stored as HTTP(S) links, and resource IDs and exact primary URLs are unique. The current data set is conservatively marked **Pending verification** until each destination and its current content has been individually checked. “Not yet verified” in the `lastChecked` field means no successful manual verification has been recorded; it is not a claim that a link is live. Recheck official ownership, destination availability, technical relevance, documentation quality, and pricing/access details before changing a record to a verified status.
 
 Automated structural checks do not prove that every external website is reachable or that its content is current. Duplicate root domains can occur when a single organization has relevant resources in more than one department; exact duplicate primary URLs are not retained.
+
+## AI development workbench
+
+The AI Workbench section and directory include eight external projects/services for agent planning, persistent memory, generative UI, native macOS app development, SEO, web retrieval and interface design:
+
+- Elephant-Goldfish — https://github.com/google/elephant-goldfish-model
+- Honcho — https://github.com/plastic-labs/honcho
+- OpenUI — https://github.com/thesysdev/openui
+- BAMA — https://github.com/daveebbelaar/bama (macOS-specific)
+- Claude SEO — https://github.com/AgriciDaniel/claude-seo
+- Exa — https://exa.ai/ (external API/service; review current pricing and limits)
+- Hallmark — https://github.com/Nutlope/hallmark
+- MotionSites Claude Skill — https://github.com/Motionsites-AI/claude-skill
+
+These are curated resources and workflow guidance, not active API connections. Each integration requires its own setup, permissions and (where applicable) API credentials. The suggested process is Plan → Research → Build → Test → Human approval → Publish. Do not publish unreviewed AI-generated facts or code.
