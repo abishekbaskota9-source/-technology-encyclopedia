@@ -37,3 +37,9 @@ The workflow in `.github/workflows/pages.yml` deploys the static site after a pu
 Expand each department with sourced records, deeper subcategories, technical explainers, practical how-to guides and a repeatable verification process. A secure editorial/admin system can be added after the data model and content-review workflow are established.
 
 No license has been selected yet; add one before accepting external contributions or reuse.
+
+## Verification status and directory audit
+
+The directory currently contains 1,158 resource records across the 10 departments. Resource URLs and optional documentation/repository fields are stored as HTTP(S) links, and resource IDs and exact primary URLs are unique. The current data set is conservatively marked **Pending verification** until each destination and its current content has been individually checked. “Not yet verified” in the `lastChecked` field means no successful manual verification has been recorded; it is not a claim that a link is live. Recheck official ownership, destination availability, technical relevance, documentation quality, and pricing/access details before changing a record to a verified status.
+
+Automated structural checks do not prove that every external website is reachable or that its content is current. Duplicate root domains can occur when a single organization has relevant resources in more than one department; exact duplicate primary URLs are not retained.
