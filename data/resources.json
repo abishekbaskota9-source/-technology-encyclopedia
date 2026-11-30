@@ -14064,5 +14064,1008 @@
       "cloud",
       "technical resource"
     ]
+  },
+  {
+    "id": "industry-web-501",
+    "name": "Automation Solutions | Omron",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://automation.omron.com/en/us/solutions/",
+    "description": "Industrial automation, control systems, manufacturing and enterprise operations.",
+    "uses": "Official Automation Solutions | Omron technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-502",
+    "name": "Motion Control and Automation | Valin",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.valin.com/motion-control-and-automation",
+    "description": "Industrial automation, control systems, manufacturing and enterprise operations.",
+    "uses": "Official Motion Control and Automation | Valin technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-503",
+    "name": "401 Automation Vendors Worldwide | Automation List",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.automation-list.com/en/vendors",
+    "description": "Industrial automation, control systems, manufacturing and enterprise operations.",
+    "uses": "Official 401 Automation Vendors Worldwide | Automation List technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "industry-web-504",
+    "name": "Modbus Organization",
+    "department": "industry",
+    "subcategory": "Industry & Corporate Technology",
+    "type": "Website / technical resource",
+    "url": "https://www.modbus.org/companies.php",
+    "description": "Industrial automation, control systems, manufacturing and enterprise operations.",
+    "uses": "Official Modbus Organization technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "industry",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-501",
+    "name": "Dependable Turbines Ltd., Vancouver, Canada - Micro and Small Hydro Turbines",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.dtlhydro.com/",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Dependable Turbines Ltd., Vancouver, Canada - Micro and Small Hydro Turbines technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-502",
+    "name": "Mecamidi HPP | Home | Hydro | Turbines | India | EPC",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.mecamidihpp.com/",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Mecamidi HPP | Home | Hydro | Turbines | India | EPC technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-503",
+    "name": "Home | smallhydroconsulting",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.smallhydro.us/",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Home | smallhydroconsulting technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-504",
+    "name": "Hydropower Turbine Manufacturer in South Tyrol | sora",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.sora.bz.it/en",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Hydropower Turbine Manufacturer in South Tyrol | sora technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-505",
+    "name": "New England Hydropower Company",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.nehydropower.com/",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official New England Hydropower Company technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-506",
+    "name": "Turbiwatt, petite hydroélectricité et turbines immergées",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.turbiwatt.com/",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Turbiwatt, petite hydroélectricité et turbines immergées technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-507",
+    "name": "Hydropower & Dams - Website",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.baucon.at/en/projects/wasserkraftwerke/",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Hydropower & Dams - Website technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-508",
+    "name": "Sector Information: Europe - HYPOSO: Hydropower solutions for developing and emerging countries",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.hyposo.eu/en/sector-information/sector-sector-information-europe/",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Sector Information: Europe - HYPOSO: Hydropower solutions for developing and emerging countries technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "hydropower-web-509",
+    "name": "Thorndon Cook Power - Hydro and other Renewable Energy",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.thorndoncook.com/capabilities/market-power-energy/hydro-renewable",
+    "description": "Hydropower equipment, dam engineering, water resources and plant operations.",
+    "uses": "Official Thorndon Cook Power - Hydro and other Renewable Energy technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-501",
+    "name": "Company - Large 5-Axis CNC Machines, Gundrilling Machines, BTA/STS Deep Hole Gundrillingrilling Machines, Coordinate Measuring Machines CMM and Services",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://tarus.com/company/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Company - Large 5-Axis CNC Machines, Gundrilling Machines, BTA/STS Deep Hole Gundrillingrilling Machines, Coordinate Measuring Machines CMM and Services technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-502",
+    "name": "C&A Tool | Home",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.catool.com/home",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official C&A Tool | Home technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-503",
+    "name": "Digital Manufacturing | JANUS Engineering (International)",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.janus-engineering.com/en_en/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Digital Manufacturing | JANUS Engineering (International) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-504",
+    "name": "Mastercam Software: Your Solution for CNC Programming",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.mastercam.com/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Mastercam Software: Your Solution for CNC Programming technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-505",
+    "name": "Products | Yamazaki Mazak Corporation",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.mazak.com/jp-en/products/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Products | Yamazaki Mazak Corporation technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-506",
+    "name": "WESTCAM Group - WESTCAM - The Know-WOW Company",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.westcam-group.com/en/the-company/westcam-group-2/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official WESTCAM Group - WESTCAM - The Know-WOW Company technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-507",
+    "name": "Accelerate Intelligent Additive Manufacturing",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://oqton.com/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Accelerate Intelligent Additive Manufacturing technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-508",
+    "name": "ENCY: Go Beyond CAD/CAM",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://encycam.com/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official ENCY: Go Beyond CAD/CAM technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-509",
+    "name": "CAM Software | CNC Programming Software | CAMWorks",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://camworks.com/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official CAM Software | CNC Programming Software | CAMWorks technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-510",
+    "name": "Innovative NC Post-Processor, Simulation & Optimization Solutions",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.icam.com/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Innovative NC Post-Processor, Simulation & Optimization Solutions technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-511",
+    "name": "Home – Tribology and Lubrication Engineering Society | STLE",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.stle.org/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Home – Tribology and Lubrication Engineering Society | STLE technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-512",
+    "name": "IFPS | Certification & Training in Fluid Power - IFPS",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.ifps.org/about-us",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official IFPS | Certification & Training in Fluid Power - IFPS technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-513",
+    "name": "Fluid Power Standards - searchable library : British Fluid Power Association",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://bfpa.co.uk/technical/fluid-power-standards/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Fluid Power Standards - searchable library : British Fluid Power Association technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-514",
+    "name": "Standards Links - SES - The Society for Standards Professionals",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.ses-standards.org/page/Standards_Resources",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Standards Links - SES - The Society for Standards Professionals technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-515",
+    "name": "Links",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.metalindustry.info/en/links",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Links technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-516",
+    "name": "ITC members - ITCeng",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.itctribology.net/en/itc-members/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official ITC members - ITCeng technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-517",
+    "name": "Bylaws",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.nfpa.com/bylaws",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Bylaws technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-518",
+    "name": "Members & membership – CETOP",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.cetop.org/members-membership/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Members & membership – CETOP technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-519",
+    "name": "Resources of Scholarly Societies - Mechanical Engineering",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.references.net/societies/mecheng_soc.html",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official Resources of Scholarly Societies - Mechanical Engineering technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "mechanical-web-520",
+    "name": "ASME | American Society of Mechanical Engineers — Setting the Standard",
+    "department": "mechanical",
+    "subcategory": "Mechanical Engineering",
+    "type": "Website / technical resource",
+    "url": "https://golive.asme.org/",
+    "description": "Mechanical design, machine tools, simulation and manufacturing engineering.",
+    "uses": "Official ASME | American Society of Mechanical Engineers — Setting the Standard technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "mechanical",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-501",
+    "name": "Tools - SGAI",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.sgai.net/tools/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official Tools - SGAI technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-502",
+    "name": "CAD Software for Modeling & Visualization | Bentley Systems",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://bentleypocstg.wpengine.com/software/cad-modeling-and-visualization/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official CAD Software for Modeling & Visualization | Bentley Systems technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-503",
+    "name": "Business Areas - NET Engineering – Società di ingegneria e architettura",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.net-e.it/en/aree-di-business/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official Business Areas - NET Engineering – Società di ingegneria e architettura technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-504",
+    "name": "Engineering Services for Construction & BIM Projects | Zenith BIM",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.zenithbim.com/service/serviceDetails/egh4r6agwlwha2fz5c76wt25/engineering-services",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official Engineering Services for Construction & BIM Projects | Zenith BIM technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-505",
+    "name": "Bridge Design Project Engineer IV - AECOM | Built In",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://builtin.com/job/bridge-design-project-engineer-iv/12476284",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official Bridge Design Project Engineer IV - AECOM | Built In technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-506",
+    "name": "Construction, Statewide Design & Engineering Services, Transportation & Public Facilities, State of Alaska",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://dot.alaska.gov/stwddes/dcsconst/",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official Construction, Statewide Design & Engineering Services, Transportation & Public Facilities, State of Alaska technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-507",
+    "name": "Specifications",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://www.aldot.gov/publications/Construction/Specifications.html",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official Specifications technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "civil-web-508",
+    "name": "AASHTO LRFD Bridge Construction Specifications, 4th Edition, 2026 Interim Revisions, Hardcopy and Single User PDF Download Set | AASHTO Store",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Website / technical resource",
+    "url": "https://store.transportation.org/Item/PublicationDetail?ID=5745",
+    "description": "Structural, transportation, geotechnical, water and construction engineering.",
+    "uses": "Official AASHTO LRFD Bridge Construction Specifications, 4th Edition, 2026 Interim Revisions, Hardcopy and Single User PDF Download Set | AASHTO Store technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-501",
+    "name": "May 21, 2026 - 10-K: Annual report [Section 13 and 15(d), not S-K Item 405] | Microchip Technology Incorporated (MCHP)",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://ir.microchip.com/sec-filings/all-sec-filings/content/0000827054-26-000016/mchp-20260331.htm",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official May 21, 2026 - 10-K: Annual report [Section 13 and 15(d), not S-K Item 405] | Microchip Technology Incorporated (MCHP) technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-502",
+    "name": "Semiconductors Stock Performance - Yahoo Finance",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://finance.yahoo.com/sectors/technology/semiconductors/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Semiconductors Stock Performance - Yahoo Finance technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-503",
+    "name": "Electronic Test Instruments - NI",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.ni.com/en/shop/hardware-portfolio/instruments.html",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Electronic Test Instruments - NI technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-504",
+    "name": "EVA100｜SoC Test Systems｜ADVANTEST CORPORATION",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.advantest.com/en/products/semiconductor-test-system/soc/eva100/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official EVA100｜SoC Test Systems｜ADVANTEST CORPORATION technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "electronics-web-505",
+    "name": "Design Services |Sprintek",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Website / technical resource",
+    "url": "https://www.sprintek.com/en/services/Services.aspx",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronic test tools.",
+    "uses": "Official Design Services |Sprintek technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-501",
+    "name": "Cross-Border Infrastructure | CDN, VPS & Data Centers - Kineticlinks",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.kineticlinks.net/en/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official Cross-Border Infrastructure | CDN, VPS & Data Centers - Kineticlinks technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-502",
+    "name": "45 data center locations worldwide | ServerPacket",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.serverpacket.com/datacenters/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official 45 data center locations worldwide | ServerPacket technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-503",
+    "name": "goip group enterprise",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://goipaula.com/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official goip group enterprise technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-504",
+    "name": "The CERT Guide to Coordinated Vulnerability Disclosure - CERT® Guide to Coordinated Vulnerability Disclosure",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://certcc.github.io/CERT-Guide-to-CVD/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official The CERT Guide to Coordinated Vulnerability Disclosure - CERT® Guide to Coordinated Vulnerability Disclosure technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-505",
+    "name": "CERT Polska",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://cert.pl/en/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official CERT Polska technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-506",
+    "name": "CERT-SE – The national CSIRT of Sweden - CERT-SE",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.cert.se/en/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official CERT-SE – The national CSIRT of Sweden - CERT-SE technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-507",
+    "name": "cert.lu | Cyber Emergency Response Community Luxembourg",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.cert.lu/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official cert.lu | Cyber Emergency Response Community Luxembourg technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-508",
+    "name": "About Us | Uganda National Computer Emergency Response Team-National Cert",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.cert.ug/about-us",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official About Us | Uganda National Computer Emergency Response Team-National Cert technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-509",
+    "name": "Fortinet Reaffirms Its Commitment to Secure Product Development Processes and Responsible Vulnerability Disclosure Policies | Fortinet, Inc.",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reaffirms-its-commitment-secure-product-development/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official Fortinet Reaffirms Its Commitment to Secure Product Development Processes and Responsible Vulnerability Disclosure Policies | Fortinet, Inc. technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-510",
+    "name": "Annual Report 2023",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.cert-in.org.in/Downloader?fileName=ANUAL-2024-0001.pdf&pageid=22&type=2",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official Annual Report 2023 technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-511",
+    "name": "About us | CERT.LV",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.cert.lv/en/about-us",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official About us | CERT.LV technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-512",
+    "name": "About Us - CERT Tonga",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://cert.gov.to/about-us/",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official About Us - CERT Tonga technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
+  },
+  {
+    "id": "cloud-web-513",
+    "name": "Services — 0xCERT",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Website / technical resource",
+    "url": "https://www.0xcert.com/services",
+    "description": "Cloud infrastructure, data centers, networking and cybersecurity.",
+    "uses": "Official Services — 0xCERT technical, product, research or documentation resource.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "technical resource"
+    ]
   }
 ]
