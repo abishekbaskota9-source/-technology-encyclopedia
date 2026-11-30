@@ -18671,5 +18671,1042 @@
       "mechanical",
       "technical resource"
     ]
+  },
+  {
+    "id": "ai-unique-001",
+    "name": "LAION · Open AI research for everyone",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://laion.ai/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official LAION · Open AI research for everyone website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-002",
+    "name": "Home",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://h2lab.cs.washington.edu/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Home website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-003",
+    "name": "Science of Fundamental AI Research Lab",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://www.sofair.uk/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Science of Fundamental AI Research Lab website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-004",
+    "name": "Welcome to the Goodarzi Lab!",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://arcinstitute.org/labs/goodarzilab",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Welcome to the Goodarzi Lab! website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-005",
+    "name": "The world's leading AI research labs · Labspie",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://labspie.com/top/ai-labs",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official The world's leading AI research labs · Labspie website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-006",
+    "name": "Researchers",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://www.llmreference.com/researchers",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Researchers website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-007",
+    "name": "Organizations | AI Wiki",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://aiwiki.ai/wiki/organizations",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Organizations | AI Wiki website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-008",
+    "name": "ИНСТИТУТ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://www.iai.msu.ru/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official ИНСТИТУТ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-009",
+    "name": "N/A",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://thefrontierwire.com/data/ai-labs/labs.csv",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official N/A website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-010",
+    "name": "Arioron Labs — Arioron",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://www.arioron.com/brands/arioron-labs",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Arioron Labs — Arioron website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-011",
+    "name": "MLCommons - Standardize AI Measurement, Enable Informed Decisions",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://mlcommons.org/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official MLCommons - Standardize AI Measurement, Enable Informed Decisions website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-012",
+    "name": "Evaluation frameworks  | Ai2",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://allenai.org/evaluation-frameworks",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Evaluation frameworks  | Ai2 website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-013",
+    "name": "AI Model Leaderboards & Benchmarks | Scale Labs",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://labs.scale.com/leaderboard",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official AI Model Leaderboards & Benchmarks | Scale Labs website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-014",
+    "name": "SafeBench | AI Safety Benchmarking Competition",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://www.mlsafety.org/safebench",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official SafeBench | AI Safety Benchmarking Competition website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-015",
+    "name": "Benchmarks — AI Safety Evidence",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://safetyevidence.org/evals/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Benchmarks — AI Safety Evidence website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-016",
+    "name": "Frontier AI evaluations - FronteraEval",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://fronteraeval.org/evaluations/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Frontier AI evaluations - FronteraEval website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-017",
+    "name": "Turing Frontier Research Lab",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://labs.turing.com/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official Turing Frontier Research Lab website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-018",
+    "name": "model evaluation and threat research",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://exa.ai/library/organization/jvz2pfhz70m",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official model evaluation and threat research website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-019",
+    "name": "AI Benchmarks List: LLM & Agent Benchmarks | RL Research",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://www.rlresearch.ai/benchmarks/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official AI Benchmarks List: LLM & Agent Benchmarks | RL Research website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-020",
+    "name": "N/A",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://sophon.at/llms.txt",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official N/A website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "ai-unique-021",
+    "name": "OpenRSI Index",
+    "department": "ai",
+    "subcategory": "Artificial Intelligence",
+    "type": "Official website / technical resource",
+    "url": "https://index.openrsi.foundation/",
+    "description": "Artificial intelligence research, model development, datasets, evaluation and applied tools.",
+    "uses": "Official OpenRSI Index website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "ai",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-001",
+    "name": "Scotta Turboinstitut – Energy from the Heart of Europe",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.turboinstitut.com/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Scotta Turboinstitut – Energy from the Heart of Europe website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-002",
+    "name": "About company | Litostroj — Litostroj",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.litostroj.com/company",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official About company | Litostroj — Litostroj website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-003",
+    "name": "Who we are",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.ckdblansko.cz/en/about-us/who-we-are",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Who we are website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-004",
+    "name": "Hydropower Plant Manufacturer from South Tyrol | TROYER AG",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.troyer.it/en/company/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Hydropower Plant Manufacturer from South Tyrol | TROYER AG website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-005",
+    "name": "redesign of hydraulics for a kaplan turbine",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://hfm.tugraz.at/en/references/turbine/redesign-of-a-kaplan-turbine-hydraulic.html",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official redesign of hydraulics for a kaplan turbine website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-006",
+    "name": "kW River Hydroelectric | Projects | Verdantas",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://verdantas-website-public.azurewebsites.net/projects/hytn-project-research-project-award-kw-river-hydroelectric",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official kW River Hydroelectric | Projects | Verdantas website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-007",
+    "name": "Curlie - Business: Energy: Renewable: Hydro",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://curlie.org/en/Business/Energy/Renewable/Hydro/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Curlie - Business: Energy: Renewable: Hydro website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-008",
+    "name": "Home - Canadian Dam Association (CDA-ACB)",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://cda.ca/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Home - Canadian Dam Association (CDA-ACB) website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-009",
+    "name": "American Institute of Hydrology – The Society for Certification of Hydrology Professionals",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://aihydrology.org/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official American Institute of Hydrology – The Society for Certification of Hydrology Professionals website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-010",
+    "name": "IAHR",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.iahr.org/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official IAHR website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-011",
+    "name": "Homepage - International Water Resources Association",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.iwra.org/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Homepage - International Water Resources Association website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-012",
+    "name": "About Us - ANCOLD",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://ancold.org.au/about-us/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official About Us - ANCOLD website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-013",
+    "name": "About ICOLD – The Iranian National Committee on Large Dams (IRCOLD)",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://ircold.ir/en/about-icold/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official About ICOLD – The Iranian National Committee on Large Dams (IRCOLD) website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-014",
+    "name": "About - OWA",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://owa.ca/about/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official About - OWA website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-015",
+    "name": "Associations - Technical and Industry | Aquatic Informatics",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://aquaticinformatics.com/about-aquatic-informatics/aquatic-informatics-associations/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Associations - Technical and Industry | Aquatic Informatics website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-016",
+    "name": "Partners",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://hydropower-europe.eu/about-hydropower-europe/partners/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Partners website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-017",
+    "name": "ICID : Active National Committees/ Committee",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.icid.org/nc_active.html",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official ICID : Active National Committees/ Committee website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-018",
+    "name": "Hakkımızda – Hesiad",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://hesiad.org.tr/en/hakkimizda/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Hakkımızda – Hesiad website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-019",
+    "name": "Partners – Reservoir",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.reservoircenter.org/partners/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Partners – Reservoir website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-020",
+    "name": "Brazos River Authority (BRA) | Texas.gov",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.texas.gov/government-information/agency/brazos-river-authority-bra",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official Brazos River Authority (BRA) | Texas.gov website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "hydropower-unique-021",
+    "name": "The composition of the Scientific and Technical Council - Асоціація «Гідроенергетика України»",
+    "department": "hydropower",
+    "subcategory": "Hydropower Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.ukrhydropower.com.ua/en/scientific-and-technical-council/the-composition-of-the-scientific-and-technical-council/",
+    "description": "Hydropower engineering, water resources, dams, turbines and plant operation.",
+    "uses": "Official The composition of the Scientific and Technical Council - Асоціація «Гідроенергетика України» website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "hydropower",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-001",
+    "name": "Civil - Itasca Software",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://itascasoftware.com/industries/civil/",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Civil - Itasca Software website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-002",
+    "name": "Bridge Design Software by Viathor, Inc.",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "http://www.viathor.com/",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Bridge Design Software by Viathor, Inc. website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-003",
+    "name": "Civil Engineering | Tampere University",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.tuni.fi/en/tau/civil-engineering",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Civil Engineering | Tampere University website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-004",
+    "name": "Research in Civil Engineering - Civil Engineering - The University of Texas at Arlington",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.uta.edu/academics/schools-colleges/engineering/academics/departments/civil/research",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Research in Civil Engineering - Civil Engineering - The University of Texas at Arlington website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-005",
+    "name": "About | CBEI - Concrete Bridge Engineering Institute",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://cbei.engr.utexas.edu/about",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official About | CBEI - Concrete Bridge Engineering Institute website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-006",
+    "name": "Center of Excellence for Structural Durability | Civil and Construction Engineering | Western Michigan University",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://wmich.edu/civil-construction/structuraldurability",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Center of Excellence for Structural Durability | Civil and Construction Engineering | Western Michigan University website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-007",
+    "name": "Qualification tests | SMRL",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://smrl.usc.edu/testing-services/qualification-tests/",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Qualification tests | SMRL website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-008",
+    "name": "Research Institutions and laboratories-DEPARTMENT OF CIVIL ENGINEERING",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://www.civil.tsinghua.edu.cn/ceen/info/1052/1341.htm",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Research Institutions and laboratories-DEPARTMENT OF CIVIL ENGINEERING website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-009",
+    "name": "USDOT Steel Slag Initiative - Rutgers CAIT",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://cait.rutgers.edu/usdotsteelslag/",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official USDOT Steel Slag Initiative - Rutgers CAIT website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-010",
+    "name": "Research & Projects | UT San Antonio",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://klesse.utsa.edu/research/large-scale-testing-lab/projects.html",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Research & Projects | UT San Antonio website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "civil-unique-011",
+    "name": "Transportation Infrastructure Precast Innovation",
+    "department": "civil",
+    "subcategory": "Civil Engineering",
+    "type": "Official website / technical resource",
+    "url": "https://ws.engr.illinois.edu/sitemanager/getfile.asp?id=7854",
+    "description": "Structural, geotechnical, transportation, construction and infrastructure engineering.",
+    "uses": "Official Transportation Infrastructure Precast Innovation website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "civil",
+      "official website"
+    ]
+  },
+  {
+    "id": "electronics-unique-001",
+    "name": "Famous IC Manufacturers Logo List - ADI TI STM Microchip Bourns Marvell electronic components stock supplier",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website / technical resource",
+    "url": "https://hkhdelectronics.com/famous-ic-manufacturers-logo-list/",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronics test tools.",
+    "uses": "Official Famous IC Manufacturers Logo List - ADI TI STM Microchip Bourns Marvell electronic components stock supplier website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official website"
+    ]
+  },
+  {
+    "id": "electronics-unique-002",
+    "name": "嘉立创开放平台",
+    "department": "electronics",
+    "subcategory": "Electronics & Embedded Systems",
+    "type": "Official website / technical resource",
+    "url": "https://open.jlc.com/control-board/sdk-download",
+    "description": "Semiconductors, embedded systems, PCB design, sensors and electronics test tools.",
+    "uses": "Official 嘉立创开放平台 website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "electronics",
+      "official website"
+    ]
+  },
+  {
+    "id": "cloud-unique-001",
+    "name": "Leading Data Center and Colocation Services Provider | Csquare",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website / technical resource",
+    "url": "https://www.csquare.com/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and incident response.",
+    "uses": "Official Leading Data Center and Colocation Services Provider | Csquare website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official website"
+    ]
+  },
+  {
+    "id": "cloud-unique-002",
+    "name": "Colostor | Enterprise-Grade Colocation Across U.S. Markets",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website / technical resource",
+    "url": "https://colostor.com/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and incident response.",
+    "uses": "Official Colostor | Enterprise-Grade Colocation Across U.S. Markets website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official website"
+    ]
+  },
+  {
+    "id": "cloud-unique-003",
+    "name": "Stock Market Data Center Solution - Stock Exchange Connectivity Solution | Nasdaq",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website / technical resource",
+    "url": "https://www.nasdaq.com/products/north-american-markets/connectivity",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and incident response.",
+    "uses": "Official Stock Market Data Center Solution - Stock Exchange Connectivity Solution | Nasdaq website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official website"
+    ]
+  },
+  {
+    "id": "cloud-unique-004",
+    "name": "APCERT",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website / technical resource",
+    "url": "https://www.apcert.org/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and incident response.",
+    "uses": "Official APCERT website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official website"
+    ]
+  },
+  {
+    "id": "cloud-unique-005",
+    "name": "Homepage - Thailand Computer Emergency Response Team (ThaiCERT)",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website / technical resource",
+    "url": "https://www.thaicert.or.th/en/homepage/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and incident response.",
+    "uses": "Official Homepage - Thailand Computer Emergency Response Team (ThaiCERT) website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official website"
+    ]
+  },
+  {
+    "id": "cloud-unique-006",
+    "name": "About Us",
+    "department": "cloud",
+    "subcategory": "Cloud, Networking & Cybersecurity",
+    "type": "Official website / technical resource",
+    "url": "https://egcert.eg/about-us/",
+    "description": "Cloud infrastructure, data centers, networking, cybersecurity and incident response.",
+    "uses": "Official About Us website for technical information, products, research, standards or documentation.",
+    "audience": "Students, engineers, researchers, developers and industry professionals",
+    "status": "Pending verification",
+    "lastChecked": null,
+    "tags": [
+      "cloud",
+      "official website"
+    ]
   }
 ]
