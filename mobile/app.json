@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Technology Encyclopedia",
+    "slug": "technology-encyclopedia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "techencyclopedia",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.technologyencyclopedia.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.technologyencyclopedia.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#080d1c"
+      }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EXPO_PROJECT_ID"
+      }
+    }
+  }
+}
