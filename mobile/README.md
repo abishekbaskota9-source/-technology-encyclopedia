@@ -34,3 +34,18 @@ npx expo start
 - App signing credentials and store review approval.
 
 The source code and EAS profiles are prepared here; a store build or publication is not complete until the owner configures Expo and store credentials and the builds pass.
+
+## Free GitHub preview APK (no Expo account required)
+A test-installable Android debug APK can be built on GitHub Actions:
+1. Open https://github.com/abishekbaskota9-source/-technology-encyclopedia/actions/workflows/android-preview.yml
+2. Select **Run workflow**.
+3. Wait for the workflow to finish successfully.
+4. Open the completed run, scroll to **Artifacts**, and download `technology-encyclopedia-android-debug`.
+5. Extract the ZIP and install `app-debug.apk` on an Android device (allow installation from that source if Android asks).
+
+This is a debug/testing APK, not a Play Store release AAB. The workflow uses GitHub-hosted runners; public repository standard runners are generally available without a paid Expo account, subject to GitHub's current usage limits.
+
+## Store builds and cost boundary
+- Play Store production AAB: can be generated after Android release signing is configured. Google Play Console has its own developer registration fee.
+- App Store iOS release: requires Apple Developer Program membership and signing; a free GitHub workflow cannot bypass Apple's publishing requirements.
+- EAS cloud builds require an Expo account and are subject to Expo plan quotas. This project does not require EAS for the free Android debug APK route.
