@@ -6,17 +6,28 @@
     "subcategory": "Generative AI",
     "type": "Official platform",
     "url": "https://openai.com/",
-    "docs": "https://platform.openai.com/docs/",
+    "docs": "https://developers.openai.com/api/docs/guides/tools",
     "description": "AI research and deployment platform providing models and tools for language, reasoning, image, audio and developer applications.",
     "uses": "Build AI assistants, analyze information, generate content and integrate AI into software.",
     "audience": "Developers, researchers, businesses and learners",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
     "tags": [
       "LLM",
       "AI models",
       "API"
-    ]
+    ],
+    "industry": "Artificial intelligence and software",
+    "organizationType": "AI research and technology company",
+    "access": "Public documentation; API use requires an account and API credentials",
+    "pricing": "Usage-based API pricing; check current model and tool rates",
+    "pricingUrl": "https://platform.openai.com/pricing/",
+    "evidence": [
+      "https://developers.openai.com/api/docs/guides/tools",
+      "https://developers.openai.com/api/reference/resources/responses/methods/create",
+      "https://platform.openai.com/pricing/"
+    ],
+    "verificationNotes": "Official OpenAI API documentation and pricing page reviewed; the tools guide describes function calling, hosted tools and remote MCP integration."
   },
   {
     "id": "ai-002",
@@ -25,17 +36,26 @@
     "subcategory": "Machine learning ecosystem",
     "type": "Official platform",
     "url": "https://huggingface.co/",
-    "docs": "https://huggingface.co/docs",
+    "docs": "https://huggingface.co/docs/transformers/main/en/index",
     "description": "Platform for discovering, sharing and using machine-learning models, datasets and interactive demos.",
     "uses": "Explore pretrained models, datasets and demos.",
     "audience": "ML engineers, researchers and students",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
     "tags": [
       "models",
       "datasets",
       "transformers"
-    ]
+    ],
+    "industry": "Artificial intelligence and machine learning",
+    "organizationType": "AI platform and open-source ecosystem",
+    "access": "Public documentation; model and dataset access varies by license and repository gating",
+    "pricing": "Not stated in the reviewed Transformers documentation; hosted services may have separate terms",
+    "evidence": [
+      "https://huggingface.co/docs/transformers/main/en/index",
+      "https://huggingface.co/docs/transformers/main/en/index"
+    ],
+    "verificationNotes": "Official Transformers documentation reviewed; it covers text, vision, audio, video and multimodal model definitions and workflows."
   },
   {
     "id": "ai-003",
@@ -44,16 +64,26 @@
     "subcategory": "AI development",
     "type": "Documentation",
     "url": "https://ai.google.dev/",
-    "docs": "https://ai.google.dev/gemini-api/docs",
+    "docs": "https://ai.google.dev/gemini-api/docs/pricing/",
     "description": "Developer documentation for building applications with Google's generative AI models.",
     "uses": "Prototype generative AI applications and integrate model APIs.",
     "audience": "Developers and product teams",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
     "tags": [
       "Gemini",
       "API"
-    ]
+    ],
+    "industry": "Artificial intelligence and cloud software",
+    "organizationType": "Technology company and AI developer platform",
+    "access": "Public developer documentation; the pricing page lists free and paid tiers for supported models",
+    "pricing": "Model-specific token, audio and other modality pricing; check the live pricing page",
+    "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing/",
+    "evidence": [
+      "https://ai.google.dev/gemini-api/docs/pricing/",
+      "https://docs.cloud.google.com/docs/ai-ml"
+    ],
+    "verificationNotes": "Official Google AI developer pricing and Google Cloud AI/ML documentation reviewed; model prices and free-tier eligibility can change."
   },
   {
     "id": "ai-004",
@@ -257,16 +287,25 @@
     "subcategory": "Nepal hydropower regulation",
     "type": "Government resource",
     "url": "https://doed.gov.np/",
-    "docs": "https://doed.gov.np/category/manuals/",
+    "docs": "https://doed.gov.np/content/33/guidelines-for-operation-and-maintenance-of-hydropower/",
     "description": "Nepal government department publishing hydropower project information, guidelines and manuals.",
     "uses": "Consult national hydropower guidelines and technical publications.",
     "audience": "Hydropower developers and engineers",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
     "tags": [
       "Nepal",
       "hydropower"
-    ]
+    ],
+    "industry": "Hydropower and electricity infrastructure",
+    "organizationType": "Government regulator / technical department",
+    "access": "Public government publication",
+    "pricing": "No price stated on the reviewed publication page",
+    "evidence": [
+      "https://www.doed.gov.np/",
+      "https://doed.gov.np/content/33/guidelines-for-operation-and-maintenance-of-hydropower/"
+    ],
+    "verificationNotes": "Official Nepal Department of Electricity Development site and its hydropower, substation and transmission O&M guideline page reviewed."
   },
   {
     "id": "hydropower-002",
@@ -3586,12 +3625,22 @@
     "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
     "uses": "Use the official Kubernetes site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
     "tags": [
       "software",
       "official source"
-    ]
+    ],
+    "docs": "https://kubernetes.io/docs/concepts/index.html",
+    "industry": "Cloud-native infrastructure and software delivery",
+    "organizationType": "Open-source project",
+    "access": "Public documentation and open-source upstream project",
+    "pricing": "No price is stated for upstream Kubernetes documentation; managed cloud services and commercial distributions are separate",
+    "evidence": [
+      "https://kubernetes.io/docs/concepts/index.html",
+      "https://kubernetes.io/docs/concepts/workloads/"
+    ],
+    "verificationNotes": "Official Kubernetes documentation reviewed; the concepts and workloads pages describe containerized workloads, Pods and workload controllers."
   },
   {
     "id": "cloud-source-001",
@@ -19869,5 +19918,934 @@
       "animation",
       "Claude skill"
     ]
+  },
+  {
+    "id": "verified-20261201-001",
+    "name": "NIST AI Risk Management Framework",
+    "department": "ai",
+    "subcategory": "AI safety, governance and risk management",
+    "type": "Framework / guidance",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "docs": "https://airc.nist.gov/airmf-resources/airmf/",
+    "description": "NIST framework and implementation resources for managing risks to people, organizations and society across the AI lifecycle.",
+    "uses": "Structure AI governance, map and assess AI risks, and plan controls for trustworthy AI systems.",
+    "audience": "AI developers, risk teams, auditors, public agencies and enterprise governance teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "AI RMF",
+      "AI safety",
+      "governance",
+      "risk",
+      "trustworthy AI"
+    ],
+    "industry": "Cross-industry",
+    "organizationType": "Government standards and measurement institute",
+    "access": "Public framework and supporting resources",
+    "pricing": "Framework is publicly available; no product price stated.",
+    "evidence": [
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://airc.nist.gov/airmf-resources/airmf/"
+    ],
+    "verificationNotes": "Official NIST AI RMF page and AI Resource Center reviewed; NIST states the framework is voluntary and that a revision is in progress."
+  },
+  {
+    "id": "verified-20261201-002",
+    "name": "NVIDIA CUDA Toolkit Documentation",
+    "department": "ai",
+    "subcategory": "AI accelerators, GPU computing and parallel programming",
+    "type": "Developer documentation",
+    "url": "https://docs.nvidia.com/cuda/",
+    "docs": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+    "description": "Official documentation for CUDA, NVIDIA's GPU computing platform and programming model for accelerated applications.",
+    "uses": "Develop, optimize and profile GPU workloads used in deep learning, scientific computing and high-performance computing.",
+    "audience": "GPU programmers, AI engineers, HPC developers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "CUDA",
+      "GPU",
+      "AI chips",
+      "parallel computing",
+      "HPC"
+    ],
+    "industry": "AI infrastructure and high-performance computing",
+    "organizationType": "GPU and software vendor",
+    "access": "Public technical documentation; hardware and some software components are vendor-specific",
+    "pricing": "No price stated in the reviewed documentation.",
+    "evidence": [
+      "https://docs.nvidia.com/cuda/",
+      "https://docs.nvidia.com/cuda/cuda-programming-guide/"
+    ],
+    "verificationNotes": "Official NVIDIA CUDA Toolkit and Programming Guide pages reviewed; CUDA is a programming platform, not a standalone AI model."
+  },
+  {
+    "id": "verified-20261201-003",
+    "name": "OpenAI API — Tools and Agent Integration Guide",
+    "department": "ai",
+    "subcategory": "AI agents, tool calling and API integration",
+    "type": "API documentation",
+    "url": "https://developers.openai.com/api/docs/guides/tools",
+    "docs": "https://developers.openai.com/api/reference/resources/responses/methods/create",
+    "description": "Official developer guide for extending model responses with tools such as function calling, web search, file search and remote MCP servers.",
+    "uses": "Build tool-using assistants and agent workflows that connect models to application functions and external services.",
+    "audience": "AI application developers, software teams and platform engineers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Responses API",
+      "function calling",
+      "MCP",
+      "AI agents",
+      "tools"
+    ],
+    "industry": "AI software and enterprise automation",
+    "organizationType": "AI research and technology company",
+    "access": "Public documentation; API use requires an account and API credentials",
+    "pricing": "Usage-based API pricing; see official pricing page.",
+    "evidence": [
+      "https://developers.openai.com/api/docs/guides/tools",
+      "https://developers.openai.com/api/reference/resources/responses/methods/create",
+      "https://platform.openai.com/pricing/"
+    ],
+    "verificationNotes": "Official OpenAI guide, API reference and pricing page reviewed.",
+    "pricingUrl": "https://platform.openai.com/pricing/"
+  },
+  {
+    "id": "verified-20261201-004",
+    "name": "Google Cloud AI and ML Documentation",
+    "department": "ai",
+    "subcategory": "AI cloud platforms and machine learning services",
+    "type": "Documentation",
+    "url": "https://docs.cloud.google.com/docs/ai-ml",
+    "docs": "https://docs.cloud.google.com/docs/ai-ml",
+    "description": "Google Cloud documentation covering AI and machine-learning products, pretrained models, platforms and architecture resources.",
+    "uses": "Design AI/ML proof-of-concepts, train or deploy models, and integrate managed AI services into applications.",
+    "audience": "Cloud architects, ML engineers, data scientists and enterprise developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Google Cloud",
+      "AI platform",
+      "machine learning",
+      "MLOps"
+    ],
+    "industry": "Cloud and enterprise AI",
+    "organizationType": "Cloud service provider",
+    "access": "Public documentation; service use requires a Google Cloud account",
+    "pricing": "Cloud services may incur usage charges; check each service's pricing page.",
+    "evidence": [
+      "https://docs.cloud.google.com/docs/ai-ml"
+    ],
+    "verificationNotes": "Official Google Cloud AI and ML documentation reviewed; free-credit and always-free offers are subject to current eligibility and terms."
+  },
+  {
+    "id": "verified-20261201-005",
+    "name": "Microsoft Foundry Documentation",
+    "department": "ai",
+    "subcategory": "AI application and agent development platforms",
+    "type": "Documentation",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/",
+    "docs": "https://learn.microsoft.com/en-us/azure/foundry/",
+    "description": "Microsoft documentation for building, optimizing and governing AI applications and agents using Foundry models, SDKs and hosted agents.",
+    "uses": "Create AI applications, integrate models and develop or deploy agents within Azure-based workflows.",
+    "audience": "AI developers, cloud architects, enterprise platform teams and data scientists",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Microsoft Foundry",
+      "AI agents",
+      "AI platform",
+      "Azure"
+    ],
+    "industry": "Cloud and enterprise AI",
+    "organizationType": "Technology company and cloud provider",
+    "access": "Public documentation; Azure subscription and resource permissions may be required for service use",
+    "pricing": "Service pricing is not stated on the reviewed documentation landing page.",
+    "evidence": [
+      "https://learn.microsoft.com/en-us/azure/foundry/"
+    ],
+    "verificationNotes": "Official Microsoft Learn Foundry documentation reviewed; product naming and preview availability may change."
+  },
+  {
+    "id": "verified-20261201-006",
+    "name": "Siemens Industrial Operations X",
+    "department": "industry",
+    "subcategory": "Industry 4.0, IT/OT convergence and industrial automation",
+    "type": "Corporate technology portfolio",
+    "url": "https://press.siemens.com/global/en/pressrelease/industrial-operations-x-brings-cutting-edge-it-and-ai-industrial-automation",
+    "description": "Siemens describes Industrial Operations X as an interoperable portfolio combining industrial automation with IT, edge, cloud, low-code and AI capabilities.",
+    "uses": "Explore production engineering, execution and optimization, and IT/OT convergence in industrial plants.",
+    "audience": "Manufacturers, plant operators, industrial automation engineers and system integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Industry 4.0",
+      "IT/OT",
+      "industrial automation",
+      "edge",
+      "digital operations"
+    ],
+    "industry": "Manufacturing and industrial operations",
+    "organizationType": "Industrial technology vendor",
+    "access": "Public corporate announcement; products and services are commercial",
+    "pricing": "Pricing is not stated in the reviewed announcement.",
+    "evidence": [
+      "https://press.siemens.com/global/en/pressrelease/industrial-operations-x-brings-cutting-edge-it-and-ai-industrial-automation"
+    ],
+    "verificationNotes": "Official Siemens corporate announcement reviewed; it is a 2023 portfolio announcement, so current product names and availability should be rechecked before procurement."
+  },
+  {
+    "id": "verified-20261201-007",
+    "name": "Rockwell Automation FactoryTalk Software",
+    "department": "industry",
+    "subcategory": "Industrial automation software and manufacturing operations",
+    "type": "Commercial software portfolio",
+    "url": "https://www.rockwellautomation.com/en-mde/products/software/factorytalk.view.html",
+    "description": "FactoryTalk is a Rockwell Automation software portfolio supporting industrial applications from edge and on-premises environments through cloud-connected operations.",
+    "uses": "Support industrial application design, manufacturing operations, monitoring and maintenance workflows.",
+    "audience": "Manufacturers, controls engineers, plant IT/OT teams and system integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "FactoryTalk",
+      "industrial software",
+      "IIoT",
+      "manufacturing",
+      "automation"
+    ],
+    "industry": "Manufacturing and industrial automation",
+    "organizationType": "Industrial automation vendor",
+    "access": "Commercial product portfolio; contact vendor for licensing and regional availability",
+    "pricing": "Pricing is not stated on the reviewed product page.",
+    "evidence": [
+      "https://www.rockwellautomation.com/en-mde/products/software/factorytalk.view.html"
+    ],
+    "verificationNotes": "Official Rockwell Automation FactoryTalk product page reviewed; portfolio components and licensing differ by product."
+  },
+  {
+    "id": "verified-20261201-008",
+    "name": "SAP Cloud ERP",
+    "department": "industry",
+    "subcategory": "ERP and enterprise business systems",
+    "type": "Commercial enterprise platform",
+    "url": "https://www.sap.com/products/erp.html",
+    "docs": "https://help.sap.com/docs/",
+    "description": "SAP Cloud ERP supports core enterprise processes such as finance, procurement, sales, supply chain and related business operations, with embedded analytics and AI features described by SAP.",
+    "uses": "Coordinate enterprise resources, financial operations, procurement and supply-chain processes through an integrated ERP system.",
+    "audience": "Large enterprises, mid-market organizations, finance, operations and supply-chain teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ERP",
+      "finance",
+      "procurement",
+      "supply chain",
+      "enterprise AI"
+    ],
+    "industry": "Cross-industry enterprise operations",
+    "organizationType": "Enterprise software vendor",
+    "access": "Commercial cloud software; request a vendor demo",
+    "pricing": "Pricing is not stated on the reviewed product page.",
+    "evidence": [
+      "https://www.sap.com/products/erp.html",
+      "https://help.sap.com/docs/"
+    ],
+    "verificationNotes": "Official SAP ERP product page and SAP Help Portal reviewed; product packaging and capabilities vary by edition and contract."
+  },
+  {
+    "id": "verified-20261201-009",
+    "name": "SAP Help Portal",
+    "department": "industry",
+    "subcategory": "Enterprise software documentation",
+    "type": "Official documentation portal",
+    "url": "https://help.sap.com/docs/",
+    "description": "SAP's official documentation portal for product setup, administration, feature guidance, release information and technical references.",
+    "uses": "Find product-specific configuration, implementation, administration and troubleshooting guidance for SAP systems.",
+    "audience": "SAP administrators, consultants, developers and enterprise users",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "SAP",
+      "ERP",
+      "SCM",
+      "HCM",
+      "enterprise documentation"
+    ],
+    "industry": "Cross-industry enterprise software",
+    "organizationType": "Enterprise software vendor",
+    "access": "Public documentation portal; individual product access may require a licensed SAP environment",
+    "pricing": "No general documentation price stated.",
+    "evidence": [
+      "https://help.sap.com/docs/"
+    ],
+    "verificationNotes": "Official SAP Help Portal reviewed; each product's documentation and access requirements differ."
+  },
+  {
+    "id": "verified-20261201-010",
+    "name": "AWS IoT SiteWise",
+    "department": "industry",
+    "subcategory": "Industrial IoT, asset models and digital operations",
+    "type": "Cloud industrial IoT service",
+    "url": "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/",
+    "docs": "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/industrial-data-ingestion.html",
+    "description": "AWS IoT SiteWise collects, models, stores, analyzes and visualizes industrial equipment and process data, including edge-to-cloud ingestion.",
+    "uses": "Build industrial asset models, ingest equipment data, create metrics and alarms, and visualize multi-site operations.",
+    "audience": "Industrial operators, OT engineers, manufacturing data teams and cloud architects",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IIoT",
+      "digital twin",
+      "industrial data",
+      "OPC UA",
+      "edge computing"
+    ],
+    "industry": "Manufacturing, energy and industrial facilities",
+    "organizationType": "Cloud service provider",
+    "access": "Public documentation; use requires an AWS account and service configuration",
+    "pricing": "Usage-based AWS service pricing; consult current AWS pricing.",
+    "evidence": [
+      "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/",
+      "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/industrial-data-ingestion.html"
+    ],
+    "verificationNotes": "Official AWS IoT SiteWise user guide reviewed; some edge features and protocol integrations have service-specific constraints."
+  },
+  {
+    "id": "verified-20261201-011",
+    "name": "Salesforce Developer Portal",
+    "department": "industry",
+    "subcategory": "CRM platform APIs and enterprise integration",
+    "type": "Developer platform and documentation",
+    "url": "https://developer.salesforce.com/",
+    "docs": "https://developer.salesforce.com/developer-centers",
+    "description": "Salesforce's official developer ecosystem for extending the platform with APIs, Apex, Lightning Web Components, integration tools and developer resources.",
+    "uses": "Build CRM extensions, integrate customer data and business workflows, and create custom Salesforce applications.",
+    "audience": "CRM administrators, developers, enterprise integration teams and solution architects",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "CRM",
+      "Salesforce",
+      "Apex",
+      "APIs",
+      "enterprise software"
+    ],
+    "industry": "Customer relationship management and enterprise applications",
+    "organizationType": "Enterprise software vendor",
+    "access": "Public developer resources; platform orgs and some capabilities require account or subscription",
+    "pricing": "Platform pricing is not stated on the reviewed developer pages.",
+    "evidence": [
+      "https://developer.salesforce.com/",
+      "https://developer.salesforce.com/developer-centers",
+      "https://developer.salesforce.com/docs/platform/headless-get-started/guide/headless-toolkit-core-concepts.html"
+    ],
+    "verificationNotes": "Official Salesforce developer portal and developer-centre pages reviewed; this record describes developer resources, not a standalone CRM subscription."
+  },
+  {
+    "id": "verified-20261201-012",
+    "name": "Autodesk Civil 3D",
+    "department": "civil",
+    "subcategory": "Civil infrastructure design and BIM/CAD",
+    "type": "Commercial engineering software",
+    "url": "https://www.autodesk.com/products/civil-3d/overview",
+    "docs": "https://forge.autodesk.com/developer/overview/civil-3d",
+    "description": "Civil 3D is model-based civil engineering design software for land development, water and transportation infrastructure.",
+    "uses": "Design and document grading, surfaces, corridors, drainage and infrastructure projects in a model-based environment.",
+    "audience": "Civil engineers, infrastructure designers, surveyors and engineering consultancies",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Civil 3D",
+      "CAD",
+      "BIM",
+      "roads",
+      "drainage",
+      "infrastructure"
+    ],
+    "industry": "Civil engineering, transportation and water infrastructure",
+    "organizationType": "Engineering software vendor",
+    "access": "Commercial subscription software",
+    "pricing": "Pricing varies by subscription and region; see Autodesk account or sales channel.",
+    "evidence": [
+      "https://www.autodesk.com/products/civil-3d/overview",
+      "https://forge.autodesk.com/developer/overview/civil-3d"
+    ],
+    "verificationNotes": "Official Autodesk Civil 3D product and developer API pages reviewed; exact functionality depends on version and subscription."
+  },
+  {
+    "id": "verified-20261201-013",
+    "name": "Autodesk Civil 3D API",
+    "department": "civil",
+    "subcategory": "Civil engineering software APIs and automation",
+    "type": "Developer documentation",
+    "url": "https://forge.autodesk.com/developer/overview/civil-3d",
+    "description": "Autodesk documents .NET, COM and C++ customization routes for automating Civil 3D tasks, accessing model objects and integrating with other design software.",
+    "uses": "Build Civil 3D plug-ins, automate design workflows and connect civil-engineering model data to other tools.",
+    "audience": "Civil software developers, CAD managers and engineering automation teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Civil 3D API",
+      "AutoCAD",
+      ".NET",
+      "COM",
+      "engineering automation"
+    ],
+    "industry": "Civil engineering software",
+    "organizationType": "Engineering software vendor",
+    "access": "Public developer overview; software SDK and product use require applicable Autodesk access",
+    "pricing": "No API price stated on the reviewed overview.",
+    "evidence": [
+      "https://forge.autodesk.com/developer/overview/civil-3d"
+    ],
+    "verificationNotes": "Official Autodesk Platform Services Civil 3D API overview reviewed; the page describes supported API families and links to version-specific guides."
+  },
+  {
+    "id": "verified-20261201-014",
+    "name": "IEEE 1010-2022 — Guide for Control of Hydroelectric Power Plants",
+    "department": "hydropower",
+    "subcategory": "Hydropower plant control and monitoring",
+    "type": "Active engineering standard",
+    "url": "https://standards.ieee.org/ieee/1010/5900/",
+    "description": "IEEE 1010-2022 describes practices for hydroelectric plant control logic, system configurations, control modes and monitoring requirements for conventional and pumped-storage plants.",
+    "uses": "Use as a reference when specifying, designing, reviewing or modernizing hydropower plant control systems.",
+    "audience": "Hydropower electrical engineers, control-system engineers, plant operators and consultants",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IEEE 1010",
+      "hydropower",
+      "plant control",
+      "SCADA",
+      "protection"
+    ],
+    "industry": "Hydropower generation and plant automation",
+    "organizationType": "Standards development organization",
+    "access": "Standard status is listed as Active; full text requires paid or subscription access",
+    "pricing": "Purchase or subscription access is required for the full standard.",
+    "evidence": [
+      "https://standards.ieee.org/ieee/1010/5900/"
+    ],
+    "verificationNotes": "Official IEEE Standards Association record reviewed; it identifies IEEE 1010-2022 as Active and states subscription/purchase access."
+  },
+  {
+    "id": "verified-20261201-015",
+    "name": "FERC Hydropower Regulatory Portal",
+    "department": "hydropower",
+    "subcategory": "Hydropower regulation, licensing and dam safety",
+    "type": "Government regulatory resource",
+    "url": "https://ferc.gov/hydropower",
+    "docs": "https://ferc.gov/licensing",
+    "description": "FERC explains its US federal responsibilities for licensing, relicensing and oversight of non-federal hydropower projects, including dam safety and environmental monitoring.",
+    "uses": "Research US hydropower licensing pathways, regulatory oversight and project authorization resources.",
+    "audience": "Hydropower developers, owners, engineers, environmental specialists and regulators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "FERC",
+      "hydropower",
+      "licensing",
+      "dam safety",
+      "regulation"
+    ],
+    "industry": "Hydropower and water infrastructure",
+    "organizationType": "Government regulator",
+    "access": "Public regulatory information",
+    "pricing": "No price stated for public regulatory guidance; licensing requirements depend on jurisdiction and project.",
+    "evidence": [
+      "https://ferc.gov/hydropower",
+      "https://ferc.gov/licensing"
+    ],
+    "verificationNotes": "Official FERC hydropower and licensing pages reviewed; US federal jurisdiction only—this is not Nepal licensing guidance."
+  },
+  {
+    "id": "verified-20261201-016",
+    "name": "FERC Hydropower Licensing",
+    "department": "hydropower",
+    "subcategory": "Hydropower project licensing and compliance",
+    "type": "Government regulatory guidance",
+    "url": "https://ferc.gov/licensing",
+    "description": "FERC's licensing portal describes hydropower licensing, relicensing, preliminary permits and project authorization resources.",
+    "uses": "Identify US licensing pathways and track public information about active and pending hydropower authorizations.",
+    "audience": "Hydropower developers, project owners, legal teams and engineering consultants",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "FERC licensing",
+      "hydropower projects",
+      "permits",
+      "relicensing"
+    ],
+    "industry": "Hydropower development",
+    "organizationType": "Government regulator",
+    "access": "Public government information",
+    "pricing": "No price stated for the public portal; project-specific regulatory costs are separate.",
+    "evidence": [
+      "https://ferc.gov/licensing"
+    ],
+    "verificationNotes": "Official FERC licensing page reviewed; it is US-specific and must not be treated as Nepal's regulatory process."
+  },
+  {
+    "id": "verified-20261201-017",
+    "name": "DoED Design Guidelines for Headworks of Hydropower Projects",
+    "department": "hydropower",
+    "subcategory": "Hydropower civil works and headworks design",
+    "type": "Government technical guideline",
+    "url": "https://doed.gov.np/content/31/design-guidelines-for-headworks-of-hydropower-projects/",
+    "description": "Nepal's Department of Electricity Development publishes technical guidance for planning and laying out hydropower headworks, including site-specific considerations.",
+    "uses": "Support early-stage planning and engineering review of run-of-river hydropower headworks in Nepal.",
+    "audience": "Hydropower civil engineers, developers, consultants and project reviewers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Nepal",
+      "headworks",
+      "hydropower design",
+      "civil engineering"
+    ],
+    "industry": "Hydropower civil infrastructure",
+    "organizationType": "Government technical department",
+    "access": "Public government guideline",
+    "pricing": "No price stated on the reviewed page.",
+    "evidence": [
+      "https://doed.gov.np/content/31/design-guidelines-for-headworks-of-hydropower-projects/",
+      "https://doed.gov.np/storage/listies/December2019/design-guidelines-for-headworks.pdf"
+    ],
+    "verificationNotes": "Official DoED guideline page and linked guideline PDF search result reviewed; site-specific engineering judgment remains necessary."
+  },
+  {
+    "id": "verified-20261201-018",
+    "name": "DoED Powerhouse Design Guidelines for Hydropower Projects (2018)",
+    "department": "hydropower",
+    "subcategory": "Hydropower powerhouse civil and mechanical design",
+    "type": "Government technical guideline",
+    "url": "https://doed.gov.np/content/34/powerhouse-design-guidelines-for-hydropower-projects--2018/",
+    "description": "Nepal's Department of Electricity Development publishes a technical guideline dedicated to powerhouse design for hydropower projects.",
+    "uses": "Use as a Nepal-specific reference during hydropower powerhouse planning and design review.",
+    "audience": "Hydropower civil and mechanical engineers, project developers and consultants",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Nepal",
+      "powerhouse",
+      "hydropower design",
+      "mechanical engineering"
+    ],
+    "industry": "Hydropower generation infrastructure",
+    "organizationType": "Government technical department",
+    "access": "Public government guideline",
+    "pricing": "No price stated on the reviewed page.",
+    "evidence": [
+      "https://doed.gov.np/content/34/powerhouse-design-guidelines-for-hydropower-projects--2018/"
+    ],
+    "verificationNotes": "Official DoED publication page reviewed; confirm the applicable edition and any later amendments before design use."
+  },
+  {
+    "id": "verified-20261201-019",
+    "name": "DoED Hydropower Plant, Substation and Transmission O&M Guidelines (2017)",
+    "department": "hydropower",
+    "subcategory": "Hydropower operations and maintenance",
+    "type": "Government technical guideline",
+    "url": "https://doed.gov.np/content/33/guidelines-for-operation-and-maintenance-of-hydropower/",
+    "description": "Nepal's Department of Electricity Development publishes operation and maintenance guidance covering hydropower plants, substations and transmission lines.",
+    "uses": "Support O&M planning, maintenance procedures and technical reference work for Nepal's electricity infrastructure.",
+    "audience": "Hydropower operators, electrical engineers, maintenance teams and consultants",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Nepal",
+      "O&M",
+      "hydropower",
+      "substations",
+      "transmission"
+    ],
+    "industry": "Hydropower and electricity infrastructure",
+    "organizationType": "Government technical department",
+    "access": "Public government guideline",
+    "pricing": "No price stated on the reviewed page.",
+    "evidence": [
+      "https://doed.gov.np/content/33/guidelines-for-operation-and-maintenance-of-hydropower/"
+    ],
+    "verificationNotes": "Official DoED guideline page reviewed; confirm whether later updates or project-specific requirements apply."
+  },
+  {
+    "id": "verified-20261201-020",
+    "name": "NEA Generation Directorate",
+    "department": "hydropower",
+    "subcategory": "Hydropower generation operations and maintenance",
+    "type": "Public utility technical portal",
+    "url": "https://genrd.nea.org.np/en",
+    "description": "The Nepal Electricity Authority Generation Directorate describes its responsibility for operation and maintenance of NEA-owned hydropower stations and publishes plant and annual-report information.",
+    "uses": "Research NEA generation assets, plant O&M responsibilities and official electricity-sector publications.",
+    "audience": "Power engineers, hydropower operators, planners, researchers and public agencies",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Nepal",
+      "NEA",
+      "generation",
+      "hydropower O&M",
+      "annual reports"
+    ],
+    "industry": "Hydropower generation",
+    "organizationType": "State-owned public utility",
+    "access": "Public information portal",
+    "pricing": "No price stated for the public portal.",
+    "evidence": [
+      "https://genrd.nea.org.np/en",
+      "https://www.nea.org.np/en/contact-us"
+    ],
+    "verificationNotes": "Official NEA Generation Directorate and NEA contact pages reviewed; capacity and plant counts are time-sensitive and should be taken from dated reports."
+  },
+  {
+    "id": "verified-20261201-021",
+    "name": "NEA Distribution and Consumer Services Directorate",
+    "department": "electrical",
+    "subcategory": "Electricity distribution and consumer services",
+    "type": "Public utility technical portal",
+    "url": "https://dcsd.nea.org.np/en",
+    "description": "The Nepal Electricity Authority Distribution and Consumer Services Directorate describes national distribution operations, customer connections, billing and service centres.",
+    "uses": "Research electricity distribution operations, customer-service systems and distribution-network responsibilities in Nepal.",
+    "audience": "Distribution engineers, utility managers, energy researchers and consumers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Nepal",
+      "NEA",
+      "distribution",
+      "utility operations",
+      "billing"
+    ],
+    "industry": "Electricity distribution and utility services",
+    "organizationType": "State-owned public utility",
+    "access": "Public information portal",
+    "pricing": "No price stated for the public portal.",
+    "evidence": [
+      "https://dcsd.nea.org.np/en",
+      "https://www.nea.org.np/en/contact-us"
+    ],
+    "verificationNotes": "Official NEA Distribution and Consumer Services Directorate page reviewed; operational figures may change and require dated confirmation."
+  },
+  {
+    "id": "verified-20261201-022",
+    "name": "NEA Transmission Directorate",
+    "department": "electrical",
+    "subcategory": "High-voltage transmission, substations and grid operations",
+    "type": "Public utility technical portal",
+    "url": "https://transd.nea.org.np/en",
+    "description": "The Nepal Electricity Authority Transmission Directorate describes development, operation and maintenance of high-voltage transmission infrastructure, including lines and substations.",
+    "uses": "Research Nepal's transmission network, grid operations, substation development and transmission planning.",
+    "audience": "Power-system engineers, grid planners, utility managers and energy researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Nepal",
+      "NEA",
+      "transmission",
+      "substations",
+      "power system"
+    ],
+    "industry": "Electric power transmission",
+    "organizationType": "State-owned public utility",
+    "access": "Public information portal",
+    "pricing": "No price stated for the public portal.",
+    "evidence": [
+      "https://transd.nea.org.np/en",
+      "https://www.nea.org.np/en/contact-us"
+    ],
+    "verificationNotes": "Official NEA Transmission Directorate page and contact page reviewed; voltage levels and project status should be checked against current reports."
+  },
+  {
+    "id": "verified-20261201-023",
+    "name": "ASME Codes and Standards",
+    "department": "mechanical",
+    "subcategory": "Mechanical engineering standards and codes",
+    "type": "Standards catalogue",
+    "url": "https://www.asme.org/codes-standards",
+    "description": "ASME's standards portfolio covers mechanical-engineering areas including pressure technology, power plants, piping, construction equipment, elevators and related industrial systems.",
+    "uses": "Identify applicable engineering codes and standards for design, construction, inspection and safety work.",
+    "audience": "Mechanical engineers, manufacturers, inspectors, plant operators and compliance teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ASME",
+      "mechanical engineering",
+      "codes",
+      "standards",
+      "pressure vessels"
+    ],
+    "industry": "Mechanical engineering and industrial plant systems",
+    "organizationType": "Professional standards development organization",
+    "access": "Public catalogue; individual standards and publications may require purchase or membership access",
+    "pricing": "Many standards are paid; check the individual standard's access terms.",
+    "evidence": [
+      "https://www.asme.org/codes-standards",
+      "https://www.asme.org/codes-standards/asme-code-committee"
+    ],
+    "verificationNotes": "Official ASME standards catalogue and committee page reviewed; applicable editions and jurisdictional adoption must be checked for each project."
+  },
+  {
+    "id": "verified-20261201-024",
+    "name": "OpenFOAM Documentation",
+    "department": "mechanical",
+    "subcategory": "Computational fluid dynamics and numerical simulation",
+    "type": "Open-source software documentation",
+    "url": "https://www.openfoam.com/documentation/",
+    "docs": "https://www.openfoam.com/documentation/user-guide",
+    "description": "OpenFOAM documentation covers computational fluid dynamics workflows, including mesh preparation, physical models, numerical solvers and post-processing.",
+    "uses": "Simulate fluid flow, heat transfer and related continuum-mechanics problems in engineering and research.",
+    "audience": "Mechanical engineers, CFD analysts, researchers and engineering students",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OpenFOAM",
+      "CFD",
+      "simulation",
+      "fluid mechanics",
+      "open source"
+    ],
+    "industry": "Mechanical engineering, energy and process industries",
+    "organizationType": "Open-source software project / vendor ecosystem",
+    "access": "Public documentation; software licensing and distribution terms should be checked for the selected edition",
+    "pricing": "No documentation price stated; commercial support and distributions may differ.",
+    "evidence": [
+      "https://www.openfoam.com/documentation/",
+      "https://www.openfoam.com/documentation/user-guide"
+    ],
+    "verificationNotes": "Official OpenFOAM documentation and user guide reviewed; solver choice and model validity are case-dependent."
+  },
+  {
+    "id": "verified-20261201-025",
+    "name": "HL7 FHIR Specification",
+    "department": "industry",
+    "subcategory": "Healthcare IT and interoperable health data",
+    "type": "Healthcare interoperability standard",
+    "url": "https://hl7.org/fhir/",
+    "description": "FHIR is a healthcare data-exchange standard published by HL7, with structured resources and implementation guidance for interoperable health information systems.",
+    "uses": "Design interoperable clinical, administrative and patient-facing systems that exchange healthcare data using FHIR resources and APIs.",
+    "audience": "Health IT developers, hospitals, EHR vendors, integration teams and health informaticians",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "FHIR",
+      "HL7",
+      "healthcare IT",
+      "interoperability",
+      "clinical data"
+    ],
+    "industry": "Healthcare technology",
+    "organizationType": "Nonprofit standards development organization",
+    "access": "Public specification; implementation and certification services may have separate costs",
+    "pricing": "No price stated for the public specification.",
+    "evidence": [
+      "https://hl7.org/fhir/"
+    ],
+    "verificationNotes": "Official HL7 FHIR specification landing page reviewed; the page identifies R5 as the current published version shown there, with prior versions also listed."
+  },
+  {
+    "id": "verified-20261201-026",
+    "name": "GitHub Docs",
+    "department": "software",
+    "subcategory": "Software collaboration, version control and DevOps",
+    "type": "Official documentation portal",
+    "url": "https://docs.github.com/en",
+    "description": "GitHub Docs covers repositories, pull requests, collaboration, Actions, security, Copilot, APIs and enterprise administration.",
+    "uses": "Manage source code, review changes, automate CI/CD and operate collaborative software-development workflows.",
+    "audience": "Software developers, DevOps engineers, maintainers, security teams and enterprise administrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "GitHub",
+      "Git",
+      "repositories",
+      "CI/CD",
+      "DevOps",
+      "security"
+    ],
+    "industry": "Software engineering and developer platforms",
+    "organizationType": "Developer platform vendor",
+    "access": "Public documentation; product capabilities vary by plan and organization settings",
+    "pricing": "Product pricing is not stated on the documentation landing page.",
+    "evidence": [
+      "https://docs.github.com/en",
+      "https://docs.github.com/en/get-started/using-github-docs/github-docs-api"
+    ],
+    "verificationNotes": "Official GitHub Docs and its documentation API page reviewed; feature availability and pricing depend on the GitHub plan."
+  },
+  {
+    "id": "verified-20261201-027",
+    "name": "Linux Kernel Documentation",
+    "department": "software",
+    "subcategory": "Operating systems, kernel APIs and device drivers",
+    "type": "Official technical documentation",
+    "url": "https://docs.kernel.org/",
+    "description": "The Linux kernel documentation tree includes development-process guidance, internal APIs, driver interfaces, subsystem documentation, firmware and architecture-specific material.",
+    "uses": "Develop, configure, debug and integrate Linux kernel components and hardware drivers.",
+    "audience": "Kernel developers, embedded engineers, system programmers and hardware vendors",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Linux",
+      "kernel",
+      "drivers",
+      "operating systems",
+      "embedded"
+    ],
+    "industry": "Operating systems and embedded computing",
+    "organizationType": "Open-source project",
+    "access": "Public technical documentation and open-source project",
+    "pricing": "No price stated for the documentation; commercial support is separate.",
+    "evidence": [
+      "https://docs.kernel.org/"
+    ],
+    "verificationNotes": "Official Linux Kernel documentation tree reviewed; maintainers note that the documentation remains a work in progress."
+  },
+  {
+    "id": "verified-20261201-028",
+    "name": "MDN Web Docs",
+    "department": "software",
+    "subcategory": "Web development, standards and browser APIs",
+    "type": "Technical documentation portal",
+    "url": "https://developer.mozilla.org/en-US/docs/Web",
+    "description": "MDN provides reference documentation for HTML, CSS, JavaScript, Web APIs, HTTP, accessibility, security and other web platform technologies.",
+    "uses": "Build, debug and maintain websites and web applications using browser-platform standards and APIs.",
+    "audience": "Frontend developers, web engineers, technical writers and browser-platform learners",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Web APIs",
+      "HTTP",
+      "web development"
+    ],
+    "industry": "Web software and digital services",
+    "organizationType": "Open documentation project supported by Mozilla and contributors",
+    "access": "Public documentation",
+    "pricing": "Public documentation; no price stated.",
+    "evidence": [
+      "https://developer.mozilla.org/en-US/docs/Web"
+    ],
+    "verificationNotes": "Official MDN Web Docs landing page reviewed; it identifies the web technologies and API references covered."
+  },
+  {
+    "id": "verified-20261201-029",
+    "name": "Arduino Documentation",
+    "department": "electronics",
+    "subcategory": "Embedded systems, microcontrollers and IoT",
+    "type": "Official hardware and software documentation",
+    "url": "https://docs.arduino.cc/",
+    "description": "Arduino's official documentation covers boards, software, cloud, programming, libraries and examples for building connected electronic projects.",
+    "uses": "Prototype embedded devices, sensor systems, microcontroller projects and connected IoT applications.",
+    "audience": "Electronics engineers, embedded developers, makers, educators and prototyping teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Arduino",
+      "microcontrollers",
+      "embedded",
+      "sensors",
+      "IoT"
+    ],
+    "industry": "Electronics and embedded systems",
+    "organizationType": "Electronics platform and hardware vendor",
+    "access": "Public documentation; board hardware and some cloud services are commercial",
+    "pricing": "No general documentation price stated; hardware and cloud service pricing varies.",
+    "evidence": [
+      "https://docs.arduino.cc/"
+    ],
+    "verificationNotes": "Official Arduino Documentation page reviewed; it links hardware, software, cloud and programming sections."
+  },
+  {
+    "id": "verified-20261201-030",
+    "name": "ROS 2 Documentation Source Repository",
+    "department": "robotics",
+    "subcategory": "Robot operating system and robotics middleware",
+    "type": "Official open-source documentation repository",
+    "url": "https://github.com/ros2/ros2_documentation",
+    "docs": "https://github.com/ros2/ros2_documentation/blob/rolling/source/index.rst",
+    "description": "The ROS 2 project documentation source describes the robotics middleware, supported concepts, installation guidance and developer workflows.",
+    "uses": "Build robot applications using nodes, topics, services, actions and supported client libraries.",
+    "audience": "Robotics developers, research labs, autonomous-systems teams and integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ROS 2",
+      "robotics",
+      "middleware",
+      "nodes",
+      "topics",
+      "services"
+    ],
+    "industry": "Robotics and autonomous systems",
+    "organizationType": "Open-source project",
+    "access": "Public repository and documentation source",
+    "pricing": "No price stated for the open-source documentation.",
+    "evidence": [
+      "https://github.com/ros2/ros2_documentation",
+      "https://github.com/ros2/ros2_documentation/blob/rolling/source/index.rst"
+    ],
+    "verificationNotes": "Official ROS 2 documentation repository reviewed; the docs.ros.org host returned automated access denial during this check, so the repository source was used as primary evidence.",
+    "repository": "https://github.com/ros2/ros2_documentation"
+  },
+  {
+    "id": "verified-20261201-031",
+    "name": "Universal Robots URScript Developer Documentation",
+    "department": "robotics",
+    "subcategory": "Industrial robot programming and cobot integration",
+    "type": "Vendor developer documentation",
+    "url": "https://www.universal-robots.com/developer/urscript/",
+    "description": "URScript is Universal Robots' programming language for controlling its robot arms and creating more advanced robot-program flows beyond graphical programming alone.",
+    "uses": "Program robot arms, integrate external systems and implement custom motion or process logic.",
+    "audience": "Robotics engineers, automation integrators, machine builders and cobot developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "URScript",
+      "robotics",
+      "cobots",
+      "robot programming",
+      "industrial automation"
+    ],
+    "industry": "Industrial robotics and manufacturing",
+    "organizationType": "Industrial robot manufacturer",
+    "access": "Public developer guidance; robot hardware and related software are commercial",
+    "pricing": "No price stated on the reviewed developer page.",
+    "evidence": [
+      "https://www.universal-robots.com/developer/urscript/",
+      "https://www.universal-robots.com/developer/"
+    ],
+    "verificationNotes": "Official Universal Robots developer page reviewed; URScript execution and communication options depend on controller and robot configuration."
+  },
+  {
+    "id": "verified-20261201-032",
+    "name": "Microsoft Azure Documentation",
+    "department": "cloud",
+    "subcategory": "Cloud infrastructure, networking, data and security",
+    "type": "Official cloud documentation portal",
+    "url": "https://learn.microsoft.com/azure",
+    "description": "Microsoft Azure documentation covers cloud services and architecture areas including compute, containers, databases, developer tools, networking, security, IoT and AI.",
+    "uses": "Design, deploy, secure and operate cloud infrastructure and application services on Azure.",
+    "audience": "Cloud architects, developers, IT administrators, DevOps and security teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Azure",
+      "cloud computing",
+      "networking",
+      "security",
+      "databases",
+      "IoT"
+    ],
+    "industry": "Cloud infrastructure and enterprise IT",
+    "organizationType": "Cloud service provider",
+    "access": "Public documentation; service use requires an Azure subscription and resources",
+    "pricing": "Usage-based service pricing; check each Azure product's current pricing.",
+    "evidence": [
+      "https://learn.microsoft.com/azure"
+    ],
+    "verificationNotes": "Official Microsoft Learn Azure documentation landing page reviewed; availability and prices depend on region, service and subscription."
   }
 ]
