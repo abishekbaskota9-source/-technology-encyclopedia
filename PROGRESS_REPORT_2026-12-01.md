@@ -64,3 +64,26 @@ The immediately preceding batch added 8 records:
 3. Verify pending records against their dedicated primary pages.
 4. Run duplicate and required-field checks after each database merge.
 5. Continue publishing actual counts and commit references; do not claim the 10,000 target until the database reaches it.
+
+## Update — 2026-12-01 (additional curated batch)
+
+- Total resources: **1237**
+- Newly added in this batch: **16**
+- Verified: **67**
+- Pending verification: **1170**
+- Duplicate IDs: **0**
+- Duplicate canonical URLs: **0**
+
+New entries cover NIST technical publications and standards resources, IEEE standards search, NIST cybersecurity publications, NASA technical reports, DOE/OSTI research discovery and datasets, Science.gov, USGS geologic mapping and science-data repositories, and water/strong-motion engineering data. Some direct service endpoints remain marked Pending where the official parent catalogue was reviewed but the endpoint itself needs direct validation.
+
+Department counts after this update:
+- ai: 138
+- civil: 128
+- cloud: 115
+- electrical: 113
+- electronics: 108
+- hydropower: 139
+- industry: 139
+- mechanical: 114
+- robotics: 117
+- software: 126
