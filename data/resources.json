@@ -22537,5 +22537,146 @@
     ],
     "verificationNotes": "NIST Open Data Program confirms a Software Database exists; the exact current endpoint path needs direct confirmation.",
     "id": "industry-027"
+  },
+  {
+    "id": "civil-007",
+    "name": "NOAA National Centers for Environmental Information (NCEI)",
+    "department": "civil",
+    "subcategory": "Climate, ocean, coastal and geophysical datasets",
+    "type": "Government scientific data archive",
+    "url": "https://www.ncei.noaa.gov/",
+    "docs": "https://www.ncei.noaa.gov/access",
+    "description": "NOAA's national archive providing access to climate, oceanographic, coastal, atmospheric and geophysical data from observing systems and research programs.",
+    "uses": "Obtain environmental datasets for infrastructure planning, hydrology, coastal engineering, climate risk assessment and geospatial analysis.",
+    "audience": "Civil and environmental engineers, climate scientists, planners, researchers and public agencies",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NOAA",
+      "climate data",
+      "ocean data",
+      "geophysics",
+      "environment"
+    ],
+    "industry": "Environmental science and infrastructure",
+    "organizationType": "United States government scientific data centre",
+    "access": "Public data access; NOAA notes that cloud migration may temporarily affect some portals and update cycles",
+    "evidence": [
+      "https://www.ncei.noaa.gov/"
+    ],
+    "verificationNotes": "Official NCEI homepage reviewed; it identifies its climate, coastal, oceanographic and geophysical data archive and currently flags a cloud migration affecting some access portals."
+  },
+  {
+    "id": "civil-008",
+    "name": "FAA Data & Research",
+    "department": "civil",
+    "subcategory": "Aviation infrastructure, safety and transport datasets",
+    "type": "Government aviation data portal",
+    "url": "https://www.faa.gov/data_research",
+    "docs": "https://www.faa.gov/data_research",
+    "description": "Federal Aviation Administration index of research outputs, aviation data and statistics, accident and incident reports, airport operations, commercial space data, forecasts, passenger and cargo information, and technical research.",
+    "uses": "Research aviation infrastructure, airport operations, safety performance, air transport demand and aerospace systems.",
+    "audience": "Aviation engineers, transport planners, researchers, airlines, airports and public agencies",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "FAA",
+      "aviation",
+      "airport data",
+      "transport",
+      "aerospace"
+    ],
+    "industry": "Aviation and transport infrastructure",
+    "organizationType": "United States government aviation regulator",
+    "access": "Public portal; individual datasets and tools may have their own access conditions",
+    "evidence": [
+      "https://www.faa.gov/data_research"
+    ],
+    "verificationNotes": "Official FAA Data & Research page reviewed; it lists aviation statistics, accident reports, airport operations, commercial space data, forecasts and technical research."
+  },
+  {
+    "id": "civil-009",
+    "name": "Bureau of Transportation Statistics — Statistical Products and Data",
+    "department": "civil",
+    "subcategory": "Transport systems, freight, mobility and infrastructure statistics",
+    "type": "Government transportation data catalogue",
+    "url": "https://www.bts.gov/browse-statistical-products-and-data",
+    "docs": "https://www.bts.gov/browse-statistical-products-and-data",
+    "description": "U.S. Bureau of Transportation Statistics catalogue of transport databases, surveys, reports, statistical tools and datasets covering aviation, freight, passenger travel, transit, ports, supply chains and transport infrastructure.",
+    "uses": "Analyze freight flows, passenger mobility, transportation networks, logistics performance and infrastructure trends.",
+    "audience": "Transport and civil engineers, logistics analysts, planners, researchers and government agencies",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "BTS",
+      "transportation statistics",
+      "freight",
+      "logistics",
+      "infrastructure"
+    ],
+    "industry": "Transportation and logistics",
+    "organizationType": "United States government statistical agency",
+    "access": "Public catalogue and statistical products; some underlying datasets may have separate terms",
+    "evidence": [
+      "https://www.bts.gov/browse-statistical-products-and-data"
+    ],
+    "verificationNotes": "Official BTS catalogue reviewed; it lists statistical products including freight analysis, transportation statistics, transit maps, ports, passenger travel and supply-chain indicators."
+  },
+  {
+    "id": "software-009",
+    "name": "W3C Web Standards",
+    "department": "software",
+    "subcategory": "Web platform specifications and interoperability standards",
+    "type": "International standards body resource",
+    "url": "https://www.w3.org/standards/",
+    "docs": "https://www.w3.org/standards/",
+    "description": "World Wide Web Consortium directory explaining web standards, specifications, drafts, standards groups and developer resources for interoperable web technologies.",
+    "uses": "Reference standards and specifications for HTML-related platform technologies, CSS, SVG, WebRTC, accessibility, internationalization and web application interoperability.",
+    "audience": "Web developers, browser engineers, software architects, accessibility specialists and standards contributors",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "W3C",
+      "web standards",
+      "HTML",
+      "CSS",
+      "WebRTC",
+      "accessibility"
+    ],
+    "industry": "Web technology and software engineering",
+    "organizationType": "International web standards consortium",
+    "access": "Public standards and technical resources; participation in some groups may require membership or invited-expert status",
+    "evidence": [
+      "https://www.w3.org/standards/"
+    ],
+    "verificationNotes": "Official W3C Web Standards page reviewed; it describes standards and drafts, groups, and the open web platform, including CSS, SVG, WebRTC and APIs."
+  },
+  {
+    "id": "cloud-013",
+    "name": "RFC Editor — Internet Standards and Protocol Specifications",
+    "department": "cloud",
+    "subcategory": "Internet protocols, networking standards and technical specifications",
+    "type": "Authoritative technical standards archive",
+    "url": "https://www.rfc-editor.org/",
+    "docs": "https://www.rfc-editor.org/",
+    "description": "Official publication and archive site for RFC documents produced through the IETF, IRTF, IAB and independent submission process, covering Internet protocols, standards, best current practices and informational specifications.",
+    "uses": "Research protocol behaviour, implement interoperable network services, consult Internet standards and review protocol errata and publication history.",
+    "audience": "Network engineers, protocol developers, cloud architects, cybersecurity professionals and computer science researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "RFC",
+      "IETF",
+      "Internet protocols",
+      "networking",
+      "standards"
+    ],
+    "industry": "Internet infrastructure and networking",
+    "organizationType": "Technical standards publication service",
+    "access": "Public RFC documents and search tools",
+    "evidence": [
+      "https://www.rfc-editor.org/"
+    ],
+    "verificationNotes": "Official RFC Editor homepage reviewed; it identifies itself as the official home of RFCs and explains that RFCs cover Internet standards and related technical material."
   }
 ]
