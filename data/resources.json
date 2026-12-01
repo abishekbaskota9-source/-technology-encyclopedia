@@ -22339,5 +22339,203 @@
     ],
     "verificationNotes": "Official ROS 2 GitHub organization and ROS Index reviewed; both identify ROS 2 as the open-source robot application software stack and link its documentation.",
     "id": "robotics-007"
+  },
+  {
+    "department": "industry",
+    "name": "IEEE Technology Navigator",
+    "subcategory": "Engineering and technology topic taxonomy",
+    "type": "Curated engineering knowledge and resource navigator",
+    "url": "https://technav.ieee.org/",
+    "docs": "https://technav.ieee.org/faq/",
+    "description": "IEEE curated reference platform organizing thousands of engineering and technology topics and aggregating related IEEE publications, conferences, standards, courses, videos and organizations.",
+    "uses": "Map technology domains, discover standards and research literature, and identify relevant professional organizations and learning resources.",
+    "audience": "Engineers, researchers, technology strategists, educators and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IEEE",
+      "technology taxonomy",
+      "engineering topics",
+      "standards",
+      "research"
+    ],
+    "evidence": [
+      "https://technav.ieee.org/faq/"
+    ],
+    "verificationNotes": "Official IEEE TechNav FAQ reviewed; it describes the topic taxonomy, linked resource types and public API.",
+    "id": "industry-022"
+  },
+  {
+    "department": "industry",
+    "name": "IEEE DataPort",
+    "subcategory": "Engineering and scientific research datasets",
+    "type": "Research data repository",
+    "url": "https://ieee-dataport.org/",
+    "docs": "https://ieee-dataport.org/",
+    "description": "IEEE research data platform for storing, searching, accessing and managing datasets across AI, communications, power and energy, biomedical science, sensors, transportation and other fields.",
+    "uses": "Find and cite technical datasets, share research data and support reproducible engineering studies.",
+    "audience": "Academic researchers, engineers, data scientists and institutions",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IEEE DataPort",
+      "research data",
+      "datasets",
+      "engineering",
+      "open science"
+    ],
+    "evidence": [
+      "https://innovate.ieee.org/wp-content/uploads/2025/12/IEEE-DataPort-2026-fact-sheet-Final-as-of-1.27.2026.pdf"
+    ],
+    "verificationNotes": "IEEE's 2026 DataPort fact sheet reviewed; it describes platform functions and supported dataset subject areas.",
+    "id": "industry-023"
+  },
+  {
+    "department": "ai",
+    "name": "NASA TechPort",
+    "subcategory": "Aerospace research and technology project portfolio",
+    "type": "Government technology project database",
+    "url": "https://techport.nasa.gov/",
+    "docs": "https://api.nasa.gov/",
+    "description": "NASA inventory of active and completed technology development projects across the agency, with project information and machine-readable API access.",
+    "uses": "Track aerospace technology development, identify NASA research projects and analyze technology portfolios and mission-enabling capabilities.",
+    "audience": "Aerospace engineers, researchers, technology transfer teams and policy analysts",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NASA",
+      "TechPort",
+      "technology projects",
+      "aerospace",
+      "API"
+    ],
+    "evidence": [
+      "https://api.nasa.gov/",
+      "https://www.nasa.gov/nasa-data-by-subject/"
+    ],
+    "verificationNotes": "NASA API portal and NASA-wide data subject guide reviewed; both describe TechPort and its technology-project API.",
+    "id": "ai-009"
+  },
+  {
+    "department": "software",
+    "name": "NASA Open-Source Code Catalog",
+    "subcategory": "Aerospace and scientific open-source software",
+    "type": "Government software catalogue",
+    "url": "https://code.nasa.gov/",
+    "docs": "https://www.nasa.gov/nasa-data-by-subject/",
+    "description": "NASA catalogue of publicly available open-source software projects developed across NASA, providing a centralized discovery route beyond individual GitHub organization listings.",
+    "uses": "Discover reusable NASA software for scientific computing, mission systems, simulation, data processing and engineering applications.",
+    "audience": "Software developers, aerospace engineers, scientists and educators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NASA",
+      "open source",
+      "software catalogue",
+      "aerospace software"
+    ],
+    "evidence": [
+      "https://www.nasa.gov/nasa-data-by-subject/"
+    ],
+    "verificationNotes": "Official NASA data-by-subject page explicitly describes code.nasa.gov as a metadata catalogue of NASA open-source code projects.",
+    "id": "software-008"
+  },
+  {
+    "department": "industry",
+    "name": "NASA Software Catalog",
+    "subcategory": "NASA software products and technology transfer",
+    "type": "Government software product catalogue",
+    "url": "https://software.nasa.gov/",
+    "docs": "https://www.nasa.gov/nasa-data-by-subject/",
+    "description": "NASA Technology Transfer Office catalogue providing discovery of NASA software, including government-developed software and open-source offerings for external users.",
+    "uses": "Identify NASA-developed software applicable to engineering, research, data analysis and commercial technology development.",
+    "audience": "Engineers, researchers, software developers, companies and technology transfer professionals",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NASA",
+      "software catalog",
+      "technology transfer",
+      "government software"
+    ],
+    "evidence": [
+      "https://www.nasa.gov/nasa-data-by-subject/"
+    ],
+    "verificationNotes": "Official NASA guide distinguishes the software catalogue from code.nasa.gov and describes its inclusion of government source code.",
+    "id": "industry-024"
+  },
+  {
+    "department": "industry",
+    "name": "NASA Technology Transfer Portal",
+    "subcategory": "Aerospace patents, spinoffs and technology licensing",
+    "type": "Government technology transfer database",
+    "url": "https://technology.nasa.gov/",
+    "docs": "https://www.nasa.gov/nasa-data-by-subject/",
+    "description": "NASA technology transfer portal providing information about NASA technologies available for licensing, patents and commercial applications, and technology spinoff outcomes.",
+    "uses": "Explore aerospace-derived technologies, assess licensing opportunities and identify technologies with potential applications beyond space missions.",
+    "audience": "Technology companies, entrepreneurs, engineers, investors and research institutions",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NASA",
+      "technology transfer",
+      "patents",
+      "licensing",
+      "spinoffs"
+    ],
+    "evidence": [
+      "https://www.nasa.gov/nasa-data-by-subject/"
+    ],
+    "verificationNotes": "NASA's official data guide identifies technology.nasa.gov as the portal for patents and spinoffs.",
+    "id": "industry-025"
+  },
+  {
+    "department": "industry",
+    "name": "NIST Open-Source Code Portal",
+    "subcategory": "Standards and measurement science software",
+    "type": "Government software repository catalogue",
+    "url": "https://code.nist.gov/",
+    "docs": "https://www.nist.gov/adlp/open-data-program",
+    "description": "NIST portal for discovering NIST-published open-source coding projects supporting measurement science, research, standards, engineering and technology development.",
+    "uses": "Find reusable NIST research code, inspect project provenance and integrate standards-related software into technical workflows.",
+    "audience": "Software engineers, metrologists, scientists, standards developers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "open source",
+      "research software",
+      "metrology",
+      "standards"
+    ],
+    "evidence": [
+      "https://www.nist.gov/adlp/open-data-program"
+    ],
+    "verificationNotes": "Official NIST Open Data Program page identifies the Open-Source Code Portal and describes its role in publishing NIST code.",
+    "id": "industry-026"
+  },
+  {
+    "department": "industry",
+    "name": "NIST Software Database",
+    "subcategory": "NIST-developed scientific and engineering software",
+    "type": "Government software inventory",
+    "url": "https://data.nist.gov/sdp/software",
+    "docs": "https://www.nist.gov/adlp/open-data-program",
+    "description": "NIST searchable inventory of published software products, part of the institute's open-data and research-output infrastructure.",
+    "uses": "Discover NIST-developed software tools and code supporting research, measurement science, engineering and standards work.",
+    "audience": "Researchers, engineers, software developers and metrology professionals",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "software database",
+      "research software",
+      "engineering"
+    ],
+    "evidence": [
+      "https://www.nist.gov/adlp/open-data-program"
+    ],
+    "verificationNotes": "NIST Open Data Program confirms a Software Database exists; the exact current endpoint path needs direct confirmation.",
+    "id": "industry-027"
   }
 ]
