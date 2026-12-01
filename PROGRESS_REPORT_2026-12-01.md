@@ -134,3 +134,16 @@ New entries cover Open Robotics, ROS Index, ROS Robots Directory, NIST Public Da
 - Department counts: ai 139; civil 132; cloud 120; electrical 113; electronics 109; hydropower 140; industry 148; mechanical 114; robotics 121; software 130.
 - Data commit: `779b0a05d7302dcbb8fa85eab3b621a336d42162`.
 - The newly added pages were checked against their official source pages. NOAA notes that its cloud migration may temporarily affect some data portals.
+
+
+## Energy and geospatial data batch — 2026-12-01
+
+- Added **6 unique resources**: DOE Open Energy Data, EIA Open Data, OEDI Data Lake, USGS Science Data Catalog, USGS Water Data for the Nation, and USGS National Map Downloader.
+- Current total after re-fetch: **1272**.
+- Verified: **97**; pending verification: **1175**.
+- Remaining to 10,000: **8728**.
+- Duplicate IDs: **0**; duplicate canonical URLs: **0**.
+- Missing required fields: `id`: 0; `name`: 0; `department`: 0; `subcategory`: 0; `type`: 0; `url`: 0; `description`: 0; `uses`: 0; `audience`: 0; `status`: 0; `lastChecked`: 0; `tags`: 0.
+- Department counts: ai 139; civil 135; cloud 120; electrical 114; electronics 109; hydropower 141; industry 149; mechanical 114; robotics 121; software 130.
+- Two USGS records remain Pending because the official parent page describes the services but the linked endpoints returned access restrictions during this check.
+- Data commit: `c909e3b7ba4646dc23b24835062bfdaba6f7a910`.
