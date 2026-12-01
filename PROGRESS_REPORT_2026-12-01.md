@@ -101,3 +101,12 @@ Department counts after this update:
 - Commit: `96fc6449713f17fdf62baa379a4c0a5c1b81a905`
 
 New entries cover Open Robotics, ROS Index, ROS Robots Directory, NIST Public Data Repository, NIST Science Data Portal, NASA Open Data Portal, DOE Water Power Tools and Datasets, JEDEC, Data.gov Catalog API, NIST SP 800-228, CNCF Cloud Native Landscape, and NASA Earthdata. Two entries remain pending direct verification. Candidate entries already present in the database were skipped as duplicates.
+
+
+## Fast follow-up batch — 2026-12-01
+
+- Added 4 unique official resources: Apache Software Foundation Projects Directory, OpenSSF Projects, OpenTelemetry, and ROS 2 Documentation.
+- Current database total: **1,253** (verified by re-fetching `data/resources.json`).
+- Verified: **81**; pending verification: **1,172**.
+- Duplicate IDs: **0**; duplicate canonical URLs: **0**.
+- Commit: `efc1cc579f059907d4b142a44d94b9baefea9524`.
