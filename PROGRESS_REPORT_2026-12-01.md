@@ -147,3 +147,16 @@ New entries cover Open Robotics, ROS Index, ROS Robots Directory, NIST Public Da
 - Department counts: ai 139; civil 135; cloud 120; electrical 114; electronics 109; hydropower 141; industry 149; mechanical 114; robotics 121; software 130.
 - Two USGS records remain Pending because the official parent page describes the services but the linked endpoints returned access restrictions during this check.
 - Data commit: `c909e3b7ba4646dc23b24835062bfdaba6f7a910`.
+
+
+## Wind-energy data and engineering batch — 2026-12-01
+
+- Added **6 unique official resources**: NLR Wind Data and Tools, Annual Technology Baseline, WIND Toolkit, Wind Resource Database, OpenFAST and FLORIS.
+- Current total after re-fetch: **1278**.
+- Verified: **103**; pending verification: **1175**.
+- Remaining to 10,000: **8722**.
+- Duplicate IDs: **0**; duplicate canonical URLs: **0**.
+- Missing required fields: `id`: 0; `name`: 0; `department`: 0; `subcategory`: 0; `type`: 0; `url`: 0; `description`: 0; `uses`: 0; `audience`: 0; `status`: 0; `lastChecked`: 0; `tags`: 0.
+- Department counts: ai 139; civil 135; cloud 120; electrical 116; electronics 109; hydropower 141; industry 151; mechanical 115; robotics 121; software 131.
+- The six entries are linked to official National Laboratory of the Rockies pages; the wind toolkit page documents dataset resolution, coverage, forecasts and access methods.
+- Data commit: `68f3e43490f544b4210eb380b5f30d78ec6b141f`.
