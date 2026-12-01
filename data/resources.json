@@ -21938,33 +21938,5 @@
       "https://www.usgs.gov/office-of-science-quality-and-integrity/acceptable-digital-repositories-usgs-scientific-data"
     ],
     "verificationNotes": "USGS official repository list identifies CESMD and its institutional owners; direct service page requires a separate check."
-  },
-  {
-    "id": "industry-019",
-    "name": "NIST Cybersecurity and Privacy Resource Publications",
-    "department": "industry",
-    "subcategory": "Industrial cybersecurity and digital risk guidance",
-    "type": "Official technical guidance library",
-    "url": "https://csrc.nist.gov/publications",
-    "docs": "https://csrc.nist.gov/publications",
-    "description": "Technical publication collection covering information-system security, privacy, cybersecurity practice guides and related standards used across government and industry.",
-    "uses": "Develop security programmes, assess cyber risk and select technical controls for enterprise and industrial digital systems.",
-    "audience": "CISOs, OT security teams, IT managers, compliance engineers and researchers",
-    "status": "Verified",
-    "lastChecked": "2026-12-01",
-    "tags": [
-      "NIST",
-      "industrial cybersecurity",
-      "risk management",
-      "security controls"
-    ],
-    "industry": "Industry and enterprise cybersecurity",
-    "organizationType": "U.S. National Institute of Standards and Technology",
-    "access": "Public publication catalogue",
-    "pricing": "Many publications are freely accessible",
-    "evidence": [
-      "https://csrc.nist.gov/publications"
-    ],
-    "verificationNotes": "Official NIST publication catalogue reviewed; includes FIPS, SP, IR, cybersecurity practice guides and related material."
   }
 ]
