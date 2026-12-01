@@ -87,3 +87,17 @@ Department counts after this update:
 - mechanical: 114
 - robotics: 117
 - software: 126
+
+
+## Additional research batch — 2026-12-01 (latest update)
+
+- Resources before this batch: 1,237
+- New unique resources committed: 12
+- Current total: **1,249**
+- Verified: **77**
+- Pending verification: **1,172**
+- Duplicate IDs: **0**
+- Duplicate canonical URLs: **0**
+- Commit: `96fc6449713f17fdf62baa379a4c0a5c1b81a905`
+
+New entries cover Open Robotics, ROS Index, ROS Robots Directory, NIST Public Data Repository, NIST Science Data Portal, NASA Open Data Portal, DOE Water Power Tools and Datasets, JEDEC, Data.gov Catalog API, NIST SP 800-228, CNCF Cloud Native Landscape, and NASA Earthdata. Two entries remain pending direct verification. Candidate entries already present in the database were skipped as duplicates.
