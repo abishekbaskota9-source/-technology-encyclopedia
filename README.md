@@ -14,6 +14,8 @@ A bilingual (English / नेपाली) searchable directory of technology we
 ## Departments
 Artificial Intelligence; Industry & Corporate Technology; Electrical Engineering; Hydropower Engineering; Mechanical Engineering; Civil Engineering; Electronics & Embedded Systems; Robotics & Automation; Software & Computer Science; Cloud, Networking & Cybersecurity.
 
+Detailed AI, Industry & Corporate, electrical, hydropower and other engineering subdomains are defined in [TECHNOLOGY_TAXONOMY.md](./TECHNOLOGY_TAXONOMY.md).
+
 ## Run locally
 This is a static website. From the repository folder run `python -m http.server 8000`, then open `http://localhost:8000`.
 
