@@ -22237,5 +22237,107 @@
     ],
     "verificationNotes": "Official NASA Earthdata portal selected as a candidate; detailed data access and product catalogue pages require further direct verification.",
     "id": "civil-006"
+  },
+  {
+    "department": "software",
+    "name": "Apache Software Foundation Projects Directory",
+    "subcategory": "Open-source software project discovery",
+    "type": "Official project catalogue",
+    "url": "https://projects.apache.org/projects",
+    "docs": "https://projects.apache.org/about.html",
+    "description": "Apache Software Foundation directory of active projects, committees, podlings and releases, with project descriptions, homepages, repositories, issue trackers, languages and categories.",
+    "uses": "Discover maintained open-source software for data engineering, cloud infrastructure, search, integration, geospatial systems and developer tooling.",
+    "audience": "Software architects, developers, researchers, platform engineers and technology evaluators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Apache Software Foundation",
+      "open source",
+      "project catalogue",
+      "software"
+    ],
+    "evidence": [
+      "https://projects.apache.org/projects",
+      "https://projects.apache.org/about.html"
+    ],
+    "verificationNotes": "Official Apache projects directory and About page reviewed; About page explains the authoritative metadata sources and directory scope.",
+    "id": "software-007"
+  },
+  {
+    "department": "cloud",
+    "name": "OpenSSF Projects",
+    "subcategory": "Open-source software supply-chain security tools",
+    "type": "Security project catalogue",
+    "url": "https://openssf.org/projects/",
+    "docs": "https://openssf.org/projects/",
+    "description": "Open Source Security Foundation catalogue of technical initiatives and projects for improving open-source software security, including security tooling, best-practice programmes and supply-chain integrity initiatives.",
+    "uses": "Find tools and programmes for software supply-chain security, vulnerability management, SBOM workflows and secure open-source development.",
+    "audience": "Application security engineers, DevSecOps teams, maintainers and security researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OpenSSF",
+      "software supply chain",
+      "open source security",
+      "SBOM",
+      "DevSecOps"
+    ],
+    "evidence": [
+      "https://openssf.org/projects/"
+    ],
+    "verificationNotes": "Official OpenSSF Projects page reviewed; it describes the project lifecycle and lists technical initiatives.",
+    "id": "cloud-011"
+  },
+  {
+    "department": "cloud",
+    "name": "OpenTelemetry",
+    "subcategory": "Observability instrumentation and telemetry standards",
+    "type": "Open-source observability framework",
+    "url": "https://opentelemetry.io/",
+    "docs": "https://opentelemetry.io/docs/",
+    "description": "Vendor-neutral collection of APIs, SDKs and tools for instrumenting, generating, collecting and exporting traces, metrics and logs from software systems.",
+    "uses": "Instrument distributed applications, collect telemetry and build interoperable observability pipelines across services and platforms.",
+    "audience": "SREs, platform engineers, cloud architects, developers and DevOps teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OpenTelemetry",
+      "observability",
+      "traces",
+      "metrics",
+      "logs"
+    ],
+    "evidence": [
+      "https://opentelemetry.io/",
+      "https://github.com/open-telemetry"
+    ],
+    "verificationNotes": "Official project site and verified GitHub organization reviewed; project scope and telemetry signals confirmed.",
+    "id": "cloud-012"
+  },
+  {
+    "department": "robotics",
+    "name": "ROS 2 Documentation",
+    "subcategory": "Robot operating system middleware and application development",
+    "type": "Official robotics software documentation",
+    "url": "https://docs.ros.org/en/rolling/",
+    "docs": "https://docs.ros.org/en/rolling/",
+    "description": "Official documentation for ROS 2, an open-source collection of libraries and tools for building robot applications, including concepts, tutorials, APIs and developer resources.",
+    "uses": "Learn ROS 2 architecture, build robot nodes and packages, integrate sensors and actuators, and develop distributed robot applications.",
+    "audience": "Robotics developers, researchers, students and automation engineers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ROS 2",
+      "robotics",
+      "middleware",
+      "robot software",
+      "documentation"
+    ],
+    "evidence": [
+      "https://github.com/ros2/ros2",
+      "https://index.ros.org/"
+    ],
+    "verificationNotes": "Official ROS 2 GitHub organization and ROS Index reviewed; both identify ROS 2 as the open-source robot application software stack and link its documentation.",
+    "id": "robotics-007"
   }
 ]
