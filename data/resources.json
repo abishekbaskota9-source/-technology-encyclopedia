@@ -20846,5 +20846,221 @@
       "https://learn.microsoft.com/azure"
     ],
     "verificationNotes": "Official Microsoft Learn Azure documentation landing page reviewed; availability and prices depend on region, service and subscription."
+  },
+  {
+    "id": "ai-006",
+    "name": "AMD ROCm",
+    "department": "ai",
+    "subcategory": "GPU computing and AI acceleration",
+    "type": "Official developer platform",
+    "url": "https://www.amd.com/en/products/software/rocm.html",
+    "docs": "https://rocm.docs.amd.com/",
+    "description": "GPU software stack for programming supported AMD GPUs, including libraries, runtimes, compilers and tools for AI and high-performance computing.",
+    "uses": "Develop and optimize AI, machine-learning and HPC workloads on supported AMD accelerators.",
+    "audience": "AI developers, HPC engineers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ROCm",
+      "GPU computing",
+      "AI acceleration"
+    ],
+    "industry": "AI hardware and software",
+    "organizationType": "Semiconductor and computing platform provider",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://rocm.docs.amd.com/"
+    ],
+    "verificationNotes": "Official product and developer documentation reviewed; ROCm is described as an open software stack for AI and HPC on AMD GPUs."
+  },
+  {
+    "id": "cloud-005",
+    "name": "Cloud Native Computing Foundation (CNCF)",
+    "department": "cloud",
+    "subcategory": "Cloud-native ecosystem",
+    "type": "Open-source foundation",
+    "url": "https://www.cncf.io/",
+    "docs": "https://www.cncf.io/",
+    "description": "Vendor-neutral foundation hosting cloud-native open-source projects and supporting their ecosystem.",
+    "uses": "Explore cloud-native infrastructure, container orchestration, observability and networking projects.",
+    "audience": "Cloud engineers, platform teams and developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "cloud native",
+      "Kubernetes",
+      "open source"
+    ],
+    "industry": "Cloud computing and infrastructure",
+    "organizationType": "Open-source technology foundation",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://www.cncf.io/"
+    ],
+    "verificationNotes": "Official CNCF website describes its role as a vendor-neutral hub hosting cloud-native projects."
+  },
+  {
+    "id": "cloud-006",
+    "name": "OWASP Kubernetes Security Cheat Sheet",
+    "department": "cloud",
+    "subcategory": "Cloud-native security",
+    "type": "Security guidance",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html",
+    "docs": "https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html",
+    "description": "Security guidance for deploying, configuring and operating Kubernetes clusters.",
+    "uses": "Apply security practices to Kubernetes cluster configuration, access control and runtime operations.",
+    "audience": "Security engineers, DevSecOps teams and platform operators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OWASP",
+      "Kubernetes security",
+      "DevSecOps"
+    ],
+    "industry": "Cybersecurity",
+    "organizationType": "Open security community project",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html"
+    ],
+    "verificationNotes": "Official OWASP cheat sheet provides Kubernetes-specific security guidance."
+  },
+  {
+    "id": "ai-007",
+    "name": "AMD Developer Documentation",
+    "department": "ai",
+    "subcategory": "Accelerator and processor development",
+    "type": "Official documentation",
+    "url": "https://www.amd.com/en/developer/browse-by-resource-type/documentation.html",
+    "docs": "https://www.amd.com/en/developer/browse-by-resource-type/documentation.html",
+    "description": "AMD technical documentation hub covering processors, accelerators, ROCm, adaptive computing and graphics development.",
+    "uses": "Find programmer references, software guides, accelerator documentation and technical resources.",
+    "audience": "Hardware developers, AI engineers and system architects",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "AMD",
+      "accelerators",
+      "developer documentation"
+    ],
+    "industry": "Semiconductors and computing",
+    "organizationType": "Semiconductor company developer portal",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://www.amd.com/en/developer/browse-by-resource-type/documentation.html"
+    ],
+    "verificationNotes": "Official AMD documentation hub lists technical resources for processors, accelerators, ROCm and adaptive computing."
+  },
+  {
+    "id": "industry-006",
+    "name": "OPC UA Industrial Interoperability",
+    "department": "industry",
+    "subcategory": "Industrial communication",
+    "type": "Industrial standard",
+    "url": "https://opcfoundation.org/about/what-is-opc/",
+    "docs": "https://opcfoundation.org/about/what-is-opc/",
+    "description": "OPC specifications define interoperable interfaces for industrial data access, monitoring, alarms, events and historical information.",
+    "uses": "Design interoperable industrial connectivity between PLCs, HMI/SCADA and enterprise systems.",
+    "audience": "OT architects, automation engineers and integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OPC UA",
+      "industrial data",
+      "OT"
+    ],
+    "industry": "Industrial automation",
+    "organizationType": "Interoperability standard",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://opcfoundation.org/about/what-is-opc/"
+    ],
+    "verificationNotes": "Official OPC Foundation explanation of OPC scope and industrial automation use."
+  },
+  {
+    "id": "ai-008",
+    "name": "AMD ROCm Core SDK",
+    "department": "ai",
+    "subcategory": "GPU software development kit",
+    "type": "Official developer platform",
+    "url": "https://www.amd.com/en/products/software/rocm/sdk.html",
+    "docs": "https://www.amd.com/en/products/software/rocm/sdk.html",
+    "description": "Core software development stack for GPU-accelerated AMD applications, including libraries, runtimes, compilers and profiling tools.",
+    "uses": "Build, profile and debug GPU-accelerated AI and HPC applications.",
+    "audience": "GPU programmers, AI engineers and HPC developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ROCm SDK",
+      "HIP",
+      "GPU libraries"
+    ],
+    "industry": "AI computing and high-performance computing",
+    "organizationType": "Semiconductor developer platform",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://www.amd.com/en/products/software/rocm/sdk.html"
+    ],
+    "verificationNotes": "Official AMD product page describes the ROCm Core SDK components and development capabilities."
+  },
+  {
+    "id": "robotics-003",
+    "name": "CNCF Cloud-Native Projects",
+    "department": "robotics",
+    "subcategory": "Cloud-native infrastructure projects",
+    "type": "Open-source project directory",
+    "url": "https://www.cncf.io/projects/",
+    "docs": "https://www.cncf.io/projects/",
+    "description": "Directory of CNCF-hosted cloud-native projects spanning orchestration, networking, observability and infrastructure.",
+    "uses": "Evaluate open-source components for scalable and resilient cloud-native platforms.",
+    "audience": "Platform engineers, SREs and infrastructure architects",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "CNCF projects",
+      "cloud native",
+      "infrastructure"
+    ],
+    "industry": "Cloud infrastructure",
+    "organizationType": "Open-source foundation project directory",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://www.cncf.io/projects/"
+    ],
+    "verificationNotes": "Official CNCF site identifies its hosted cloud-native project ecosystem."
+  },
+  {
+    "id": "cloud-007",
+    "name": "Kubernetes Security Concepts",
+    "department": "cloud",
+    "subcategory": "Container platform security",
+    "type": "Official documentation",
+    "url": "https://kubernetes.io/docs/concepts/security/",
+    "docs": "https://kubernetes.io/docs/concepts/security/",
+    "description": "Kubernetes documentation explaining security concepts and mechanisms for protecting clusters and workloads.",
+    "uses": "Configure API access, transport encryption, policy controls and workload security.",
+    "audience": "Kubernetes administrators and security engineers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Kubernetes",
+      "cluster security",
+      "cloud native"
+    ],
+    "industry": "Cloud infrastructure and cybersecurity",
+    "organizationType": "Open-source project documentation",
+    "access": "Public official website or documentation; individual product or service terms may apply",
+    "pricing": "Not stated in the reviewed source; check the provider's current terms",
+    "evidence": [
+      "https://kubernetes.io/docs/concepts/security/"
+    ],
+    "verificationNotes": "Official Kubernetes security concepts page reviewed."
   }
 ]
