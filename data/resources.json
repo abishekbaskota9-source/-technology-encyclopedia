@@ -21938,5 +21938,304 @@
       "https://www.usgs.gov/office-of-science-quality-and-integrity/acceptable-digital-repositories-usgs-scientific-data"
     ],
     "verificationNotes": "USGS official repository list identifies CESMD and its institutional owners; direct service page requires a separate check."
+  },
+  {
+    "id": "robotics-004",
+    "name": "Open Robotics",
+    "department": "robotics",
+    "subcategory": "Open-source robotics middleware and simulation ecosystem",
+    "type": "Robotics platform organization",
+    "url": "https://www.openrobotics.org/",
+    "docs": "https://www.openrobotics.org/",
+    "description": "Open Robotics develops and supports open platforms and infrastructure for robotics, including ROS, ros-controls, Gazebo and Open-RMF.",
+    "uses": "Build robot applications, integrate sensors and controllers, simulate robotic systems, and coordinate heterogeneous robot fleets.",
+    "audience": "Robotics engineers, researchers, educators and developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Open Robotics",
+      "ROS",
+      "Gazebo",
+      "Open-RMF",
+      "robotics"
+    ],
+    "evidence": [
+      "https://www.openrobotics.org/"
+    ],
+    "verificationNotes": "Official Open Robotics site reviewed; it describes its ROS, ros-controls, Gazebo and Open-RMF platforms."
+  },
+  {
+    "name": "ROS Index",
+    "department": "robotics",
+    "subcategory": "ROS and ROS 2 package and repository discovery",
+    "type": "Robotics software package index",
+    "url": "https://index.ros.org/?search_repos=true",
+    "docs": "https://index.ros.org/?search_repos=true",
+    "description": "The ROS Index provides searchable access to ROS and ROS 2 packages, repositories and system dependencies, with distribution and package metadata.",
+    "uses": "Discover maintained ROS packages, inspect package metadata and dependencies, and identify compatible ROS distributions.",
+    "audience": "ROS developers, robotics integrators, researchers and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ROS Index",
+      "ROS 2",
+      "packages",
+      "repositories",
+      "dependencies"
+    ],
+    "evidence": [
+      "https://index.ros.org/?search_repos=true"
+    ],
+    "verificationNotes": "Official ROS Index page reviewed; it identifies itself as the entry point for ROS and ROS 2 resources.",
+    "id": "robotics-005"
+  },
+  {
+    "name": "ROS Robots Directory",
+    "department": "robotics",
+    "subcategory": "ROS-compatible robot platform discovery",
+    "type": "Robotics platform directory",
+    "url": "https://robots.ros.org/",
+    "docs": "https://robots.ros.org/",
+    "description": "Community directory showcasing robots that use ROS, searchable by category and tags including aerial, ground, manipulator and marine platforms.",
+    "uses": "Compare ROS-enabled robot platforms, identify hardware examples and explore robot implementations for education and research.",
+    "audience": "Robotics students, developers, educators and system integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ROS robots",
+      "robot platforms",
+      "robotics hardware",
+      "education"
+    ],
+    "evidence": [
+      "https://robots.ros.org/"
+    ],
+    "verificationNotes": "Official ROS robots directory reviewed; page describes searchable robot listings and categories.",
+    "id": "robotics-006"
+  },
+  {
+    "name": "NIST Public Data Repository",
+    "department": "industry",
+    "subcategory": "Scientific and engineering research datasets",
+    "type": "Government research data repository",
+    "url": "https://data.nist.gov/pdr/about",
+    "docs": "https://data.nist.gov/pdr/about",
+    "description": "NIST repository for discovering, citing and downloading public multidisciplinary scientific, engineering and technical datasets with persistent identifiers and machine-readable metadata.",
+    "uses": "Find reusable NIST research datasets, retrieve metadata and downloads, cite datasets and support reproducible research.",
+    "audience": "Scientists, engineers, data analysts, standards researchers and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "public data",
+      "research datasets",
+      "FAIR",
+      "engineering"
+    ],
+    "evidence": [
+      "https://data.nist.gov/pdr/about"
+    ],
+    "verificationNotes": "Official NIST PDR About page reviewed; it describes search, persistent identifiers, downloads, APIs and preservation.",
+    "id": "industry-019"
+  },
+  {
+    "name": "NIST Science Data Portal",
+    "department": "industry",
+    "subcategory": "Multidisciplinary scientific and technical data discovery",
+    "type": "Government data discovery portal",
+    "url": "https://www.nist.gov/data",
+    "docs": "https://www.nist.gov/data",
+    "description": "NIST portal for discovering scientific and technical data resources, including chemistry, physical reference data, metrology, fire research and cybersecurity datasets.",
+    "uses": "Locate authoritative reference datasets for materials, chemistry, measurement science, physical properties and technology research.",
+    "audience": "Researchers, engineers, metrologists, educators and data scientists",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "science data",
+      "reference data",
+      "metrology",
+      "research"
+    ],
+    "evidence": [
+      "https://www.nist.gov/data"
+    ],
+    "verificationNotes": "Official NIST Data page reviewed; it lists data resources and links to the Science Data Portal.",
+    "id": "industry-020"
+  },
+  {
+    "name": "NASA Open Data Portal",
+    "department": "industry",
+    "subcategory": "Aerospace, earth science and space research datasets",
+    "type": "Government open-data catalogue",
+    "url": "https://data.nasa.gov/",
+    "docs": "https://data.nasa.gov/",
+    "description": "NASA catalogue of metadata describing publicly available datasets across science, space exploration and aeronautics, linking users to the systems that host the underlying data.",
+    "uses": "Discover NASA mission and research datasets for aerospace engineering, earth observation, planetary science and scientific software projects.",
+    "audience": "Aerospace engineers, scientists, educators, developers and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NASA",
+      "open data",
+      "aerospace",
+      "earth science",
+      "space"
+    ],
+    "evidence": [
+      "https://data.nasa.gov/"
+    ],
+    "verificationNotes": "Official NASA Open Data Portal page reviewed; it explains the catalogue's scope and distinction between metadata catalogue and underlying data archives.",
+    "id": "industry-021"
+  },
+  {
+    "name": "DOE Water Power Tools and Datasets",
+    "department": "hydropower",
+    "subcategory": "Hydropower development tools and datasets",
+    "type": "Government hydropower technical resource catalogue",
+    "url": "https://www.energy.gov/cmei/water/water-power-tools-and-datasets",
+    "docs": "https://www.energy.gov/cmei/water/water-power-tools-and-datasets",
+    "description": "U.S. Department of Energy catalogue of water-power tools and datasets, including pumped-storage assessments, hydropower-plus-storage analysis, stream classification and modular hydropower tools.",
+    "uses": "Screen hydropower sites, assess pumped-storage potential, evaluate storage value and explore environmental and stream characteristics.",
+    "audience": "Hydropower developers, plant operators, water-resource engineers, regulators and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "DOE",
+      "hydropower",
+      "water power",
+      "pumped storage",
+      "datasets"
+    ],
+    "evidence": [
+      "https://www.energy.gov/cmei/water/water-power-tools-and-datasets"
+    ],
+    "verificationNotes": "Official DOE Water Power Tools and Datasets page reviewed; it lists named tools, datasets, descriptions and target audiences.",
+    "id": "hydropower-015"
+  },
+  {
+    "name": "JEDEC Standards and Publications",
+    "department": "electronics",
+    "subcategory": "Semiconductor and microelectronics standards",
+    "type": "Industry standards organization and document catalogue",
+    "url": "https://www.jedec.org/",
+    "docs": "https://www.jedec.org/standards-documents",
+    "description": "JEDEC develops and publishes standards and technical documents for the microelectronics industry, including memory, flash storage, ESD, semiconductor packaging and wide-bandgap devices.",
+    "uses": "Find semiconductor standards and technical publications for memory interfaces, storage devices, component reliability and manufacturing.",
+    "audience": "Semiconductor engineers, electronics designers, manufacturers, test engineers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "JEDEC",
+      "semiconductors",
+      "microelectronics",
+      "memory",
+      "standards"
+    ],
+    "evidence": [
+      "https://www.jedec.org/"
+    ],
+    "verificationNotes": "Official JEDEC homepage reviewed; it provides document search and describes its standards focus areas.",
+    "id": "electronics-004"
+  },
+  {
+    "name": "Data.gov Catalog API",
+    "department": "software",
+    "subcategory": "Government open-data APIs and metadata integration",
+    "type": "Public-sector data catalogue API",
+    "url": "https://resources.data.gov/catalog-api/",
+    "docs": "https://resources.data.gov/catalog-api/",
+    "description": "U.S. Data.gov catalogue API for searching and retrieving metadata about datasets published by federal, state, local and tribal government organizations.",
+    "uses": "Build dataset discovery workflows, filter public datasets by agency or topic, and retrieve catalogue metadata for data applications.",
+    "audience": "Software developers, data engineers, researchers, civic technologists and analysts",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Data.gov",
+      "catalog API",
+      "open data",
+      "metadata",
+      "government datasets"
+    ],
+    "evidence": [
+      "https://resources.data.gov/catalog-api/"
+    ],
+    "verificationNotes": "Official resources.data.gov Catalog API page reviewed; it documents the API base URL, dataset search and metadata retrieval.",
+    "id": "software-006"
+  },
+  {
+    "name": "NIST SP 800-228: Guidelines for API Protection for Cloud-Native Systems",
+    "department": "cloud",
+    "subcategory": "Cloud-native API security guidance",
+    "type": "Cybersecurity technical publication",
+    "url": "https://csrc.nist.gov/pubs/sp/800/228/upd1/final",
+    "docs": "https://csrc.nist.gov/pubs/sp/800/228/upd1/final",
+    "description": "NIST publication covering API lifecycle risks and recommended basic and advanced controls for pre-runtime and runtime protection of cloud-native APIs.",
+    "uses": "Assess API security risks, design API gateway and runtime controls, and build risk-based API protection programmes.",
+    "audience": "Cloud security architects, API developers, DevSecOps teams and security auditors",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "API security",
+      "cloud native",
+      "DevSecOps",
+      "SP 800-228"
+    ],
+    "evidence": [
+      "https://csrc.nist.gov/pubs/sp/800/228/upd1/final"
+    ],
+    "verificationNotes": "Official NIST CSRC publication page reviewed; it provides publication date, update notes, abstract and recommended control scope.",
+    "id": "cloud-009"
+  },
+  {
+    "name": "CNCF Cloud Native Landscape",
+    "department": "cloud",
+    "subcategory": "Cloud-native project and ecosystem discovery",
+    "type": "Open-source project landscape",
+    "url": "https://landscape.cncf.io/",
+    "docs": "https://landscape.cncf.io/",
+    "description": "Cloud Native Computing Foundation landscape for exploring cloud-native projects, products and ecosystem categories across infrastructure, orchestration, observability, security and application delivery.",
+    "uses": "Discover cloud-native technologies, compare project categories and map tooling options for platform engineering architectures.",
+    "audience": "Cloud architects, platform engineers, DevOps teams, developers and technology researchers",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "CNCF",
+      "cloud native",
+      "ecosystem",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "evidence": [
+      "https://landscape.cncf.io/"
+    ],
+    "verificationNotes": "Candidate official CNCF landscape; exact current page and project metadata need direct review before marking verified.",
+    "id": "cloud-010"
+  },
+  {
+    "name": "Open Data Registry for NASA Earth Science",
+    "department": "civil",
+    "subcategory": "Earth observation and environmental datasets",
+    "type": "Earth science dataset registry",
+    "url": "https://earthdata.nasa.gov/",
+    "docs": "https://earthdata.nasa.gov/",
+    "description": "NASA Earthdata portal providing discovery and access pathways for Earth science data products from satellite, airborne and field-based observations.",
+    "uses": "Find Earth observation data for climate analysis, hydrology, land monitoring, environmental engineering and geospatial applications.",
+    "audience": "Earth scientists, civil and environmental engineers, GIS analysts and researchers",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NASA Earthdata",
+      "remote sensing",
+      "Earth observation",
+      "GIS",
+      "climate"
+    ],
+    "evidence": [
+      "https://earthdata.nasa.gov/"
+    ],
+    "verificationNotes": "Official NASA Earthdata portal selected as a candidate; detailed data access and product catalogue pages require further direct verification.",
+    "id": "civil-006"
   }
 ]
