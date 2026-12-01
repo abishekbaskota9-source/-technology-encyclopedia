@@ -120,3 +120,17 @@ New entries cover Open Robotics, ROS Index, ROS Robots Directory, NIST Public Da
 - Duplicate IDs: **0**; duplicate canonical URLs: **0**.
 - One NIST Software Database endpoint remains pending direct endpoint verification.
 - Commit: `81fd8e31705942838af1c055dec8ebb62b29d179`.
+
+
+## Additional verified batch — 2026-12-01
+
+- Added **5 unique resources**: NOAA NCEI, FAA Data & Research, Bureau of Transportation Statistics data catalogue, W3C Web Standards, and RFC Editor.
+- A NASA Technical Reports Server candidate was skipped because its canonical URL was already represented in the database.
+- Current total after re-fetch: **1266**.
+- Verified: **93**; pending verification: **1173**.
+- Remaining to the 10,000 target: **8734**.
+- Duplicate IDs: **0**; duplicate canonical URLs: **0**.
+- Missing required fields: `id`: 0; `name`: 0; `department`: 0; `subcategory`: 0; `type`: 0; `url`: 0; `description`: 0; `uses`: 0; `audience`: 0; `status`: 0; `lastChecked`: 0; `tags`: 0.
+- Department counts: ai 139; civil 132; cloud 120; electrical 113; electronics 109; hydropower 140; industry 148; mechanical 114; robotics 121; software 130.
+- Data commit: `779b0a05d7302dcbb8fa85eab3b621a336d42162`.
+- The newly added pages were checked against their official source pages. NOAA notes that its cloud migration may temporarily affect some data portals.
