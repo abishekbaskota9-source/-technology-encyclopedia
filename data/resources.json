@@ -22879,7 +22879,7 @@
     "verificationNotes": "Official NLR page reviewed; it lists public wind datasets, the Annual Technology Baseline, WIND Toolkits, Wind Resource Database, OpenFAST, FLORIS and other engineering models."
   },
   {
-    "id": "industry-029",
+    "id": "industry-030",
     "name": "NLR Annual Technology Baseline (ATB)",
     "department": "industry",
     "subcategory": "Energy technology cost and performance assumptions",
@@ -22936,7 +22936,7 @@
     "verificationNotes": "Official NLR WIND Toolkit page reviewed; it describes the dataset coverage, resolutions, forecast horizons and data-access methods."
   },
   {
-    "id": "electrical-009",
+    "id": "electrical-010",
     "name": "Wind Resource Database (WRDB)",
     "department": "electrical",
     "subcategory": "High-resolution wind resource and climate datasets",
