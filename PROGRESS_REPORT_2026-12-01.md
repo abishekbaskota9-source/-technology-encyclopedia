@@ -110,3 +110,13 @@ New entries cover Open Robotics, ROS Index, ROS Robots Directory, NIST Public Da
 - Verified: **81**; pending verification: **1,172**.
 - Duplicate IDs: **0**; duplicate canonical URLs: **0**.
 - Commit: `efc1cc579f059907d4b142a44d94b9baefea9524`.
+
+
+## Additional IEEE / NASA / NIST research batch — 2026-12-01
+
+- Added 8 unique entries: IEEE Technology Navigator, IEEE DataPort, NASA TechPort, NASA Open-Source Code Catalog, NASA Software Catalog, NASA Technology Transfer Portal, NIST Open-Source Code Portal, and NIST Software Database.
+- Current database total after re-fetch: **1,261**.
+- Verified: **88**; pending verification: **1,173**.
+- Duplicate IDs: **0**; duplicate canonical URLs: **0**.
+- One NIST Software Database endpoint remains pending direct endpoint verification.
+- Commit: `81fd8e31705942838af1c055dec8ebb62b29d179`.
