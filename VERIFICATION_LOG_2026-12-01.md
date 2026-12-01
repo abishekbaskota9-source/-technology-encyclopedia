@@ -10,9 +10,9 @@
 | Existing records before this batch | 1,166 |
 | New records added | 32 |
 | Existing records promoted to Verified | 5 |
-| Total records after this batch | 1198 |
+| Total records after this batch | 1,198 |
 | Verified after this batch | 37 |
-| Still Pending verification | 1161 |
+| Still Pending verification | 1,161 |
 | Unique official evidence URLs in new/promoted records | 56 |
 
 ## New records by department
