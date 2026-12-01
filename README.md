@@ -18,7 +18,7 @@ Artificial Intelligence; Industry & Corporate Technology; Electrical Engineering
 This is a static website. From the repository folder run `python -m http.server 8000`, then open `http://localhost:8000`.
 
 ## Add a resource
-Add a JSON object to `data/resources.json`. Required fields: `id`, `name`, `department`, `subcategory`, `type`, `url`, `description`, `status`, `lastChecked`. Optional fields: `docs`, `repository`, `uses`, `audience`, `tags`.
+Add a JSON object to `data/resources.json`. Required fields: `id`, `name`, `department`, `subcategory`, `type`, `url`, `description`, `status`, `lastChecked`. Optional fields: `docs`, `repository`, `uses`, `audience`, `tags`, `industry`, `organizationType`, `access`, `pricing`, `pricingUrl`, `evidence`, `verificationNotes`.
 
 Department IDs: `ai`, `industry`, `electrical`, `hydropower`, `mechanical`, `civil`, `electronics`, `robotics`, `software`, `cloud`.
 
@@ -40,7 +40,7 @@ No license has been selected yet; add one before accepting external contribution
 
 ## Verification status and directory audit
 
-The directory currently contains 1,158 resource records across the 10 departments. Resource URLs and optional documentation/repository fields are stored as HTTP(S) links, and resource IDs and exact primary URLs are unique. The current data set is conservatively marked **Pending verification** until each destination and its current content has been individually checked. “Not yet verified” in the `lastChecked` field means no successful manual verification has been recorded; it is not a claim that a link is live. Recheck official ownership, destination availability, technical relevance, documentation quality, and pricing/access details before changing a record to a verified status.
+The directory contains 1,198 resource records across the 10 departments as of 2026-12-01. In the 2026-12-01 review batch, 32 first-party resources were added and 5 existing records were promoted to **Verified** after their official pages or documentation were reviewed. The current totals are **37 Verified** and **1,161 Pending verification**. Resource IDs and exact primary URLs are unique. “Not yet verified” in `lastChecked` means no successful source review has been recorded; it is not a claim that a link is live. Recheck official ownership, destination availability, technical relevance, documentation quality, and pricing/access details before changing a record to a verified status.
 
 Automated structural checks do not prove that every external website is reachable or that its content is current. Duplicate root domains can occur when a single organization has relevant resources in more than one department; exact duplicate primary URLs are not retained.
 
@@ -58,3 +58,17 @@ The AI Workbench section and directory include eight external projects/services 
 - MotionSites Claude Skill — https://github.com/Motionsites-AI/claude-skill
 
 These are curated resources and workflow guidance, not active API connections. Each integration requires its own setup, permissions and (where applicable) API credentials. The suggested process is Plan → Research → Build → Test → Human approval → Publish. Do not publish unreviewed AI-generated facts or code.
+
+
+## Verification batch — 2026-12-01
+
+- Total records: **1,198**
+- Added in this batch: **32**
+- Existing records updated from Pending to Verified: **5**
+- Verified records: **37**
+- Remaining Pending verification: **1,161**
+- Unique official evidence URLs referenced by the new and promoted records: **56**
+
+The batch spans all 10 departments. Each new record includes an official primary URL, a concise function/use description, intended audience, industry and organization type, access/pricing caveats, evidence URLs and a verification note. The UI now searches these metadata fields and displays them in each resource detail panel.
+
+A source review confirms that the cited first-party page or official documentation supports the resource description. It does **not** imply a full security audit, independent product benchmark, legal standards interpretation, or exhaustive verification of every URL in the 1,198-record directory. ROS 2's generated documentation host denied automated access during this check; the official ROS 2 documentation source repository was used as primary evidence and the host remains a manual follow-up check.
