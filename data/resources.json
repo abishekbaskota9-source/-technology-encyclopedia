@@ -21020,7 +21020,7 @@
     "description": "Directory of CNCF-hosted cloud-native projects spanning orchestration, networking, observability and infrastructure.",
     "uses": "Evaluate open-source components for scalable and resilient cloud-native platforms.",
     "audience": "Platform engineers, SREs and infrastructure architects",
-    "status": "Verified",
+    "status": "Pending verification",
     "lastChecked": "2026-12-01",
     "tags": [
       "CNCF projects",
@@ -21034,7 +21034,7 @@
     "evidence": [
       "https://www.cncf.io/projects/"
     ],
-    "verificationNotes": "Official CNCF site identifies its hosted cloud-native project ecosystem."
+    "verificationNotes": "Official CNCF project directory URL added as a discovery candidate; exact page content and current project listing still require direct review."
   },
   {
     "id": "cloud-007",
