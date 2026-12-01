@@ -22678,5 +22678,176 @@
       "https://www.rfc-editor.org/"
     ],
     "verificationNotes": "Official RFC Editor homepage reviewed; it identifies itself as the official home of RFCs and explains that RFCs cover Internet standards and related technical material."
+  },
+  {
+    "id": "industry-028",
+    "name": "U.S. Department of Energy — Open Energy Data",
+    "department": "industry",
+    "subcategory": "Energy research datasets and federal data infrastructure",
+    "type": "Government open-data directory",
+    "url": "https://www.energy.gov/data/open-energy-data",
+    "docs": "https://www.energy.gov/data/open-energy-data",
+    "description": "DOE directory of open-data initiatives, catalogues and specialist datasets maintained across headquarters offices, national laboratories and program organizations.",
+    "uses": "Discover energy research data, geospatial datasets, electricity and grid resources, renewable-energy datasets and DOE scientific data platforms.",
+    "audience": "Energy engineers, power-system researchers, analysts, policymakers and technology developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "DOE",
+      "open data",
+      "energy",
+      "power systems",
+      "research datasets"
+    ],
+    "industry": "Energy and power technology",
+    "organizationType": "United States government department",
+    "access": "Public directory; individual datasets and services may have their own access requirements",
+    "evidence": [
+      "https://www.energy.gov/data/open-energy-data"
+    ],
+    "verificationNotes": "Official DOE page reviewed; it describes the open-data program and lists Open Data Catalog, DOE Data Explorer, EIA data, HydroSource and Open Energy Data Initiative."
+  },
+  {
+    "id": "electrical-008",
+    "name": "U.S. Energy Information Administration (EIA) Open Data",
+    "department": "electrical",
+    "subcategory": "Electricity, generation, grid operations and energy statistics APIs",
+    "type": "Government energy data API and catalogue",
+    "url": "https://www.eia.gov/opendata/",
+    "docs": "https://www.eia.gov/opendata/documentation.php",
+    "description": "EIA open-data portal providing free API access and bulk downloads for electricity, natural gas, petroleum, coal, nuclear outages, energy forecasts and international energy statistics.",
+    "uses": "Retrieve time-series energy data, analyze electricity generation and demand, compare fuel prices, build energy dashboards and support power-system research.",
+    "audience": "Electrical engineers, energy analysts, utilities, researchers, software developers and policymakers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "EIA",
+      "energy API",
+      "electricity",
+      "generation",
+      "grid data",
+      "time series"
+    ],
+    "industry": "Energy statistics and power systems",
+    "organizationType": "United States government statistical agency",
+    "access": "Free open data; API registration and compliance with EIA API terms are required for API key access",
+    "evidence": [
+      "https://www.eia.gov/opendata/"
+    ],
+    "verificationNotes": "Official EIA Open Data page reviewed; it describes free API access, bulk files and datasets spanning electricity, natural gas, petroleum, coal and nuclear outages."
+  },
+  {
+    "id": "hydropower-016",
+    "name": "Open Energy Data Initiative (OEDI) Data Lake",
+    "department": "hydropower",
+    "subcategory": "Renewable energy, water power and energy-system research datasets",
+    "type": "Government-funded research data repository",
+    "url": "https://registry.opendata.aws/oedi-data-lake/",
+    "docs": "https://github.com/openEDI/documentation/",
+    "description": "Open Energy Data Initiative data lake for high-value energy datasets from U.S. Department of Energy programs, offices and national laboratories, including renewable energy and energy-system research data.",
+    "uses": "Find and analyze renewable-energy datasets, support energy-system modelling and reuse large research datasets in computational workflows.",
+    "audience": "Renewable-energy engineers, hydropower researchers, data scientists, national laboratories and energy technology developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OEDI",
+      "DOE",
+      "renewable energy",
+      "energy datasets",
+      "data lake"
+    ],
+    "industry": "Renewable energy and energy systems",
+    "organizationType": "DOE initiative hosted through national-laboratory data infrastructure",
+    "access": "Public datasets; AWS access methods and individual dataset terms vary",
+    "evidence": [
+      "https://www.energy.gov/data/open-energy-data",
+      "https://registry.opendata.aws/oedi-data-lake/"
+    ],
+    "verificationNotes": "DOE's official Open Energy Data page identifies OEDI as hosted by NREL; the AWS Open Data Registry entry describes the DOE Open Energy Data Initiative data lake and its public energy datasets."
+  },
+  {
+    "id": "civil-010",
+    "name": "USGS Science Data Catalog",
+    "department": "civil",
+    "subcategory": "Geospatial, earth science and engineering data discovery",
+    "type": "Government scientific metadata catalogue",
+    "url": "https://data.usgs.gov/datacatalog/",
+    "docs": "https://www.doi.gov/gss",
+    "description": "U.S. Geological Survey catalogue providing discovery metadata for published USGS datasets across earth science and related scientific disciplines.",
+    "uses": "Discover geospatial, geological, hydrological and environmental datasets for site assessment, infrastructure planning and earth-science analysis.",
+    "audience": "Civil and environmental engineers, geologists, GIS analysts, researchers and public agencies",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "USGS",
+      "science data",
+      "geospatial",
+      "earth science",
+      "metadata"
+    ],
+    "industry": "Earth science and infrastructure",
+    "organizationType": "United States government science agency",
+    "access": "Public catalogue; direct endpoint access should be checked because the official page's linked service returned an access restriction during review",
+    "evidence": [
+      "https://www.doi.gov/gss"
+    ],
+    "verificationNotes": "The U.S. Department of the Interior's official science resources page identifies the USGS Science Data Catalog as a comprehensive metadata catalogue; direct endpoint returned 403 during this review."
+  },
+  {
+    "id": "civil-011",
+    "name": "USGS Water Data for the Nation",
+    "department": "civil",
+    "subcategory": "Streamflow, groundwater, water quality and water-use monitoring",
+    "type": "Government hydrological data service",
+    "url": "https://waterdata.usgs.gov/",
+    "docs": "https://www.doi.gov/gss",
+    "description": "USGS service for real-time and historical measurements of groundwater levels, streamflow, water quality and water use collected through monitoring networks.",
+    "uses": "Support hydrological modelling, flood studies, water-resource planning, river engineering and environmental monitoring.",
+    "audience": "Hydropower and civil engineers, hydrologists, water utilities, researchers and environmental agencies",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "USGS",
+      "water data",
+      "streamflow",
+      "groundwater",
+      "hydrology"
+    ],
+    "industry": "Water resources and civil infrastructure",
+    "organizationType": "United States government science agency",
+    "access": "Public data service; direct endpoint returned an access restriction during this review",
+    "evidence": [
+      "https://www.doi.gov/gss"
+    ],
+    "verificationNotes": "The official DOI science resources page describes the USGS Water Data for the Nation service and its measurement categories; direct endpoint returned 403 during this review."
+  },
+  {
+    "id": "civil-012",
+    "name": "USGS The National Map Downloader",
+    "department": "civil",
+    "subcategory": "Topographic maps, elevation, imagery and hydrography datasets",
+    "type": "Government geospatial data download tool",
+    "url": "https://apps.nationalmap.gov/downloader/",
+    "docs": "https://www.doi.gov/gss",
+    "description": "USGS download interface for foundational National Map geospatial products, including topographic maps and datasets such as elevation, imagery, boundaries, transportation and hydrography.",
+    "uses": "Download base mapping and terrain datasets for surveying, civil engineering, GIS, infrastructure design and environmental assessment.",
+    "audience": "Surveyors, civil engineers, GIS specialists, planners, researchers and public agencies",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "USGS",
+      "National Map",
+      "topographic maps",
+      "elevation",
+      "GIS"
+    ],
+    "industry": "Geospatial infrastructure and civil engineering",
+    "organizationType": "United States government science agency",
+    "access": "Public data catalogue and download interface; some services may have separate access or bulk-download conditions",
+    "evidence": [
+      "https://www.doi.gov/gss",
+      "https://apps.nationalmap.gov/downloader/"
+    ],
+    "verificationNotes": "Official DOI page describes National Map downloadable topographic and foundational geospatial datasets; the linked USGS Downloader endpoint was reachable during this review."
   }
 ]
