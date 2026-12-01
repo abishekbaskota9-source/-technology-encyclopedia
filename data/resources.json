@@ -21477,5 +21477,494 @@
       "https://www.iea.org/reports/"
     ],
     "verificationNotes": "IEA reports index lists this report dated 21 September 2026; exact report URL needs a direct page check."
+  },
+  {
+    "id": "industry-014",
+    "name": "NIST Technical Series Publications",
+    "department": "industry",
+    "subcategory": "Technical research publications and engineering guidance",
+    "type": "Official technical publication catalogue",
+    "url": "https://www.nist.gov/nist-research-library/nist-publications",
+    "docs": "https://pages.nist.gov/NIST-Tech-Pubs/",
+    "description": "National Institute of Standards and Technology catalogue of technical reports, recommendations, practice guides, handbooks and other externally distributed technical publications.",
+    "uses": "Find authoritative engineering methods, measurement guidance, technology research and technical reports.",
+    "audience": "Engineers, scientists, standards professionals, students and technology policy teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "technical reports",
+      "engineering research",
+      "standards"
+    ],
+    "industry": "Cross-industry technology and engineering",
+    "organizationType": "U.S. National Institute of Standards and Technology",
+    "access": "Public catalogue; individual publication access and formats vary",
+    "pricing": "No catalogue fee stated; check each publication",
+    "evidence": [
+      "https://www.nist.gov/nist-research-library/nist-publications",
+      "https://pages.nist.gov/NIST-Tech-Pubs/"
+    ],
+    "verificationNotes": "Reviewed the official NIST catalogue description and publication-list portal; catalogue covers reports, recommendations, practice guides and handbooks."
+  },
+  {
+    "id": "industry-015",
+    "name": "NIST Standards Information Center",
+    "department": "industry",
+    "subcategory": "Standards research and conformity assessment",
+    "type": "Official standards information service",
+    "url": "https://www.nist.gov/standardsgov/standards-information-center",
+    "docs": "https://www.nist.gov/standardsgov/learn-more-about-standards",
+    "description": "NIST public portal helping government, academia and industry navigate national and international standards, regulations and conformity-assessment resources.",
+    "uses": "Identify relevant standards developers, standards research routes, regulatory references and conformity-assessment guidance.",
+    "audience": "Manufacturers, compliance engineers, researchers, procurement teams and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "standards",
+      "conformity assessment",
+      "regulation"
+    ],
+    "industry": "Manufacturing and regulated technology sectors",
+    "organizationType": "U.S. National Institute of Standards and Technology",
+    "access": "Public web portal",
+    "pricing": "Free information portal; underlying standards may require purchase",
+    "evidence": [
+      "https://www.nist.gov/standardsgov/standards-information-center",
+      "https://www.nist.gov/standardsgov/learn-more-about-standards"
+    ],
+    "verificationNotes": "Official NIST pages reviewed; the centre offers standards navigation, referrals and publications."
+  },
+  {
+    "id": "industry-016",
+    "name": "Standards.gov",
+    "department": "industry",
+    "subcategory": "Standards coordination and policy",
+    "type": "Official standards portal",
+    "url": "https://www.nist.gov/standardsgov",
+    "docs": "https://www.nist.gov/standardsgov/resources",
+    "description": "NIST Standards Coordination Office portal covering standards coordination, conformity assessment, laboratory accreditation, quality management and standards policy.",
+    "uses": "Understand standards policy, coordination processes and official standards resources.",
+    "audience": "Standards developers, regulators, manufacturers, laboratories and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Standards.gov",
+      "NIST",
+      "standardization",
+      "quality"
+    ],
+    "industry": "Cross-sector standards and conformity assessment",
+    "organizationType": "U.S. National Institute of Standards and Technology",
+    "access": "Public web portal",
+    "pricing": "Free information portal; individual standards may be paid",
+    "evidence": [
+      "https://www.nist.gov/standardsgov",
+      "https://www.nist.gov/standardsgov/resources"
+    ],
+    "verificationNotes": "Official Standards.gov landing page and resources page reviewed."
+  },
+  {
+    "id": "industry-017",
+    "name": "NIST Standards Incorporated by Reference Database Guide",
+    "department": "industry",
+    "subcategory": "Regulatory standards references",
+    "type": "Official standards database guide",
+    "url": "https://www.nist.gov/standardsgov/use-standards-us-federal-agencies",
+    "docs": "https://www.nist.gov/standardsgov/use-standards-us-federal-agencies",
+    "description": "NIST guide to standards referenced in U.S. federal regulations and procurement, including pointers to the Standards Incorporated by Reference database and agency standards repositories.",
+    "uses": "Trace regulatory standards references and discover standards used in federal procurement and agency requirements.",
+    "audience": "Compliance specialists, industrial engineers, legal researchers and procurement professionals",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "SIBR",
+      "regulatory standards",
+      "procurement",
+      "NIST"
+    ],
+    "industry": "Regulated industries and public procurement",
+    "organizationType": "U.S. National Institute of Standards and Technology",
+    "access": "Public guide with links to external standards databases",
+    "pricing": "Some referenced standards are available only through standards developers or authorized resellers",
+    "evidence": [
+      "https://www.nist.gov/standardsgov/use-standards-us-federal-agencies"
+    ],
+    "verificationNotes": "Official NIST page reviewed; it describes SIBR and links agency standards databases."
+  },
+  {
+    "id": "electrical-007",
+    "name": "IEEE Standards Search",
+    "department": "electrical",
+    "subcategory": "Electrical, power, electronics and communications standards",
+    "type": "Official standards catalogue",
+    "url": "https://standards.ieee.org/standard/",
+    "docs": "https://standards.ieee.org/standard/",
+    "description": "IEEE Standards Association search portal for published standards across power and energy, smart grids, batteries, communications, electronics, cybersecurity, healthcare IT and software.",
+    "uses": "Locate standards by topic and designation, review related resources and identify applicable engineering standards.",
+    "audience": "Electrical engineers, power-system planners, electronics designers, telecom engineers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IEEE",
+      "power systems",
+      "smart grid",
+      "electronics",
+      "telecommunications"
+    ],
+    "industry": "Electrical, electronic, computing and communications engineering",
+    "organizationType": "IEEE Standards Association",
+    "access": "Public search and catalogue; full standards access varies",
+    "pricing": "Many standards require purchase or subscription",
+    "evidence": [
+      "https://standards.ieee.org/standard/"
+    ],
+    "verificationNotes": "Official IEEE Standards Association search page reviewed; its topic taxonomy includes power and energy, smart grid, batteries, communications and computer technology."
+  },
+  {
+    "id": "cloud-008",
+    "name": "NIST Cybersecurity and Privacy Publications",
+    "department": "cloud",
+    "subcategory": "Cybersecurity standards and technical guidance",
+    "type": "Official cybersecurity publication catalogue",
+    "url": "https://csrc.nist.gov/publications",
+    "docs": "https://csrc.nist.gov/publications",
+    "description": "NIST Computer Security Resource Center catalogue of FIPS, Special Publications, Interagency Reports, cybersecurity practice guides and related security research.",
+    "uses": "Find security controls, risk-management guidance, technical specifications and cybersecurity implementation references.",
+    "audience": "Security architects, cloud engineers, auditors, IT administrators and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "cybersecurity",
+      "FIPS",
+      "SP 800",
+      "privacy"
+    ],
+    "industry": "Information technology and cybersecurity",
+    "organizationType": "U.S. National Institute of Standards and Technology",
+    "access": "Public publication catalogue; publication terms vary",
+    "pricing": "Free catalogue and many downloadable publications",
+    "evidence": [
+      "https://csrc.nist.gov/publications"
+    ],
+    "verificationNotes": "Official NIST CSRC publications page reviewed; it lists FIPS, SP, IR, CSWP and other security publication series."
+  },
+  {
+    "id": "mechanical-003",
+    "name": "NASA Technical Reports Server",
+    "department": "mechanical",
+    "subcategory": "Aerospace, mechanical and multidisciplinary engineering research",
+    "type": "Official technical research repository",
+    "url": "https://ntrs.nasa.gov/",
+    "docs": "https://ntrs.nasa.gov/",
+    "description": "NASA repository providing searchable metadata and publicly available full-text documents, images and videos from NASA-funded or NASA-created scientific and technical information.",
+    "uses": "Research aeronautics, propulsion, materials, structures, thermal systems, space technology and engineering methods.",
+    "audience": "Aerospace and mechanical engineers, researchers, students and technical historians",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NASA",
+      "aerospace",
+      "mechanical engineering",
+      "technical reports"
+    ],
+    "industry": "Aerospace and advanced engineering",
+    "organizationType": "National Aeronautics and Space Administration",
+    "access": "Publicly available content; usage subject to NASA terms and individual record conditions",
+    "pricing": "Public search and many documents are free",
+    "evidence": [
+      "https://ntrs.nasa.gov/"
+    ],
+    "verificationNotes": "Official NASA NTRS page reviewed; it describes public metadata, full-text documents, images, videos, papers, patents and technical reports."
+  },
+  {
+    "id": "electronics-003",
+    "name": "OSTI.GOV Scientific and Technical Research Library",
+    "department": "electronics",
+    "subcategory": "Energy, physical science and engineering research",
+    "type": "Official research discovery platform",
+    "url": "https://www.osti.gov/",
+    "docs": "https://www.osti.gov/search-tools",
+    "description": "U.S. Department of Energy Office of Scientific and Technical Information search platform for DOE-funded research outputs, including papers, technical reports, datasets, software, patents and conference materials.",
+    "uses": "Discover research in materials, electronics, energy systems, computing, physics and applied engineering.",
+    "audience": "Researchers, engineers, students, national-laboratory teams and technology developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OSTI",
+      "DOE",
+      "technical reports",
+      "datasets",
+      "scientific software"
+    ],
+    "industry": "Energy, physical sciences and engineering",
+    "organizationType": "U.S. Department of Energy Office of Scientific and Technical Information",
+    "access": "Public search platform; full-text access depends on the record",
+    "pricing": "Free search; linked publisher content may have separate access terms",
+    "evidence": [
+      "https://www.osti.gov/",
+      "https://www.osti.gov/search-tools"
+    ],
+    "verificationNotes": "Official OSTI search-tools page reviewed; it identifies OSTI.GOV as the primary DOE R&D discovery tool and describes its resource types."
+  },
+  {
+    "id": "hydropower-013",
+    "name": "DOE Data Explorer",
+    "department": "hydropower",
+    "subcategory": "Energy and hydropower research datasets",
+    "type": "Official scientific data discovery tool",
+    "url": "https://www.osti.gov/dataexplorer",
+    "docs": "https://www.osti.gov/dataexplorer",
+    "description": "DOE discovery tool for publicly available datasets, data collections and data projects resulting from Department of Energy-funded research.",
+    "uses": "Locate research datasets relevant to hydropower, water-energy systems, grid integration, renewables and energy technology.",
+    "audience": "Hydropower researchers, energy analysts, engineers and data scientists",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "DOE",
+      "data",
+      "hydropower research",
+      "energy systems"
+    ],
+    "industry": "Energy research and water-energy systems",
+    "organizationType": "U.S. Department of Energy Office of Scientific and Technical Information",
+    "access": "Public discovery portal; dataset access follows repository terms",
+    "pricing": "Free discovery; linked data terms vary",
+    "evidence": [
+      "https://www.osti.gov/search-tools",
+      "https://www.energy.gov/scientific-and-technical-information"
+    ],
+    "verificationNotes": "DOE and OSTI official pages describe Data Explorer as the search tool for DOE-funded scientific datasets and data collections."
+  },
+  {
+    "id": "software-004",
+    "name": "DOE CODE",
+    "department": "software",
+    "subcategory": "Scientific software and open-source research code",
+    "type": "Official research software catalogue",
+    "url": "https://www.osti.gov/doecode/",
+    "docs": "https://www.osti.gov/search-tools",
+    "description": "Department of Energy software services platform and discovery tool for DOE-funded code, supporting software announcements, repository services and discovery.",
+    "uses": "Find scientific software, reusable research code and software projects developed through DOE-funded research.",
+    "audience": "Scientific software engineers, researchers, developers and national-laboratory teams",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "DOE CODE",
+      "scientific software",
+      "research code",
+      "open source"
+    ],
+    "industry": "Scientific computing and research software",
+    "organizationType": "U.S. Department of Energy Office of Scientific and Technical Information",
+    "access": "Public discovery; submission and repository features may have eligibility requirements",
+    "pricing": "No price stated on the reviewed search-tools page",
+    "evidence": [
+      "https://www.osti.gov/search-tools"
+    ],
+    "verificationNotes": "Official OSTI page confirms DOE CODE's purpose and capabilities; direct service endpoint should be rechecked before marking fully verified."
+  },
+  {
+    "id": "software-005",
+    "name": "DOE Public Access Gateway for Energy and Science (DOE PAGES)",
+    "department": "software",
+    "subcategory": "Energy and science scholarly publications",
+    "type": "Official research publication discovery platform",
+    "url": "https://www.osti.gov/pages/",
+    "docs": "https://www.osti.gov/search-tools",
+    "description": "DOE discovery service for peer-reviewed scholarly publications and accepted manuscripts resulting from DOE-funded research.",
+    "uses": "Find research evidence for energy technology, materials science, computing, engineering and applied physics.",
+    "audience": "Researchers, engineers, graduate students and science-policy analysts",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "DOE PAGES",
+      "peer-reviewed research",
+      "energy science",
+      "public access"
+    ],
+    "industry": "Energy and multidisciplinary science research",
+    "organizationType": "U.S. Department of Energy Office of Scientific and Technical Information",
+    "access": "Public discovery; full text depends on publication and access conditions",
+    "pricing": "No catalogue fee stated",
+    "evidence": [
+      "https://www.osti.gov/search-tools",
+      "https://www.energy.gov/science/scientific-and-technical-information"
+    ],
+    "verificationNotes": "Official DOE/OSTI descriptions confirm DOE PAGES purpose; service endpoint needs direct follow-up verification."
+  },
+  {
+    "id": "industry-018",
+    "name": "Science.gov",
+    "department": "industry",
+    "subcategory": "Government-funded science and technology research discovery",
+    "type": "Federated scientific search portal",
+    "url": "https://www.science.gov/",
+    "docs": "https://www.science.gov/about",
+    "description": "U.S. government science search portal providing access to federally funded research results, technical reports, scholarly publications, data, software and conference materials across participating agencies.",
+    "uses": "Search multidisciplinary scientific and engineering research without needing to know the sponsoring agency.",
+    "audience": "Engineers, scientists, students, policy researchers and technology professionals",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "Science.gov",
+      "federal research",
+      "technical reports",
+      "scientific data"
+    ],
+    "industry": "Multidisciplinary science and technology",
+    "organizationType": "U.S. federal interagency science portal",
+    "access": "Public website",
+    "pricing": "Free search portal; linked resources may have separate terms",
+    "evidence": [
+      "https://www.science.gov/",
+      "https://www.science.gov/about"
+    ],
+    "verificationNotes": "Official Science.gov About page reviewed; it describes the portal's federal research coverage and real-time search."
+  },
+  {
+    "id": "civil-003",
+    "name": "USGS National Geologic Map Database",
+    "department": "civil",
+    "subcategory": "Geological mapping and geotechnical reference data",
+    "type": "Official geoscience data repository",
+    "url": "https://ngmdb.usgs.gov/",
+    "docs": "https://www.usgs.gov/programs/national-cooperative-geologic-mapping-program/science/national-geologic-map-database-0",
+    "description": "U.S. Geological Survey archive of geologic maps, reports, stratigraphic information and standardized geoscience data maintained with state geological survey partners.",
+    "uses": "Support geological hazard studies, site investigation, mineral and water-resource assessment, land-use planning and infrastructure design.",
+    "audience": "Civil and geotechnical engineers, geologists, planners, researchers and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "USGS",
+      "geology",
+      "geotechnical",
+      "maps",
+      "infrastructure"
+    ],
+    "industry": "Civil engineering, geology and earth resources",
+    "organizationType": "U.S. Geological Survey and state geological survey partners",
+    "access": "Public catalogue with map and report access subject to individual records",
+    "pricing": "Public search; some linked products may have separate conditions",
+    "evidence": [
+      "https://ngmdb.usgs.gov/",
+      "https://www.usgs.gov/programs/national-cooperative-geologic-mapping-program/science/national-geologic-map-database-0"
+    ],
+    "verificationNotes": "Official NGMDB portal and USGS programme page reviewed; the database provides geologic maps, reports, map standards and geoscience data."
+  },
+  {
+    "id": "civil-004",
+    "name": "USGS ScienceBase",
+    "department": "civil",
+    "subcategory": "Environmental, earth science and infrastructure datasets",
+    "type": "Official scientific data repository",
+    "url": "https://www.sciencebase.gov/",
+    "docs": "https://www.usgs.gov/data-management/repositories",
+    "description": "USGS information-management platform used to centralize and preserve scientific data and products across disciplines.",
+    "uses": "Discover geospatial, environmental, geological, hydrological and other earth-science data for engineering and research.",
+    "audience": "Civil engineers, environmental consultants, geoscientists, GIS analysts and researchers",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "USGS",
+      "ScienceBase",
+      "geospatial data",
+      "environment"
+    ],
+    "industry": "Earth science, environment and infrastructure",
+    "organizationType": "U.S. Geological Survey",
+    "access": "Public discovery; individual data access and reuse terms vary",
+    "pricing": "No platform fee stated in the reviewed USGS repository guide",
+    "evidence": [
+      "https://www.usgs.gov/data-management/repositories"
+    ],
+    "verificationNotes": "USGS repository guide identifies ScienceBase as a trusted digital repository; direct platform landing page needs further review."
+  },
+  {
+    "id": "hydropower-014",
+    "name": "USGS National Water Information System",
+    "department": "hydropower",
+    "subcategory": "Water resources and hydrological monitoring data",
+    "type": "Official hydrological data system",
+    "url": "https://waterdata.usgs.gov/nwis",
+    "docs": "https://www.usgs.gov/data-management/repositories",
+    "description": "USGS water-resources information system providing access to water data collected at monitoring sites across the United States and territories.",
+    "uses": "Analyze streamflow, water levels and water-resource observations for hydropower studies, watershed analysis and water infrastructure planning.",
+    "audience": "Hydropower engineers, hydrologists, civil engineers, water utilities and researchers",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "USGS",
+      "NWIS",
+      "streamflow",
+      "hydrology",
+      "water resources"
+    ],
+    "industry": "Hydropower, water resources and civil infrastructure",
+    "organizationType": "U.S. Geological Survey",
+    "access": "Public data access; individual datasets have metadata and usage conditions",
+    "pricing": "No access fee stated in the reviewed USGS repository guide",
+    "evidence": [
+      "https://www.usgs.gov/data-management/repositories"
+    ],
+    "verificationNotes": "USGS repository page describes NWIS and its water-data coverage; exact NWIS interface should be rechecked before verification upgrade."
+  },
+  {
+    "id": "civil-005",
+    "name": "Center for Engineering Strong Motion Data",
+    "department": "civil",
+    "subcategory": "Earthquake engineering and structural response datasets",
+    "type": "Official engineering data repository",
+    "url": "https://www.strongmotioncenter.org/",
+    "docs": "https://www.usgs.gov/office-of-science-quality-and-integrity/acceptable-digital-repositories-usgs-scientific-data",
+    "description": "Engineering strong-motion data resource jointly associated with the USGS and California Geological Survey, supporting access to earthquake ground-motion records.",
+    "uses": "Study seismic loading, structural response, earthquake engineering and infrastructure resilience.",
+    "audience": "Structural engineers, earthquake engineers, seismologists and researchers",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "strong motion",
+      "earthquake engineering",
+      "seismic data",
+      "USGS"
+    ],
+    "industry": "Civil and structural engineering",
+    "organizationType": "USGS and California Geological Survey",
+    "access": "Public data discovery; record and service conditions may vary",
+    "pricing": "No price stated in the USGS repository listing",
+    "evidence": [
+      "https://www.usgs.gov/office-of-science-quality-and-integrity/acceptable-digital-repositories-usgs-scientific-data"
+    ],
+    "verificationNotes": "USGS official repository list identifies CESMD and its institutional owners; direct service page requires a separate check."
+  },
+  {
+    "id": "industry-019",
+    "name": "NIST Cybersecurity and Privacy Resource Publications",
+    "department": "industry",
+    "subcategory": "Industrial cybersecurity and digital risk guidance",
+    "type": "Official technical guidance library",
+    "url": "https://csrc.nist.gov/publications",
+    "docs": "https://csrc.nist.gov/publications",
+    "description": "Technical publication collection covering information-system security, privacy, cybersecurity practice guides and related standards used across government and industry.",
+    "uses": "Develop security programmes, assess cyber risk and select technical controls for enterprise and industrial digital systems.",
+    "audience": "CISOs, OT security teams, IT managers, compliance engineers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "industrial cybersecurity",
+      "risk management",
+      "security controls"
+    ],
+    "industry": "Industry and enterprise cybersecurity",
+    "organizationType": "U.S. National Institute of Standards and Technology",
+    "access": "Public publication catalogue",
+    "pricing": "Many publications are freely accessible",
+    "evidence": [
+      "https://csrc.nist.gov/publications"
+    ],
+    "verificationNotes": "Official NIST publication catalogue reviewed; includes FIPS, SP, IR, cybersecurity practice guides and related material."
   }
 ]
