@@ -22849,5 +22849,176 @@
       "https://apps.nationalmap.gov/downloader/"
     ],
     "verificationNotes": "Official DOI page describes National Map downloadable topographic and foundational geospatial datasets; the linked USGS Downloader endpoint was reachable during this review."
+  },
+  {
+    "id": "industry-029",
+    "name": "National Laboratory of the Rockies — Wind Data and Tools",
+    "department": "industry",
+    "subcategory": "Wind energy datasets, models and engineering tools",
+    "type": "Government laboratory technical data and tools directory",
+    "url": "https://www.nlr.gov/Wind/Data-Tools",
+    "docs": "https://www.nlr.gov/Wind/Data-Tools",
+    "description": "Official directory of wind-energy datasets, modelling tools and engineering software maintained by the U.S. Department of Energy's National Laboratory of the Rockies.",
+    "uses": "Discover wind-resource datasets, grid integration tools, simulation codes, technology cost baselines and engineering models for wind energy research.",
+    "audience": "Wind-energy engineers, power-system researchers, developers, analysts and universities",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NLR",
+      "wind energy",
+      "datasets",
+      "engineering tools",
+      "DOE"
+    ],
+    "industry": "Wind energy and power systems",
+    "organizationType": "U.S. Department of Energy national laboratory",
+    "access": "Public data and software; specific tools may have separate access conditions and data-use terms",
+    "evidence": [
+      "https://www.nlr.gov/Wind/Data-Tools"
+    ],
+    "verificationNotes": "Official NLR page reviewed; it lists public wind datasets, the Annual Technology Baseline, WIND Toolkits, Wind Resource Database, OpenFAST, FLORIS and other engineering models."
+  },
+  {
+    "id": "industry-029",
+    "name": "NLR Annual Technology Baseline (ATB)",
+    "department": "industry",
+    "subcategory": "Energy technology cost and performance assumptions",
+    "type": "Government energy analysis dataset",
+    "url": "https://atb.nlr.gov/",
+    "docs": "https://atb.nlr.gov/",
+    "description": "Annual Technology Baseline framework providing technology-specific cost and performance assumptions and modelling inputs for electricity and transportation technologies.",
+    "uses": "Compare generation technology costs, performance parameters and scenario assumptions for energy-system planning and investment analysis.",
+    "audience": "Energy analysts, electrical engineers, researchers, planners and policymakers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ATB",
+      "technology costs",
+      "energy modelling",
+      "electricity",
+      "transportation"
+    ],
+    "industry": "Energy systems and technology economics",
+    "organizationType": "U.S. Department of Energy national laboratory",
+    "access": "Public datasets; electricity and transportation datasets are freely available",
+    "evidence": [
+      "https://atb.nlr.gov/",
+      "https://www.nlr.gov/Wind/Data-Tools"
+    ],
+    "verificationNotes": "Official ATB page reviewed; it confirms free electricity and transportation datasets and describes technology-specific cost and performance assumptions."
+  },
+  {
+    "id": "electrical-009",
+    "name": "Wind Integration National Dataset (WIND) Toolkit",
+    "department": "electrical",
+    "subcategory": "Wind resource, meteorology and power-system integration datasets",
+    "type": "Government-funded renewable energy dataset",
+    "url": "https://www.nlr.gov/grid/wind-toolkit",
+    "docs": "https://www.nlr.gov/grid/wind-toolkit",
+    "description": "NLR dataset suite providing modelled meteorological conditions, wind power estimates and forecast data for wind integration studies, including offshore and continental wind resources.",
+    "uses": "Support wind farm siting, wind-power forecasting, grid integration studies, resource assessment and uncertainty analysis.",
+    "audience": "Electrical engineers, meteorologists, renewable energy developers, grid operators and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "WIND Toolkit",
+      "wind",
+      "grid integration",
+      "forecasting",
+      "meteorology"
+    ],
+    "industry": "Electrical power systems and renewable energy",
+    "organizationType": "U.S. Department of Energy national laboratory",
+    "access": "Selected datasets available through downloads, API and cloud services; some full-resolution subsets are restricted or request-based",
+    "evidence": [
+      "https://www.nlr.gov/grid/wind-toolkit"
+    ],
+    "verificationNotes": "Official NLR WIND Toolkit page reviewed; it describes the dataset coverage, resolutions, forecast horizons and data-access methods."
+  },
+  {
+    "id": "electrical-009",
+    "name": "Wind Resource Database (WRDB)",
+    "department": "electrical",
+    "subcategory": "High-resolution wind resource and climate datasets",
+    "type": "Government laboratory geospatial data platform",
+    "url": "https://wrdb.nlr.gov/",
+    "docs": "https://www.nlr.gov/Wind/Data-Tools",
+    "description": "High-resolution wind resource data platform covering the United States and multiple other countries, with downloadable datasets and interactive visual exploration.",
+    "uses": "Assess wind resource potential, compare candidate sites and support wind project development and resource modelling.",
+    "audience": "Wind-energy developers, engineers, researchers and geospatial analysts",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "WRDB",
+      "wind resource",
+      "geospatial data",
+      "renewable energy"
+    ],
+    "industry": "Wind energy and power generation",
+    "organizationType": "U.S. Department of Energy national laboratory",
+    "access": "Public datasets and visualizations; availability varies by country and dataset",
+    "evidence": [
+      "https://www.nlr.gov/Wind/Data-Tools",
+      "https://wrdb.nlr.gov/"
+    ],
+    "verificationNotes": "Official NLR Wind Data and Tools page identifies WRDB and describes its international coverage, high-resolution datasets and download/visualization features; application shell loads in browser."
+  },
+  {
+    "id": "mechanical-004",
+    "name": "OpenFAST",
+    "department": "mechanical",
+    "subcategory": "Wind turbine aero-hydro-servo-elastic engineering simulation",
+    "type": "Open-source engineering simulation software",
+    "url": "https://www.nlr.gov/wind/nwtc/openfast",
+    "docs": "https://openfast.readthedocs.io/",
+    "description": "Open-source framework for coupled aero-hydro-servo-elastic simulation of land-based and offshore wind turbines and wind plants, maintained through a public development community.",
+    "uses": "Simulate turbine loads and dynamics, evaluate turbine configurations, perform structural and aeroelastic analysis and support wind-plant engineering.",
+    "audience": "Mechanical, structural and aerospace engineers, researchers and wind-energy developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OpenFAST",
+      "wind turbine",
+      "simulation",
+      "aeroelasticity",
+      "engineering"
+    ],
+    "industry": "Mechanical and renewable energy engineering",
+    "organizationType": "U.S. Department of Energy national laboratory open-source project",
+    "access": "Open-source software; consult repository and documentation for license and build requirements",
+    "evidence": [
+      "https://www.nlr.gov/wind/nwtc/openfast",
+      "https://openfast.readthedocs.io/"
+    ],
+    "verificationNotes": "Official NLR OpenFAST page reviewed; it describes the open-source turbine simulation framework, coupled engineering models, GitHub repository and documentation."
+  },
+  {
+    "id": "software-010",
+    "name": "FLORIS Wind Plant Optimization Framework",
+    "department": "software",
+    "subcategory": "Wind farm wake modelling, layout and control optimization",
+    "type": "Open-source scientific software framework",
+    "url": "https://www.nlr.gov/wind/floris",
+    "docs": "https://natlabrockies.github.io/floris/",
+    "description": "Open-source wind plant optimization framework for modelling turbine wakes, evaluating wind farm layouts and designing flow-control strategies.",
+    "uses": "Model wake interactions, optimize turbine placement and evaluate supervisory control strategies to improve wind farm performance.",
+    "audience": "Wind-energy software developers, control engineers, researchers and wind farm operators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "FLORIS",
+      "wind farm",
+      "optimization",
+      "wake steering",
+      "control"
+    ],
+    "industry": "Scientific computing and renewable energy software",
+    "organizationType": "Developed by NLR and Delft University of Technology with U.S. DOE support",
+    "access": "Open-source code and public documentation; review repository license and dependencies",
+    "evidence": [
+      "https://www.nlr.gov/wind/floris",
+      "https://natlabrockies.github.io/floris/"
+    ],
+    "verificationNotes": "Official NLR FLORIS page reviewed; it describes FLORIS as open-source wind plant optimization software and documents wake steering, control and GitHub access."
   }
 ]
