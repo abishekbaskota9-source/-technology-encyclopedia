@@ -52,7 +52,6 @@
     "access": "Public documentation; model and dataset access varies by license and repository gating",
     "pricing": "Not stated in the reviewed Transformers documentation; hosted services may have separate terms",
     "evidence": [
-      "https://huggingface.co/docs/transformers/main/en/index",
       "https://huggingface.co/docs/transformers/main/en/index"
     ],
     "verificationNotes": "Official Transformers documentation reviewed; it covers text, vision, audio, video and multimodal model definitions and workflows."
