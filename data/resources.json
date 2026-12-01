@@ -21062,5 +21062,420 @@
       "https://kubernetes.io/docs/concepts/security/"
     ],
     "verificationNotes": "Official Kubernetes security concepts page reviewed."
+  },
+  {
+    "id": "industry-007",
+    "name": "NIST SP 800-82 Rev. 4 Initial Public Draft",
+    "department": "industry",
+    "subcategory": "Operational technology cybersecurity",
+    "type": "Government technical guidance",
+    "url": "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
+    "docs": "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
+    "description": "Initial public draft of NIST guidance for securing operational technology while addressing safety, reliability and performance requirements across industrial control, building automation, transport, water and other OT environments.",
+    "uses": "Review evolving OT security architecture, asset management, monitoring, zero-trust principles and risk controls.",
+    "audience": "OT security architects, industrial cybersecurity teams and critical-infrastructure operators",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "OT security",
+      "ICS",
+      "SCADA",
+      "zero trust"
+    ],
+    "industry": "Industrial cybersecurity and critical infrastructure",
+    "organizationType": "National standards and technology institute",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
+      "https://www.nist.gov/news-events/news/2026/09/guide-operational-technology-ot-security-nist-requests-comments-draft-sp"
+    ],
+    "verificationNotes": "NIST publication page identifies this as the September 2026 initial public draft, with scope and revision changes. Draft status retained."
+  },
+  {
+    "id": "industry-008",
+    "name": "NIST Operational Technology Security Publications",
+    "department": "industry",
+    "subcategory": "OT security reference library",
+    "type": "Government technical resource directory",
+    "url": "https://csrc.nist.gov/projects/operational-technology-security/publications",
+    "docs": "https://csrc.nist.gov/projects/operational-technology-security/publications",
+    "description": "NIST index of publications related to operational technology security, including OT security guidance, water and wastewater security, backup guidance and manufacturing cybersecurity.",
+    "uses": "Locate authoritative OT cybersecurity publications and implementation references.",
+    "audience": "Industrial security professionals, utilities, manufacturers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "NIST",
+      "OT security",
+      "ICS publications"
+    ],
+    "industry": "Industrial cybersecurity",
+    "organizationType": "National standards and technology institute",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://csrc.nist.gov/projects/operational-technology-security/publications"
+    ],
+    "verificationNotes": "NIST CSRC publication index reviewed; individual documents retain their own final or draft status."
+  },
+  {
+    "id": "industry-009",
+    "name": "NIST SP 1800-45: Cybersecurity for the Water and Wastewater Sector",
+    "department": "industry",
+    "subcategory": "Water and wastewater OT cybersecurity",
+    "type": "Government practice guide",
+    "url": "https://csrc.nist.gov/pubs/sp/1800/45/final",
+    "docs": "https://csrc.nist.gov/pubs/sp/1800/45/final",
+    "description": "NIST practice guide addressing cybersecurity for water and wastewater sector systems, including operational technology remote access.",
+    "uses": "Study reference architectures and security practices for utility OT and remote access.",
+    "audience": "Water utilities, OT engineers and cybersecurity practitioners",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "water utilities",
+      "OT remote access",
+      "cybersecurity"
+    ],
+    "industry": "Water infrastructure and cybersecurity",
+    "organizationType": "National standards and technology institute",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://csrc.nist.gov/projects/operational-technology-security/publications"
+    ],
+    "verificationNotes": "Listed by NIST's OT Security publications index as SP 1800-45, final, published June 24 2026."
+  },
+  {
+    "id": "industry-010",
+    "name": "NIST SP 1339: OT Backup Quick Start Guide",
+    "department": "industry",
+    "subcategory": "Industrial backup and recovery",
+    "type": "Government technical guide",
+    "url": "https://csrc.nist.gov/pubs/sp/1339/final",
+    "docs": "https://csrc.nist.gov/pubs/sp/1339/final",
+    "description": "NIST quick-start publication focused on backup practices for operational technology environments.",
+    "uses": "Develop backup and recovery practices for OT assets and industrial control environments.",
+    "audience": "OT administrators, plant engineers and industrial cybersecurity teams",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "OT backup",
+      "recovery",
+      "resilience"
+    ],
+    "industry": "Industrial operations and cybersecurity",
+    "organizationType": "National standards and technology institute",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://csrc.nist.gov/projects/operational-technology-security/publications"
+    ],
+    "verificationNotes": "NIST OT publications index lists SP 1339 as final, published June 17 2026; dedicated record page still needs review."
+  },
+  {
+    "id": "industry-011",
+    "name": "ISA/IEC 62443 Series",
+    "department": "industry",
+    "subcategory": "Industrial automation cybersecurity standards",
+    "type": "International consensus standards",
+    "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+    "docs": "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+    "description": "Standards series defining requirements and processes for implementing and maintaining cybersecurity in industrial automation and control systems.",
+    "uses": "Structure IACS cybersecurity programs, risk assessments and secure lifecycle practices.",
+    "audience": "OT security engineers, automation vendors, integrators and industrial asset owners",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ISA/IEC 62443",
+      "IACS",
+      "industrial cybersecurity"
+    ],
+    "industry": "Industrial automation and cybersecurity",
+    "organizationType": "International Society of Automation and IEC standards series",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards"
+    ],
+    "verificationNotes": "ISA's official series page describes scope, lifecycle and applicability across industrial sectors."
+  },
+  {
+    "id": "industry-012",
+    "name": "ISA Standards Catalogue",
+    "department": "industry",
+    "subcategory": "Automation and control standards",
+    "type": "Standards catalogue",
+    "url": "https://www.isa.org/standards-and-publications/isa-standards",
+    "docs": "https://www.isa.org/standards-and-publications/isa-standards/search",
+    "description": "Catalogue of ISA consensus standards, recommended practices and technical reports for automation and control systems.",
+    "uses": "Discover standards covering alarms, batch control, safety, enterprise-control integration, HMI, instrumentation and wireless automation.",
+    "audience": "Control engineers, process engineers, system integrators and standards researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ISA standards",
+      "automation",
+      "process control"
+    ],
+    "industry": "Industrial automation",
+    "organizationType": "International Society of Automation",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.isa.org/standards-and-publications/isa-standards",
+      "https://www.isa.org/standards-and-publications/isa-standards/search"
+    ],
+    "verificationNotes": "Official ISA catalogue explains its consensus standards development process and provides a searchable standards list."
+  },
+  {
+    "id": "industry-013",
+    "name": "ISA-105 Testing, Calibration and Commissioning Standards",
+    "department": "industry",
+    "subcategory": "Automation testing and commissioning",
+    "type": "Industrial standards series",
+    "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-105-standards",
+    "docs": "https://www.isa.org/standards-and-publications/isa-standards/isa-105-standards",
+    "description": "ISA-105 series covering testing, calibration and commissioning practices for process-industry automation systems, including FAT, SAT and SIT.",
+    "uses": "Plan factory acceptance testing, site acceptance testing, integration testing and calibration programs.",
+    "audience": "Instrumentation engineers, commissioning teams and automation vendors",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "ISA-105",
+      "FAT",
+      "SAT",
+      "SIT",
+      "commissioning"
+    ],
+    "industry": "Process automation",
+    "organizationType": "International Society of Automation",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.isa.org/standards-and-publications/isa-standards/isa-105-standards"
+    ],
+    "verificationNotes": "Official ISA-105 page describes testing, calibration, commissioning and FAT/SAT/SIT coverage."
+  },
+  {
+    "id": "hydropower-007",
+    "name": "U.S. DOE Hydropower Program",
+    "department": "hydropower",
+    "subcategory": "Hydropower research and development",
+    "type": "Government research program",
+    "url": "https://www.energy.gov/cmei/water/hydropower-program",
+    "docs": "https://www.energy.gov/cmei/water/hydropower-program",
+    "description": "U.S. Department of Energy program advancing cost-effective, reliable and secure hydropower and pumped-storage technologies through research, development and demonstration.",
+    "uses": "Research low-impact hydropower, fleet modernization, maintenance, cybersecurity, grid integration and data analytics.",
+    "audience": "Hydropower developers, utilities, researchers and energy engineers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "DOE",
+      "hydropower R&D",
+      "pumped storage",
+      "grid reliability"
+    ],
+    "industry": "Renewable energy and hydropower",
+    "organizationType": "U.S. Department of Energy program",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/hydropower-program"
+    ],
+    "verificationNotes": "Official DOE program page describes mission and five research activity areas."
+  },
+  {
+    "id": "hydropower-008",
+    "name": "DOE HydroWIRES Initiative",
+    "department": "hydropower",
+    "subcategory": "Hydropower and grid integration",
+    "type": "Government research initiative",
+    "url": "https://www.energy.gov/cmei/water/hydrowires-initiative",
+    "docs": "https://www.energy.gov/cmei/water/hydrowires-initiative",
+    "description": "DOE initiative researching how hydropower can support a more reliable, resilient and flexible electricity system.",
+    "uses": "Study hydropower flexibility, grid services, operations and integration with changing power systems.",
+    "audience": "Power-system planners, hydropower operators and energy researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "HydroWIRES",
+      "grid flexibility",
+      "hydropower"
+    ],
+    "industry": "Electric power and hydropower",
+    "organizationType": "U.S. Department of Energy initiative",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/hydrowires-initiative"
+    ],
+    "verificationNotes": "Official DOE page outlines the initiative's purpose and research areas."
+  },
+  {
+    "id": "hydropower-009",
+    "name": "U.S. Bureau of Reclamation Hydropower Program",
+    "department": "hydropower",
+    "subcategory": "Hydropower asset modernization",
+    "type": "Government program",
+    "url": "https://www.usbr.gov/power/",
+    "docs": "https://www.usbr.gov/power/",
+    "description": "Bureau of Reclamation hydropower program covering federal hydropower facilities, modernization, technological innovation and power-generation policy.",
+    "uses": "Research hydropower facility improvements, operational modernization and generation technology.",
+    "audience": "Hydropower engineers, public utilities and project developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "USBR",
+      "hydropower modernization",
+      "generation"
+    ],
+    "industry": "Hydropower and public infrastructure",
+    "organizationType": "U.S. Bureau of Reclamation",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.usbr.gov/power/"
+    ],
+    "verificationNotes": "Official Reclamation page describes its Hydropower Action Plan and technology innovation priorities."
+  },
+  {
+    "id": "hydropower-010",
+    "name": "International Hydropower Association Publications",
+    "department": "hydropower",
+    "subcategory": "Hydropower industry research",
+    "type": "Industry research library",
+    "url": "https://www.hydropower.org/resources/publications",
+    "docs": "https://www.hydropower.org/resources/publications",
+    "description": "International Hydropower Association library of hydropower outlooks, technical guidance, sustainability, pumped-storage and industry research publications.",
+    "uses": "Research global hydropower deployment, project development, pumped storage and sustainability practices.",
+    "audience": "Hydropower professionals, policymakers, investors and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IHA",
+      "hydropower outlook",
+      "pumped storage",
+      "sustainability"
+    ],
+    "industry": "Hydropower and renewable energy",
+    "organizationType": "International industry association",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.hydropower.org/resources/publications"
+    ],
+    "verificationNotes": "IHA publication library lists its 2026 World Hydropower Outlook and technical publications."
+  },
+  {
+    "id": "hydropower-011",
+    "name": "IEA Hydroelectricity Data and Analysis",
+    "department": "hydropower",
+    "subcategory": "Hydropower capacity and generation data",
+    "type": "International energy data resource",
+    "url": "https://www.iea.org/energy-system/energy-supply/hydroelectricity",
+    "docs": "https://www.iea.org/energy-system/energy-supply/hydroelectricity",
+    "description": "IEA data and analysis resource tracking hydroelectricity generation, installed capacity and net capacity additions by region.",
+    "uses": "Compare hydropower generation and installed capacity trends across global regions.",
+    "audience": "Energy analysts, utilities, researchers and policymakers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IEA",
+      "hydroelectricity",
+      "capacity data",
+      "generation"
+    ],
+    "industry": "Electric power and renewable energy",
+    "organizationType": "International Energy Agency",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.iea.org/energy-system/energy-supply/hydroelectricity"
+    ],
+    "verificationNotes": "IEA page provides latest hydroelectricity findings and identifies Renewable Energy Progress Tracker as data source."
+  },
+  {
+    "id": "hydropower-012",
+    "name": "IEA Technology Roadmap: Hydropower",
+    "department": "hydropower",
+    "subcategory": "Hydropower technology roadmap",
+    "type": "Technical roadmap",
+    "url": "https://www.iea.org/reports/technology-roadmap-hydropower",
+    "docs": "https://www.iea.org/reports/technology-roadmap-hydropower",
+    "description": "IEA technology roadmap examining hydropower's potential contribution to long-term global electricity supply and technology development.",
+    "uses": "Understand long-term hydropower technology pathways and development priorities.",
+    "audience": "Energy planners, researchers and hydropower policy teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IEA",
+      "hydropower roadmap",
+      "energy transition"
+    ],
+    "industry": "Renewable energy technology",
+    "organizationType": "International Energy Agency",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.iea.org/reports/technology-roadmap-hydropower"
+    ],
+    "verificationNotes": "Official IEA report page identifies the roadmap, publication date and report scope."
+  },
+  {
+    "id": "electrical-005",
+    "name": "IEA Renewables 2026",
+    "department": "electrical",
+    "subcategory": "Renewable electricity technology outlook",
+    "type": "International energy report",
+    "url": "https://www.iea.org/reports/renewables-2026",
+    "docs": "https://www.iea.org/reports/renewables-2026",
+    "description": "IEA annual renewable-energy analysis covering hydropower, solar, wind, geothermal, biofuels and biogases, with forecasts and electricity-system analysis through 2031.",
+    "uses": "Study renewable generation deployment, grid integration, energy security and technology supply chains.",
+    "audience": "Power engineers, energy analysts, policymakers and researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "IEA",
+      "renewable electricity",
+      "energy forecast",
+      "power systems"
+    ],
+    "industry": "Electrical power and renewable energy",
+    "organizationType": "International Energy Agency",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.iea.org/reports/renewables-2026"
+    ],
+    "verificationNotes": "Official IEA report page dated 6 November 2026 describes scope and forecast horizon."
+  },
+  {
+    "id": "electrical-006",
+    "name": "IEA Modernising Grids in the Age of Electricity",
+    "department": "electrical",
+    "subcategory": "Grid modernization and digital technologies",
+    "type": "Energy technology report",
+    "url": "https://www.iea.org/reports/modernising-grids-in-the-age-of-electricity",
+    "docs": "https://www.iea.org/reports/modernising-grids-in-the-age-of-electricity",
+    "description": "IEA report on digital technologies and AI applications that can improve use of existing electricity networks.",
+    "uses": "Explore digital grid monitoring, network optimization and AI-enabled power-system operations.",
+    "audience": "Grid operators, electrical engineers, energy regulators and digital-grid researchers",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-01",
+    "tags": [
+      "smart grids",
+      "AI",
+      "grid modernization"
+    ],
+    "industry": "Electric power systems",
+    "organizationType": "International Energy Agency",
+    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
+    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "evidence": [
+      "https://www.iea.org/reports/"
+    ],
+    "verificationNotes": "IEA reports index lists this report dated 21 September 2026; exact report URL needs a direct page check."
   }
 ]
