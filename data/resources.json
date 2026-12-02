@@ -88,39 +88,64 @@
     "id": "ai-004",
     "name": "PyTorch",
     "department": "ai",
-    "subcategory": "Deep learning framework",
-    "type": "Open source",
+    "subcategory": "Deep learning framework and neural-network development",
+    "type": "Open-source machine-learning framework",
     "url": "https://pytorch.org/",
-    "docs": "https://pytorch.org/docs/stable/",
+    "docs": "https://docs.pytorch.org/docs/stable/",
     "repository": "https://github.com/pytorch/pytorch",
-    "description": "Open-source machine-learning framework for building and training neural networks.",
-    "uses": "Research, train and deploy deep-learning models.",
-    "audience": "Researchers and ML engineers",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "description": "Open-source machine-learning framework providing tensor computation, automatic differentiation, neural-network building blocks and GPU-accelerated workflows for research and production AI.",
+    "uses": "Build, train and deploy neural networks, deep-learning models, computer-vision systems, NLP applications and custom machine-learning pipelines.",
+    "audience": "AI researchers, ML engineers, software developers, students and applied-science teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
+      "PyTorch",
       "deep learning",
-      "Python"
-    ]
+      "neural networks",
+      "autograd",
+      "GPU"
+    ],
+    "industry": "Artificial intelligence and software engineering",
+    "organizationType": "Open-source software foundation and developer ecosystem",
+    "access": "Public documentation and open-source framework; accelerator support depends on compatible hardware and drivers",
+    "pricing": "Core framework is open source; cloud compute and managed services may be paid",
+    "evidence": [
+      "https://pytorch.org/",
+      "https://docs.pytorch.org/docs/stable/tensors.html",
+      "https://docs.pytorch.org/docs/stable/autograd.html"
+    ],
+    "verificationNotes": "Reviewed official PyTorch tensor and autograd documentation. It describes multi-dimensional tensors, automatic differentiation and gradient computation; this verifies the framework's core ML primitives."
   },
   {
     "id": "ai-005",
     "name": "TensorFlow",
     "department": "ai",
-    "subcategory": "Machine learning framework",
-    "type": "Open source",
+    "subcategory": "End-to-end machine learning and neural-network framework",
+    "type": "Open-source machine-learning platform",
     "url": "https://www.tensorflow.org/",
     "docs": "https://www.tensorflow.org/learn",
     "repository": "https://github.com/tensorflow/tensorflow",
-    "description": "End-to-end open-source platform for machine learning and model deployment.",
-    "uses": "Build and deploy ML models across web, mobile and edge.",
-    "audience": "Developers and data scientists",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "description": "End-to-end machine-learning platform with APIs and tools for building, training and deploying models across supported environments, including TensorFlow ecosystem components for web, graph neural networks and reinforcement learning.",
+    "uses": "Create and train neural networks, run model evaluation, deploy ML applications and develop production AI systems.",
+    "audience": "ML engineers, AI researchers, developers, data scientists and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
-      "ML",
-      "deployment"
-    ]
+      "TensorFlow",
+      "machine learning",
+      "deep learning",
+      "neural networks",
+      "Keras"
+    ],
+    "industry": "Artificial intelligence and software development",
+    "organizationType": "Open-source software ecosystem",
+    "access": "Public documentation and open-source framework; cloud execution and managed hosting are separate services",
+    "pricing": "Core framework is open source; compute and managed services may be paid",
+    "evidence": [
+      "https://www.tensorflow.org/",
+      "https://www.tensorflow.org/learn"
+    ],
+    "verificationNotes": "Reviewed the official TensorFlow website. It identifies TensorFlow as an end-to-end ML platform and documents model creation, training and deployment across environments."
   },
   {
     "id": "industry-001",
@@ -23642,5 +23667,219 @@
       "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manage"
     ],
     "verificationNotes": "Reviewed Microsoft Learn pages. Desktop flows automate desktop/web tasks, can be initiated from cloud flows, and have sharing/permission and unattended-run configuration requirements. Pricing/licensing varies by scenario."
+  },
+  {
+    "id": "ai-014",
+    "name": "MITRE ATLAS — Adversarial Threat Landscape for AI Systems",
+    "department": "ai",
+    "subcategory": "AI security threat modelling and adversarial tactics",
+    "type": "Open knowledge base and threat matrix",
+    "url": "https://atlas.mitre.org/",
+    "docs": "https://atlas.mitre.org/",
+    "description": "MITRE-maintained knowledge base of adversary tactics and techniques targeting AI-enabled systems, grounded in real-world observations and realistic demonstrations from AI red teams and security groups.",
+    "uses": "Threat-model AI applications, map adversarial tactics, identify mitigations and structure AI red-team and security assessments.",
+    "audience": "AI security engineers, red teams, ML platform teams, CISOs, researchers and enterprise risk teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "MITRE ATLAS",
+      "AI security",
+      "adversarial ML",
+      "threat modelling",
+      "red team"
+    ],
+    "industry": "Artificial intelligence and cybersecurity",
+    "organizationType": "Non-profit research and cybersecurity knowledge base",
+    "access": "Public web knowledge base and downloadable data",
+    "pricing": "Public resource; no access fee stated",
+    "evidence": [
+      "https://atlas.mitre.org/"
+    ],
+    "verificationNotes": "Reviewed the official MITRE ATLAS site. It presents tactics, techniques, mitigations, case studies and entities based on observed attacks and red-team demonstrations."
+  },
+  {
+    "id": "ai-015",
+    "name": "OWASP GenAI LLM Top 10 — 2026",
+    "department": "ai",
+    "subcategory": "Generative AI and LLM application security",
+    "type": "Community security guidance and risk taxonomy",
+    "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
+    "docs": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/tree/main/2026/final",
+    "description": "OWASP GenAI Security Project's 2026 community-developed awareness guidance for identifying and mitigating major security risks in applications built with large language models.",
+    "uses": "Assess prompt injection, sensitive information disclosure, excessive agency, supply-chain threats, data/model poisoning, unbounded consumption and other LLM application risks.",
+    "audience": "LLM developers, application architects, AI security practitioners, data scientists and enterprise governance teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "OWASP",
+      "GenAI security",
+      "LLM security",
+      "prompt injection",
+      "agent security"
+    ],
+    "industry": "Artificial intelligence and application cybersecurity",
+    "organizationType": "Open-source security community project",
+    "access": "Public GitHub repository and publication; licensed CC BY-SA 4.0",
+    "pricing": "Free public guidance",
+    "evidence": [
+      "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
+      "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/tree/main/2026/final",
+      "https://genai.owasp.org/2026/09/01/owasp-genai-security-project-unveils-2026-top-10-for-llm-applications-new-agent-control-standard-and-sponsors-as-community-tops-30000-members/"
+    ],
+    "verificationNotes": "Reviewed the active OWASP GenAI Security Project repository and 2026 release overview. The older OWASP LLM Top 10 repository is a historical archive; use this active repository for the 2026 release. Release date shown as 4 August 2026."
+  },
+  {
+    "id": "ai-016",
+    "name": "Google LiteRT — On-Device Machine Learning Runtime",
+    "department": "ai",
+    "subcategory": "Edge AI, mobile inference and embedded deployment",
+    "type": "Cross-platform edge inference framework",
+    "url": "https://developers.google.com/edge/litert",
+    "docs": "https://developers.google.com/edge/litert/overview",
+    "description": "Google AI Edge's cross-platform inference runtime for deploying optimized machine-learning and generative AI models on Android, iOS, web, desktop and IoT devices with CPU, GPU and supported NPU acceleration.",
+    "uses": "Convert, quantize and deploy on-device vision, speech, language and sensor models while reducing reliance on server round trips.",
+    "audience": "Mobile developers, embedded engineers, edge AI teams, IoT developers and ML engineers",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "LiteRT",
+      "edge AI",
+      "on-device inference",
+      "mobile AI",
+      "NPU",
+      "IoT"
+    ],
+    "industry": "Artificial intelligence, mobile software and embedded systems",
+    "organizationType": "Technology vendor developer framework",
+    "access": "Public documentation and open-source components; hardware acceleration varies by platform and device",
+    "pricing": "Core runtime and documentation are publicly available; hardware and hosted services are separate",
+    "evidence": [
+      "https://developers.google.com/edge/litert",
+      "https://developers.google.com/edge/litert/overview"
+    ],
+    "verificationNotes": "Reviewed Google AI Edge's official LiteRT pages. Documentation describes on-device inference across mobile, web, desktop and IoT, model conversion and quantization, and CPU/GPU/NPU acceleration."
+  },
+  {
+    "id": "ai-017",
+    "name": "OpenAI Speech-to-Text API",
+    "department": "ai",
+    "subcategory": "Speech recognition and audio transcription",
+    "type": "Commercial AI API documentation",
+    "url": "https://developers.openai.com/api/docs/guides/speech-to-text",
+    "docs": "https://developers.openai.com/api/docs/guides/speech-to-text",
+    "description": "OpenAI API workflow for converting recorded audio into text, with file transcription, streaming transcription, language detection and contextual hints for specialized terminology.",
+    "uses": "Transcribe recordings, create multilingual transcripts, support speech interfaces and generate timestamped or speaker-labelled outputs where supported by the selected model and format.",
+    "audience": "Developers, media platforms, contact centres, accessibility teams and voice-AI product builders",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "speech-to-text",
+      "ASR",
+      "transcription",
+      "audio AI",
+      "OpenAI API"
+    ],
+    "industry": "Artificial intelligence and speech technology",
+    "organizationType": "Commercial AI API provider",
+    "access": "Developer API; requires account and API credentials; supported file formats, size limits and model availability apply",
+    "pricing": "Usage-based API pricing; check current audio model rates",
+    "pricingUrl": "https://openai.com/api/pricing/",
+    "evidence": [
+      "https://developers.openai.com/api/docs/guides/speech-to-text",
+      "https://developers.openai.com/api/docs/guides/audio"
+    ],
+    "verificationNotes": "Reviewed current official OpenAI speech-to-text and audio guides. The speech-to-text guide currently recommends gpt-transcribe for recorded audio and notes legacy model deprecations; verify model lifecycle and pricing before implementation."
+  },
+  {
+    "id": "ai-018",
+    "name": "OpenAI Text-to-Speech API",
+    "department": "ai",
+    "subcategory": "Speech synthesis and voice generation",
+    "type": "Commercial AI API documentation",
+    "url": "https://developers.openai.com/api/docs/guides/text-to-speech",
+    "docs": "https://developers.openai.com/api/docs/guides/text-to-speech",
+    "description": "OpenAI API documentation for generating spoken audio from text with configurable voice characteristics, supported output formats and streaming options.",
+    "uses": "Generate narration, multilingual spoken content, accessibility audio and voice output for AI assistants and applications.",
+    "audience": "Developers, media producers, accessibility teams, conversational-AI builders and product teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "text-to-speech",
+      "TTS",
+      "speech generation",
+      "audio AI",
+      "OpenAI API"
+    ],
+    "industry": "Artificial intelligence and speech technology",
+    "organizationType": "Commercial AI API provider",
+    "access": "Developer API; requires account and API credentials; output and model availability vary by endpoint",
+    "pricing": "Usage-based API pricing; check current audio model rates",
+    "pricingUrl": "https://openai.com/api/pricing/",
+    "evidence": [
+      "https://developers.openai.com/api/docs/guides/text-to-speech",
+      "https://developers.openai.com/api/docs/guides/audio"
+    ],
+    "verificationNotes": "Reviewed official OpenAI text-to-speech and audio guides. The guide documents generated speech, voice controls and AI-voice disclosure requirements; it also lists model deprecations, so check the current migration guidance before deployment."
+  },
+  {
+    "id": "ai-019",
+    "name": "Hugging Face Transformers",
+    "department": "ai",
+    "subcategory": "Pretrained models, multimodal learning and inference",
+    "type": "Open-source model framework and developer library",
+    "url": "https://huggingface.co/docs/transformers/index",
+    "docs": "https://huggingface.co/docs/transformers/index",
+    "description": "Hugging Face library providing model definitions, pretrained model loading, training and inference workflows for text, computer vision, audio, video and multimodal machine learning.",
+    "uses": "Load and fine-tune pretrained models for NLP, image classification, object detection, segmentation, speech recognition, audio classification and multimodal tasks.",
+    "audience": "ML engineers, AI researchers, data scientists, developers and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "Transformers",
+      "NLP",
+      "computer vision",
+      "audio AI",
+      "multimodal",
+      "pretrained models"
+    ],
+    "industry": "Artificial intelligence and machine learning",
+    "organizationType": "Open-source developer library and model ecosystem",
+    "access": "Public documentation and open-source library; individual model licences, gating and hosted inference terms vary",
+    "pricing": "Core library is open source; hosted inference and enterprise services may be paid",
+    "evidence": [
+      "https://huggingface.co/docs/transformers/index",
+      "https://huggingface.co/docs/hub/main/transformers"
+    ],
+    "verificationNotes": "Reviewed official Hugging Face Transformers documentation and Hub integration guide. They describe text, vision, audio and multimodal models; model checkpoint licences and access restrictions must be checked individually."
+  },
+  {
+    "id": "ai-020",
+    "name": "NVIDIA NeMo Framework",
+    "department": "ai",
+    "subcategory": "Generative AI, multimodal models and speech AI development",
+    "type": "Open-source AI model development framework",
+    "url": "https://docs.nvidia.com/nemo-framework/user-guide/latest/overview.html",
+    "docs": "https://docs.nvidia.com/nemo-framework/user-guide/latest/overview.html",
+    "description": "NVIDIA framework and documentation for developing, training, fine-tuning and deploying AI models, including large language, multimodal, vision-language and speech recognition/text-to-speech workflows.",
+    "uses": "Build and customize generative AI and speech models, prepare multimodal datasets and run model training and inference workflows on supported compute infrastructure.",
+    "audience": "AI researchers, ML engineers, speech technologists, enterprise AI teams and developers using NVIDIA compute",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "NVIDIA NeMo",
+      "LLM",
+      "multimodal AI",
+      "speech AI",
+      "ASR",
+      "TTS"
+    ],
+    "industry": "Artificial intelligence and accelerated computing",
+    "organizationType": "Technology vendor developer framework",
+    "access": "Public documentation and open-source components; supported workflows depend on software release and NVIDIA-compatible compute",
+    "pricing": "Framework access terms and GPU/cloud costs are separate; verify current licence and compute pricing",
+    "evidence": [
+      "https://docs.nvidia.com/nemo-framework/user-guide/24.07/getting-started.html"
+    ],
+    "verificationNotes": "The official NVIDIA NeMo Framework guide search result describes multimodal and speech AI support, but the located page is versioned 24.07. Current latest documentation endpoint needs direct confirmation before marking Verified."
   }
 ]
