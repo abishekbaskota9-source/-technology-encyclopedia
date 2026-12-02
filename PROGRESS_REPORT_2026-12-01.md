@@ -160,3 +160,67 @@ New entries cover Open Robotics, ROS Index, ROS Robots Directory, NIST Public Da
 - Department counts: ai 139; civil 135; cloud 120; electrical 116; electronics 109; hydropower 141; industry 151; mechanical 115; robotics 121; software 131.
 - The six entries are linked to official National Laboratory of the Rockies pages; the wind toolkit page documents dataset resolution, coverage, forecasts and access methods.
 - Data commit: `68f3e43490f544b4210eb380b5f30d78ec6b141f`.
+
+
+## Research update — 2026-12-02
+
+### Audited database totals
+
+- Total resources: **1304**
+- Verified: **133**
+- Pending verification: **1171**
+- Remaining to the 10,000-resource target: **8696**
+- Duplicate IDs: **0**
+- Duplicate canonical URLs (lowercase and trailing slash normalized): **0**
+
+### Work completed in this run
+
+- Added **26** distinct records after canonical-URL and ID checks.
+- Of those additions, **24** are Verified and **2** remain Pending (IEC TC 57 direct-page retrieval failed with HTTP 502; NVIDIA NeMo evidence found was a versioned 24.07 guide and needs current-version validation).
+- Updated **6** existing records with official documentation, detailed scope, use cases, audience, access/pricing caveats, evidence URLs and verification notes; all 6 were moved from Pending to Verified after source review.
+- Net increase in Verified records: **30** (24 new plus 6 status upgrades).
+- Checked **48 distinct primary/official evidence URLs** across the added and upgraded records.
+
+### Main research areas covered
+
+- **AI:** model evaluation (OpenAI Evals, Hugging Face Evaluate, LangSmith, MLflow Model Registry), AI security (MITRE ATLAS, OWASP GenAI LLM Top 10 2026), edge inference (Google LiteRT), speech-to-text and text-to-speech APIs, multimodal model tooling, PyTorch, TensorFlow and Transformers.
+- **Industry & Corporate Technology:** Rockwell Plex MES, Oracle Fusion Cloud Applications, SAP S/4HANA Cloud and manufacturing documentation, Microsoft Dynamics 365, and Power Automate desktop RPA.
+- **Electrical Engineering:** IEEE 1662-2023 power electronics and IEEE 1729-2025 distribution-system analysis. IEC TC 57 remains pending direct-page confirmation.
+- **Hydropower:** HydroSource Data Explorer, Standard Modular Hydropower tools and waterSHED, NLR hydropower cybersecurity situational awareness, real-time emulation and pumped-storage cost model.
+- **Robotics:** NVIDIA Isaac ROS for ROS 2-based accelerated and AI-enabled robotics.
+
+### Department counts after this update
+
+- ai: 150
+- civil: 135
+- cloud: 120
+- electrical: 119
+- electronics: 109
+- hydropower: 147
+- industry: 156
+- mechanical: 115
+- robotics: 122
+- software: 131
+
+### Data-quality audit and unresolved work
+
+Required core fields (ID, name, department, subcategory, type, URL, description, uses, audience, status, lastChecked and tags) are present on all records. Canonical duplicate checks return zero duplicates.
+
+The wider legacy dataset still needs substantial enrichment. Missing optional-but-important metadata across the full 1304-record dataset:
+
+- docs: 1165 records missing
+- industry: 1179 records missing
+- organizationType: 1179 records missing
+- access: 1179 records missing
+- pricing: 1196 records missing
+- evidence: 1155 records missing
+- verificationNotes: 1155 records missing
+
+Among the 133 records marked Verified, evidence URLs and verification notes are present on all 133; documentation links are present on 113; industry classification on 112; organization type on 112; access notes on 112; and pricing notes on 97. The remaining gaps must be filled as records are re-reviewed. Pending records should not be represented as verified merely because a parent website or search result exists.
+
+### Next actions
+
+1. Continue primary-source research to expand coverage across AI subdomains, corporate platforms, manufacturing vendors, electrical standards, hydropower engineering, civil/mechanical/electronics, networking, cloud, telecom, healthcare, agriculture and transport technology.
+2. Re-review Pending records in batches, starting with major vendors and high-value technical documentation; populate evidence, docs, industry, organization type, access, pricing and dated verification notes.
+3. Validate IEC TC 57 page access and current NVIDIA NeMo documentation before upgrading the two new pending records.
+4. Keep canonical URL deduplication and audit counts on every write; report verified and pending totals separately.
