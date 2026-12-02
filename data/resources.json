@@ -1229,7 +1229,11 @@
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official technical documentation/download reference added on 2026-12-02.",
+    "docs": "https://www.mitsubishielectric.com/fa/download/index.html",
+    "evidence": [
+      "https://www.mitsubishielectric.com/fa/download/index.html"
+    ]
   },
   {
     "id": "industry-source-007",
@@ -1249,7 +1253,11 @@
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official technical documentation/download reference added on 2026-12-02.",
+    "docs": "https://www.ia.omron.com/support/guide/index.html",
+    "evidence": [
+      "https://www.ia.omron.com/support/guide/index.html"
+    ]
   },
   {
     "id": "industry-source-008",
@@ -1269,15 +1277,17 @@
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor. Official technical documentation/download reference added on 2026-12-02.",
     "industry": "Industry & Corporate Technology",
     "organizationType": "Technology vendor / organization",
     "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
     "pricing": "Pricing was not independently confirmed in this review; consult the vendor's current pricing page or request a quote. Do not assume free access.",
     "evidence": [
-      "https://boschrexroth.com/"
+      "https://boschrexroth.com/",
+      "https://apps.boschrexroth.com/microsites/ctrlx-automation/en/index.html"
     ],
-    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review."
+    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review.",
+    "docs": "https://apps.boschrexroth.com/microsites/ctrlx-automation/en/index.html"
   },
   {
     "id": "industry-source-009",
@@ -1401,15 +1411,17 @@
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor. Official technical documentation/download reference added on 2026-12-02.",
     "industry": "Industry & Corporate Technology",
     "organizationType": "Technology vendor / organization",
     "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
     "pricing": "Pricing was not independently confirmed in this review; consult the vendor's current pricing page or request a quote. Do not assume free access.",
     "evidence": [
-      "https://aveva.com/"
+      "https://aveva.com/",
+      "https://docs.aveva.com/"
     ],
-    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review."
+    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review.",
+    "docs": "https://docs.aveva.com/"
   },
   {
     "id": "industry-source-014",
@@ -1513,15 +1525,17 @@
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor. Official technical documentation/download reference added on 2026-12-02.",
     "industry": "Industry & Corporate Technology",
     "organizationType": "Technology vendor / organization",
     "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
     "pricing": "Pricing was not independently confirmed in this review; consult the vendor's current pricing page or request a quote. Do not assume free access.",
     "evidence": [
-      "https://infor.com/"
+      "https://infor.com/",
+      "https://docs.infor.com/en-us/"
     ],
-    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review."
+    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review.",
+    "docs": "https://docs.infor.com/en-us/"
   },
   {
     "id": "industry-source-018",
@@ -4679,15 +4693,17 @@
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor. Official technical documentation/download reference added on 2026-12-02.",
     "industry": "Industry & Corporate Technology",
     "organizationType": "Technology vendor / organization",
     "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
     "pricing": "Pricing was not independently confirmed in this review; consult the vendor's current pricing page or request a quote. Do not assume free access.",
     "evidence": [
-      "https://www.yokogawa.com/us/solutions/products-and-services/control/control-and-safety-system/distributed-control-systems-dcs/"
+      "https://www.yokogawa.com/us/solutions/products-and-services/control/control-and-safety-system/distributed-control-systems-dcs/",
+      "https://www.yokogawa.com/solutions/products-and-services/control/control-and-safety-system/distributed-control-systems-dcs/centum-vp/"
     ],
-    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review."
+    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review.",
+    "docs": "https://www.yokogawa.com/solutions/products-and-services/control/control-and-safety-system/distributed-control-systems-dcs/centum-vp/"
   },
   {
     "id": "industry-web-003",
@@ -14957,7 +14973,11 @@
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official technical documentation/download reference added on 2026-12-02.",
+    "docs": "https://reference.opcfoundation.org/",
+    "evidence": [
+      "https://reference.opcfoundation.org/"
+    ]
   },
   {
     "id": "hydropower-web-501",
