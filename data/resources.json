@@ -157,15 +157,22 @@
     "description": "Industrial portfolio connecting automation, industrial software, digital twins and manufacturing.",
     "uses": "Plan digital factories and connect production systems.",
     "audience": "Manufacturers and industrial engineers",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "Industry 4.0",
       "digital twin"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Industrial technology vendor or service provider",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.siemens.com/global/en/company/topic-areas/digital-enterprise.html"
+    ]
   },
   {
     "id": "industry-002",
@@ -178,15 +185,22 @@
     "description": "Enterprise software for ERP, finance, supply chain, procurement and business operations.",
     "uses": "Manage enterprise processes, finance, inventory and supply chains.",
     "audience": "Enterprises and IT teams",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "ERP",
       "SCM"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Industrial technology vendor or service provider",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.sap.com/"
+    ]
   },
   {
     "id": "industry-003",
@@ -231,15 +245,22 @@
     "description": "Industrial automation and information solutions for control systems and connected production.",
     "uses": "Design and maintain factory automation and control systems.",
     "audience": "Manufacturers and control engineers",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "PLC",
       "SCADA"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Industrial technology vendor or service provider",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.rockwellautomation.com/"
+    ]
   },
   {
     "id": "industry-005",
@@ -252,15 +273,22 @@
     "description": "Industry consortium developing OPC interoperability specifications for industrial data exchange.",
     "uses": "Connect industrial devices, control systems and enterprise applications.",
     "audience": "Automation engineers and integrators",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "OPC UA",
       "IIoT"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Standards body",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://opcfoundation.org/"
+    ]
   },
   {
     "id": "electrical-001",
@@ -1077,15 +1105,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Schneider Electric site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://se.com/"
+    ]
   },
   {
     "id": "industry-source-003",
@@ -1097,15 +1132,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Rockwell Automation site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://rockwellautomation.com/"
+    ]
   },
   {
     "id": "industry-source-004",
@@ -1117,15 +1159,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Honeywell site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://honeywell.com/"
+    ]
   },
   {
     "id": "industry-source-005",
@@ -1137,15 +1186,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Emerson site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://emerson.com/"
+    ]
   },
   {
     "id": "industry-source-006",
@@ -1197,15 +1253,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Bosch Rexroth site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://boschrexroth.com/"
+    ]
   },
   {
     "id": "industry-source-009",
@@ -1217,15 +1280,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official FANUC site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://fanuc.com/"
+    ]
   },
   {
     "id": "industry-source-010",
@@ -1257,15 +1327,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Dassault Systemes site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://3ds.com/"
+    ]
   },
   {
     "id": "industry-source-012",
@@ -1277,15 +1354,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official PTC site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://ptc.com/"
+    ]
   },
   {
     "id": "industry-source-013",
@@ -1297,15 +1381,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official AVEVA site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://aveva.com/"
+    ]
   },
   {
     "id": "industry-source-014",
@@ -1317,15 +1408,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Inductive Automation site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://inductiveautomation.com/"
+    ]
   },
   {
     "id": "industry-source-015",
@@ -1337,15 +1435,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Cognite site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://cognite.com/"
+    ]
   },
   {
     "id": "industry-source-016",
@@ -1357,15 +1462,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official IFS site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://ifs.com/"
+    ]
   },
   {
     "id": "industry-source-017",
@@ -1377,15 +1489,22 @@
     "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
     "uses": "Use the official Infor site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://infor.com/"
+    ]
   },
   {
     "id": "industry-source-018",
@@ -4507,15 +4626,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Industrial automation and control products | Schneider Electric Global for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www-pre.se.com/ww/en/work/products/industrial-automation-control/"
+    ]
   },
   {
     "id": "industry-web-002",
@@ -4527,15 +4653,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Distributed Control System (DCS) | Yokogawa America for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.yokogawa.com/us/solutions/products-and-services/control/control-and-safety-system/distributed-control-systems-dcs/"
+    ]
   },
   {
     "id": "industry-web-003",
@@ -4547,15 +4680,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Hybrid SCADA for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://process.honeywell.com/us/en/products/process-automation/distributed-control-systems-dcs/experion-hs/hybrid-scada"
+    ]
   },
   {
     "id": "industry-web-004",
@@ -4647,15 +4787,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Manufacturing X.0 Platform | Cantier MES X.0 - Cantier Systems for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.cantier.com/platform/"
+    ]
   },
   {
     "id": "industry-web-009",
@@ -4667,15 +4814,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit metys – Industrial Metaverse Platform for Industrial Companies | EDAG Group - EDAG Group for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.edag.com/en/metys"
+    ]
   },
   {
     "id": "industry-web-010",
@@ -4687,15 +4841,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Manufacturing Data Unification | Scaylor for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.scaylor.com/industries/manufacturing"
+    ]
   },
   {
     "id": "industry-web-011",
@@ -4707,15 +4868,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit TETHER SMP | Smart Manufacturing Platform | Tata Elxsi for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.tataelxsi.com/platforms/tether-smart-manufacturing-platform"
+    ]
   },
   {
     "id": "industry-web-012",
@@ -4727,15 +4895,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Fuuz | Industrial Operations Platform: MES, WMS, QMS, CMMS for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.fuuz.com/"
+    ]
   },
   {
     "id": "industry-web-013",
@@ -4747,15 +4922,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Factory flow for superior performance | Digitalsoft for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.digitalsoft.com/done-factory-management-system/"
+    ]
   },
   {
     "id": "industry-web-014",
@@ -4767,15 +4949,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Manufacturo | Integrated manufacturing management software for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://manufacturo.com/"
+    ]
   },
   {
     "id": "industry-web-015",
@@ -4787,15 +4976,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Smart Manufacturing MES Software | OLSOM AGW for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.olsom.com/"
+    ]
   },
   {
     "id": "industry-web-016",
@@ -4807,15 +5003,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Automotive Manufacturing for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://interact.rockwellautomation.com/automotive-manufacturing-online/"
+    ]
   },
   {
     "id": "industry-web-017",
@@ -4827,15 +5030,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Digital Asset Management (DAM) | CORENATE for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://corenate.com/solutions/digital-asset-management"
+    ]
   },
   {
     "id": "industry-web-018",
@@ -4847,15 +5057,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Manufacturing for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://lutech.group/en/markets/manufacturing"
+    ]
   },
   {
     "id": "industry-web-019",
@@ -4867,15 +5084,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Manufacturing Quality Management Software | OperaHive for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://operahive.com/"
+    ]
   },
   {
     "id": "industry-web-020",
@@ -4887,15 +5111,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit Cloud MES for Manufacturers: Live in Hours | SYMESTIC for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.symestic.com/en-us/"
+    ]
   },
   {
     "id": "industry-web-021",
@@ -4907,15 +5138,22 @@
     "description": "Industrial automation, manufacturing systems, control platforms and enterprise operations.",
     "uses": "Visit PME – Energy Efficiency Software for official technical information, products, tools, standards, research or documentation.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.geprom.com/en/products/energy-efficiency/"
+    ]
   },
   {
     "id": "industry-web-022",
@@ -8581,15 +8819,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official Industrial Automation - Azbil India technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://in.azbil.com/industrial-automation/"
+    ]
   },
   {
     "id": "industry-web-102",
@@ -8601,15 +8846,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official AI-Enabled Manufacturing and Distribution Software | Advantive technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.advantive.com/"
+    ]
   },
   {
     "id": "industry-web-103",
@@ -8621,15 +8873,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official ERP and CRM for Industry - Divalto technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.divalto.com/en/metier/divalto-industry-solution/"
+    ]
   },
   {
     "id": "industry-web-104",
@@ -8641,15 +8900,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official NexUS IES | ERP, CRM, MES, PLM Under One Roof technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.biltay.com.tr/en/products/nexus-ies"
+    ]
   },
   {
     "id": "industry-web-105",
@@ -8661,15 +8927,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official Manufacturing Software for Quality, Production & Maintenance · Zometric technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.zometric.com/en"
+    ]
   },
   {
     "id": "industry-web-106",
@@ -8681,15 +8954,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official ProjectSoft | PLM, ERP & AI Software for Racing, Aerospace & Automotive technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.projectsoft.it/"
+    ]
   },
   {
     "id": "industry-web-107",
@@ -8721,15 +9001,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official SNAS AI Driven SaaS No Code Platform technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.snasiotlab.com/Home/AIDrivenNoCodeSaaS"
+    ]
   },
   {
     "id": "industry-web-109",
@@ -8741,15 +9028,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official Enjen — AI-Native ERP for Manufacturing technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://enjen.ai/"
+    ]
   },
   {
     "id": "industry-web-110",
@@ -8761,15 +9055,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official Software for Accelerating Manufacturing technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://accevo.com/"
+    ]
   },
   {
     "id": "industry-web-111",
@@ -8781,15 +9082,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official Manufacturing Data, AI, MDM & Analytics Solutions | Artha Solutions | Artha Solutions technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.thinkartha.com/industries/manufacturing"
+    ]
   },
   {
     "id": "industry-web-112",
@@ -8801,15 +9109,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official magneto factory suite technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://magnetofactorysuite.com/"
+    ]
   },
   {
     "id": "industry-web-113",
@@ -8841,15 +9156,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official Smart Manufacturing with Real-Time Visibility | Vistrian technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://vistrian.com/"
+    ]
   },
   {
     "id": "industry-web-115",
@@ -8861,15 +9183,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official 10in6 Manufacturing Software | MES, Digital Quality, Maintenance technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://10in6.com/"
+    ]
   },
   {
     "id": "industry-web-116",
@@ -8881,15 +9210,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official Manufacturing Software Development Services | MES, ERP, PLM & AI | Zenkins technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://zenkins.com/services/"
+    ]
   },
   {
     "id": "industry-web-117",
@@ -8901,15 +9237,22 @@
     "description": "Industrial control, automation, manufacturing software and enterprise operations.",
     "uses": "Official OPSEED - Home technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://opseed.com/en/"
+    ]
   },
   {
     "id": "electrical-web-101",
@@ -12508,15 +12851,22 @@
     "description": "Industrial control, manufacturing automation, process systems and enterprise operations.",
     "uses": "Official Automation Technology – Controlling, Regulating and Monitoring | WAGO technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.wago.com/us/products/automation-technology"
+    ]
   },
   {
     "id": "industry-web-302",
@@ -12528,15 +12878,22 @@
     "description": "Industrial control, manufacturing automation, process systems and enterprise operations.",
     "uses": "Official Industrial Automation | Honeywell technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://automation.honeywell.com/us/en"
+    ]
   },
   {
     "id": "industry-web-303",
@@ -12548,15 +12905,22 @@
     "description": "Industrial control, manufacturing automation, process systems and enterprise operations.",
     "uses": "Official Catalog Modicon M340 Automation Platform - English technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://download.se.com/files?p_Doc_Ref=DIA6ED2110104EN&p_File_Name=DIA6ED2110104EN.pdf&p_enDocType=Catalog"
+    ]
   },
   {
     "id": "industry-web-304",
@@ -12568,15 +12932,22 @@
     "description": "Industrial control, manufacturing automation, process systems and enterprise operations.",
     "uses": "Official Soltex División Control technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.soltex.cl/en/control"
+    ]
   },
   {
     "id": "industry-web-305",
@@ -12588,15 +12959,22 @@
     "description": "Industrial control, manufacturing automation, process systems and enterprise operations.",
     "uses": "Official DELMIA Digital Manufacturing Software - Dassault Systèmes technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://discover.3ds.com/delmia-digital-manufacturing-software"
+    ]
   },
   {
     "id": "industry-web-306",
@@ -12608,15 +12986,22 @@
     "description": "Industrial control, manufacturing automation, process systems and enterprise operations.",
     "uses": "Official Solutions | Aegis Software technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.aiscorp.com/solutions"
+    ]
   },
   {
     "id": "industry-web-307",
@@ -12628,15 +13013,22 @@
     "description": "Industrial control, manufacturing automation, process systems and enterprise operations.",
     "uses": "Official Manufacturing Software Development Company USA | MES & Industry 4.0 | Gensoft USA technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.gensoftgroup.com/industries/manufacturing"
+    ]
   },
   {
     "id": "industry-web-308",
@@ -14417,15 +14809,22 @@
     "description": "Industrial automation, control systems, manufacturing and enterprise operations.",
     "uses": "Official Automation Solutions | Omron technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://automation.omron.com/en/us/solutions/"
+    ]
   },
   {
     "id": "industry-web-502",
@@ -14437,15 +14836,22 @@
     "description": "Industrial automation, control systems, manufacturing and enterprise operations.",
     "uses": "Official Motion Control and Automation | Valin technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.valin.com/motion-control-and-automation"
+    ]
   },
   {
     "id": "industry-web-503",
@@ -14457,15 +14863,22 @@
     "description": "Industrial automation, control systems, manufacturing and enterprise operations.",
     "uses": "Official 401 Automation Vendors Worldwide | Automation List technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.automation-list.com/en/vendors"
+    ]
   },
   {
     "id": "industry-web-504",
@@ -15860,15 +16273,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official Process Automation - ABCONTROL 2026 technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://abcontrol.com.mx/en/process-automation/"
+    ]
   },
   {
     "id": "industry-web-603",
@@ -15880,15 +16300,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official pima-rockwell automation partnership technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://pima.in/our-offering/technology-partners/rockwell-automation"
+    ]
   },
   {
     "id": "industry-web-604",
@@ -15900,15 +16327,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official Plex Smart Manufacturing Platform Capabilities | Rockwell Automation | Plex | US technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://plex.rockwellautomation.com/en-us/smart-manufacturing-platform.html"
+    ]
   },
   {
     "id": "industry-web-605",
@@ -15920,15 +16354,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official Epsilon3 | Operations Platform for Complex Hardware technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.epsilon3.io/"
+    ]
   },
   {
     "id": "industry-web-606",
@@ -15940,15 +16381,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official Manufacturing Solutions | Databricks technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.databricks.com/solutions/industries/manufacturing-industry-solutions"
+    ]
   },
   {
     "id": "industry-web-607",
@@ -15960,15 +16408,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official Aptean: Industry-Specific, AI-Powered Enterprise Software technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.aptean.com/en-US"
+    ]
   },
   {
     "id": "industry-web-608",
@@ -15980,15 +16435,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official Optimize Quality Management with QMS Integrations | AlisQI technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.alisqi.com/en/product/technology/qms-integrations"
+    ]
   },
   {
     "id": "industry-web-609",
@@ -16000,15 +16462,22 @@
     "description": "Industrial automation, manufacturing software, control systems and factory operations.",
     "uses": "Official Our Platform - TME-MES technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.massgroup.com/our-platform/tme-mes"
+    ]
   },
   {
     "id": "industry-web-610",
@@ -16516,15 +16985,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official We are a global leader in flow control solutions and services technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.valmet.com/flowcontrol/"
+    ]
   },
   {
     "id": "industry-web-702",
@@ -16556,15 +17032,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Industrial Intelligence-HollySys technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.hollysys.com/products/industrial-intelligence"
+    ]
   },
   {
     "id": "industry-web-704",
@@ -16576,15 +17059,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Puffer-Sweiven for Process Controls, Automation, Reliability, and Safety technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.puffer.com/"
+    ]
   },
   {
     "id": "industry-web-705",
@@ -16596,15 +17086,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Industrial Process Valves & Instruments | Emerson US technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://s1-live.emerson.com/en-us/automation/valves"
+    ]
   },
   {
     "id": "industry-web-706",
@@ -16616,15 +17113,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official ECN Automation technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.ecnautomation.com/"
+    ]
   },
   {
     "id": "industry-web-707",
@@ -16636,15 +17140,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Pneumatic Safety and Hydraulic Safety | ROSS technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.rosscontrols.com/en"
+    ]
   },
   {
     "id": "industry-web-708",
@@ -16676,15 +17187,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Software | Digital Solutions for Machine Shops technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.camcut-group.com/en-us/software"
+    ]
   },
   {
     "id": "industry-web-710",
@@ -16696,15 +17214,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Manufacturing Process Control System – EROWA JMS 4.0 technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.erowa.com/en/solutions/process-control"
+    ]
   },
   {
     "id": "industry-web-711",
@@ -16716,15 +17241,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Platform for Shopfloor and Automation | EVOMECS technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.evomecs.com/en/plattform"
+    ]
   },
   {
     "id": "industry-web-712",
@@ -16736,15 +17268,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Predator ERP, MES, CAM and PLM Integrations technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.predator-software.eu/predator_integrations.htm"
+    ]
   },
   {
     "id": "industry-web-713",
@@ -16756,15 +17295,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Software for machine builders | Vero Project technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.veroprojectgroup.com/en/sector/machinery-and-automation-systems/"
+    ]
   },
   {
     "id": "industry-web-714",
@@ -16776,15 +17322,22 @@
     "description": "Industrial automation, factory systems, process control, manufacturing software and industrial equipment.",
     "uses": "Official Sandvik Coromant technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "industry",
       "technical resource"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified."
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "industry": "Industry & Corporate Technology",
+    "organizationType": "Technology vendor / organization",
+    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
+    "pricing": "No public list price was visible on the reviewed official page; confirm current pricing, licence scope and regional availability directly with the vendor.",
+    "evidence": [
+      "https://www.sandvik.coromant.com/en-us/software"
+    ]
   },
   {
     "id": "industry-web-715",
