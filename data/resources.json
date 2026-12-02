@@ -161,19 +161,33 @@
     "id": "industry-003",
     "name": "Microsoft Dynamics 365",
     "department": "industry",
-    "subcategory": "CRM and ERP",
-    "type": "Official platform",
+    "subcategory": "Enterprise CRM, ERP and business applications",
+    "type": "Official enterprise cloud application suite",
     "url": "https://www.microsoft.com/en-us/dynamics-365",
     "docs": "https://learn.microsoft.com/en-us/dynamics365/",
-    "description": "Cloud business applications for customer engagement, finance, supply chain and operations.",
-    "uses": "Coordinate sales, customer service and operational workflows.",
-    "audience": "Businesses and consultants",
-    "status": "Pending verification",
-    "lastChecked": "2026-11-30",
+    "description": "Microsoft enterprise cloud applications covering sales, customer service, field service, finance, supply chain management, commerce, business central and related customer and operational workflows.",
+    "uses": "Manage customer engagement, financial operations, supply chains, order management, service delivery and connected business processes.",
+    "audience": "SMEs, large enterprises, sales and service teams, finance departments, supply-chain teams, IT administrators and implementation partners",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "CRM",
-      "ERP"
-    ]
+      "ERP",
+      "Dynamics 365",
+      "supply chain",
+      "enterprise software"
+    ],
+    "industry": "Enterprise software and corporate technology",
+    "organizationType": "Enterprise software vendor",
+    "access": "Commercial cloud services; product trials, regional availability and licensing depend on the individual application and tenant",
+    "pricing": "Subscription and licensing vary by application, plan, region and contract; consult official pricing",
+    "pricingUrl": "https://www.microsoft.com/en-us/dynamics-365/pricing",
+    "evidence": [
+      "https://www.microsoft.com/en-us/dynamics-365",
+      "https://learn.microsoft.com/en-us/dynamics365/",
+      "https://learn.microsoft.com/en-us/dynamics365/get-started/availability"
+    ],
+    "verificationNotes": "Reviewed Microsoft Learn's official overview of Dynamics 365 and Power Platform products. It lists CRM and ERP applications including Sales, Customer Service, Finance and Supply Chain Management; Microsoft notes regional data-residency and deployment conditions."
   },
   {
     "id": "industry-004",
@@ -4136,20 +4150,34 @@
   },
   {
     "id": "ai-web-011",
-    "name": "MLflow - Open Source AI Platform for Agents, LLMs & Models",
+    "name": "MLflow — Open-Source AI Engineering Platform",
     "department": "ai",
-    "subcategory": "Artificial Intelligence",
-    "type": "Website / technical resource",
+    "subcategory": "MLOps, experiment tracking, model registry and evaluation",
+    "type": "Open-source AI/ML developer platform",
     "url": "https://mlflow.org/",
-    "description": "AI models, research, data, evaluation and developer infrastructure.",
-    "uses": "Visit MLflow - Open Source AI Platform for Agents, LLMs & Models for official technical information, products, tools, standards, research or documentation.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "description": "Open-source platform for tracking machine-learning experiments, logging parameters, metrics and artifacts, managing models and supporting AI application development and evaluation workflows.",
+    "uses": "Track training runs, compare metrics, retain dataset and artifact lineage, register model versions and organize model deployment workflows.",
+    "audience": "ML engineers, data scientists, AI platform teams, researchers and software developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
-      "ai",
-      "technical resource"
-    ]
+      "MLflow",
+      "MLOps",
+      "experiment tracking",
+      "model registry",
+      "AI engineering"
+    ],
+    "docs": "https://mlflow.org/docs/latest/tracking/",
+    "industry": "Artificial intelligence and software engineering",
+    "organizationType": "Open-source software project",
+    "access": "Open-source software; can be run locally or deployed with remote tracking and artifact storage",
+    "pricing": "Core project is open source; managed/commercial services may have separate pricing",
+    "evidence": [
+      "https://mlflow.org/",
+      "https://mlflow.org/docs/latest/tracking/",
+      "https://mlflow.org/docs/latest/ml/model-registry/workflow/"
+    ],
+    "verificationNotes": "Reviewed official MLflow tracking and model-registry documentation. Tracking records parameters, code versions, metrics and artifacts; registry workflows manage model versions, aliases and tags. Production architecture and managed-service costs depend on deployment."
   },
   {
     "id": "ai-web-012",
@@ -5173,20 +5201,33 @@
   },
   {
     "id": "hydropower-web-013",
-    "name": "Hydropower Research | Water Research | NLR",
+    "name": "National Laboratory of the Rockies — Hydropower Research",
     "department": "hydropower",
-    "subcategory": "Hydropower Engineering",
-    "type": "Website / technical resource",
+    "subcategory": "Hydropower systems, pumped storage and grid integration",
+    "type": "Official national-laboratory research programme",
     "url": "https://www.nlr.gov/water/hydropower-research",
-    "description": "Hydropower development, dams, turbines, plant equipment, engineering and operations.",
-    "uses": "Visit Hydropower Research | Water Research | NLR for official technical information, products, tools, standards, research or documentation.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "description": "National Laboratory of the Rockies (NLR) hydropower research programme covering conventional and pumped-storage hydropower, grid integration, energy and economic analysis, market acceleration and regulatory analysis.",
+    "uses": "Access hydropower research areas and linked technical tools for plant emulation, cybersecurity, pumped-storage cost modelling and energy-system integration.",
+    "audience": "Hydropower developers, plant operators, utilities, power-system engineers, researchers and regulators",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "hydropower",
-      "technical resource"
-    ]
+      "pumped storage",
+      "grid integration",
+      "NLR",
+      "research"
+    ],
+    "docs": "https://www.nlr.gov/water/data-tools",
+    "industry": "Hydropower and electric power systems",
+    "organizationType": "U.S. Department of Energy national laboratory",
+    "access": "Public research pages and linked tools; specific tools may be prototypes or have separate access terms",
+    "pricing": "No general programme price stated",
+    "evidence": [
+      "https://www.nlr.gov/water/hydropower-research",
+      "https://www.nlr.gov/water/data-tools"
+    ],
+    "verificationNotes": "Reviewed the official NLR hydropower programme and Water Research Data and Tools pages. NLR describes pumped storage, grid integration, energy/economic analysis and linked tool resources."
   },
   {
     "id": "hydropower-web-014",
@@ -12670,20 +12711,35 @@
   },
   {
     "id": "hydropower-web-306",
-    "name": "Hydrosource – Oak Ridge National Laboratory",
+    "name": "HydroSource — National Energy-Water Data Platform",
     "department": "hydropower",
-    "subcategory": "Hydropower Engineering",
-    "type": "Website / technical resource",
+    "subcategory": "Hydropower data, maps and research tools",
+    "type": "Official national-laboratory data platform",
     "url": "https://hydrosource.ornl.gov/",
-    "description": "Hydropower equipment, dam engineering, water resources and operations.",
-    "uses": "Official Hydrosource – Oak Ridge National Laboratory technical, product, research or documentation resource.",
-    "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "description": "Oak Ridge National Laboratory's national energy-water digital platform for hydropower datasets, maps, tools and publications, including hydrology, environment, energy, economics, regulation and resource assessment.",
+    "uses": "Discover hydropower plant and resource datasets, geospatial maps, research tools and technical publications for planning, operations, environmental analysis and market research.",
+    "audience": "Hydropower operators and developers, researchers, government agencies, policy teams and analysts",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
     "tags": [
       "hydropower",
-      "technical resource"
-    ]
+      "DOE",
+      "ORNL",
+      "datasets",
+      "GIS",
+      "water-energy"
+    ],
+    "docs": "https://hydrosource.ornl.gov/tools/",
+    "industry": "Hydropower and water-energy systems",
+    "organizationType": "U.S. Department of Energy national laboratory research platform",
+    "access": "Public web catalogue; individual datasets and tools have their own access and reuse terms",
+    "pricing": "No platform fee stated; check individual data products and linked tools",
+    "evidence": [
+      "https://hydrosource.ornl.gov/",
+      "https://www.ornl.gov/project/hydrosource",
+      "https://hydrosource.ornl.gov/tools/"
+    ],
+    "verificationNotes": "Reviewed the live HydroSource home and tools pages plus ORNL's project description. Platform currently exposes datasets, maps, tools and publications; individual datasets may have separate metadata and reuse conditions."
   },
   {
     "id": "hydropower-web-307",
@@ -23020,5 +23076,571 @@
       "https://natlabrockies.github.io/floris/"
     ],
     "verificationNotes": "Official NLR FLORIS page reviewed; it describes FLORIS as open-source wind plant optimization software and documents wake steering, control and GitHub access."
+  },
+  {
+    "id": "hydropower-017",
+    "name": "HydroSource Data Explorer",
+    "department": "hydropower",
+    "subcategory": "Hydropower geospatial data discovery and analysis",
+    "type": "Official geospatial data application",
+    "url": "https://hydrosource.ornl.gov/tools/the-hydrosource-data-explorer-is-a-geo-spatial-platform-that-enables-hydropower-data-exploration/",
+    "docs": "https://hydrosource.ornl.gov/tools/",
+    "description": "Web-based geospatial application for exploring and downloading authoritative hydropower-related datasets hosted by HydroSource, with data at varying spatial and temporal scales for integrated energy, water and ecosystem analysis.",
+    "uses": "Explore and download geospatial hydropower data for fleet maintenance, resource assessment, environmental analysis and grid-reliability research.",
+    "audience": "Hydropower researchers, GIS analysts, developers, utilities, environmental scientists and policy teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "HydroSource",
+      "GIS",
+      "hydropower datasets",
+      "geospatial",
+      "ORNL"
+    ],
+    "industry": "Hydropower and water-energy systems",
+    "organizationType": "National laboratory data application",
+    "access": "Public web application; dataset-specific metadata and reuse conditions apply",
+    "pricing": "No access fee stated on the official tool page",
+    "evidence": [
+      "https://hydrosource.ornl.gov/tools/the-hydrosource-data-explorer-is-a-geo-spatial-platform-that-enables-hydropower-data-exploration/",
+      "https://hydrosource.ornl.gov/"
+    ],
+    "verificationNotes": "Reviewed the official HydroSource Data Explorer page; it describes geospatial exploration and downloads of authoritative datasets for energy, water and ecosystem analysis."
+  },
+  {
+    "id": "hydropower-018",
+    "name": "Standard Modular Hydropower Tools and Data",
+    "department": "hydropower",
+    "subcategory": "Small hydropower and non-powered dam design data",
+    "type": "Official research tools and datasets catalogue",
+    "url": "https://smh.ornl.gov/tools/",
+    "docs": "https://smh.ornl.gov/tools/",
+    "description": "Oak Ridge National Laboratory catalogue of Standard Modular Hydropower and non-powered-dam research products, including SMH Explorer, stream-network datasets, NPD Explorer, NPDamCAT and waterSHED.",
+    "uses": "Screen stream reaches, explore geospatial attributes, assess non-powered dams and support early-stage small hydropower design and environmental planning.",
+    "audience": "Small hydropower developers, hydropower engineers, environmental researchers, GIS specialists and public agencies",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "SMH",
+      "small hydropower",
+      "non-powered dams",
+      "ORNL",
+      "geospatial"
+    ],
+    "industry": "Hydropower development and water resources",
+    "organizationType": "U.S. Department of Energy national laboratory research project",
+    "access": "Public catalogue; linked applications, datasets and software have their own access terms",
+    "pricing": "No catalogue fee stated; linked tools may have separate conditions",
+    "evidence": [
+      "https://smh.ornl.gov/tools/",
+      "https://www.ornl.gov/project/hydrosource"
+    ],
+    "verificationNotes": "Reviewed ORNL's SMH Tools & Data page. It lists three online tools and related datasets for stream-reach and non-powered-dam hydropower, plus the waterSHED software repository."
+  },
+  {
+    "id": "hydropower-019",
+    "name": "Cybersecurity Situational Awareness Tool for Hydropower (CYSAT)",
+    "department": "hydropower",
+    "subcategory": "Hydropower OT cybersecurity and grid resilience",
+    "type": "Research cybersecurity tool",
+    "url": "https://www.nlr.gov/water/cybersecurity-situational-awareness-tool-for-hydropower",
+    "docs": "https://www.nlr.gov/water/data-tools",
+    "description": "NLR research tool designed to detect cyberattacks in hydropower and distributed-energy-resource-integrated grid networks using rules-based intrusion detection, machine-learning anomaly detection and state-driven mitigation.",
+    "uses": "Monitor SCADA communications, detect anomalous network activity, visualize incidents and support cyber-resilience assessment for hydropower-integrated grids.",
+    "audience": "Hydropower operators, utility OT/IT security teams, control engineers and energy cybersecurity researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "hydropower",
+      "OT security",
+      "SCADA",
+      "machine learning",
+      "intrusion detection"
+    ],
+    "industry": "Hydropower, utilities and industrial cybersecurity",
+    "organizationType": "National laboratory research tool",
+    "access": "Public research description; operational deployment and availability require engagement with NLR",
+    "pricing": "No commercial price stated; described as a research and development tool",
+    "evidence": [
+      "https://www.nlr.gov/water/cybersecurity-situational-awareness-tool-for-hydropower",
+      "https://www.nlr.gov/water/data-tools"
+    ],
+    "verificationNotes": "Reviewed the official NLR tool page. It documents rules-based SCADA intrusion detection, ML anomaly detection, mitigation, dashboards and hardware-agnostic substation-edge integration. Treat as an NLR research tool, not an off-the-shelf product without further confirmation."
+  },
+  {
+    "id": "hydropower-020",
+    "name": "Real-Time Hydropower Emulation Platform (RTHEP)",
+    "department": "hydropower",
+    "subcategory": "Hydropower controls, digital twins and hardware-in-the-loop",
+    "type": "Research test and emulation platform",
+    "url": "https://www.nlr.gov/water/hydropower-emulation-platform",
+    "docs": "https://www.nlr.gov/water/hydropower-emulation-platform",
+    "description": "NLR platform under development using the ARIES digital real-time simulation environment, actual hydropower plant data, hardware-in-the-loop equipment and physics-informed machine learning to prototype and validate hydropower controls and technology.",
+    "uses": "Test digital governors, variable-speed hydropower, power-electronic interfaces, storage integration and grid-control strategies before field deployment.",
+    "audience": "Hydropower technology vendors, plant operators, control engineers, utilities and energy researchers",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "hydropower",
+      "ARIES",
+      "hardware-in-the-loop",
+      "digital simulation",
+      "machine learning"
+    ],
+    "industry": "Hydropower and electric power systems",
+    "organizationType": "National laboratory research and validation platform",
+    "access": "Research collaboration and laboratory engagement; not described as a generally self-service commercial product",
+    "pricing": "No public price stated",
+    "evidence": [
+      "https://www.nlr.gov/water/hydropower-emulation-platform",
+      "https://www.nlr.gov/water/data-tools"
+    ],
+    "verificationNotes": "Reviewed the official NLR platform page. It describes real-time simulation, plant data, ML emulation, hardware-in-the-loop and megawatt-scale test assets; the platform is described as being developed, so maturity and access must be checked with NLR."
+  },
+  {
+    "id": "hydropower-021",
+    "name": "Pumped Storage Hydropower Cost Model",
+    "department": "hydropower",
+    "subcategory": "Pumped-storage hydropower techno-economic screening",
+    "type": "Open-source engineering cost model",
+    "url": "https://www.nlr.gov/water/pumped-storage-hydropower-cost-model",
+    "docs": "https://www.nlr.gov/water/pumped-storage-hydropower-cost-model",
+    "description": "NLR bottom-up pumped-storage hydropower cost model that estimates site-specific project capital costs from reservoir, dam, conveyance, terrain, material and design assumptions; available as a spreadsheet and web application.",
+    "uses": "Estimate PSH component and total plant capital costs, calculate head/discharge/power characteristics and run sensitivity analysis for early-stage project screening.",
+    "audience": "Pumped-storage developers, hydropower engineers, project planners, consultants, researchers and investors",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "pumped storage",
+      "hydropower cost model",
+      "CAPEX",
+      "techno-economic analysis",
+      "NLR"
+    ],
+    "industry": "Hydropower project development and energy storage",
+    "organizationType": "National laboratory engineering model",
+    "access": "Public web application and downloadable spreadsheet are linked from the official page",
+    "pricing": "No access fee stated on the official page",
+    "evidence": [
+      "https://www.nlr.gov/water/pumped-storage-hydropower-cost-model",
+      "https://www.nlr.gov/water/data-tools"
+    ],
+    "verificationNotes": "Reviewed NLR model documentation. Important caveat: the tool is intended for screening and feasibility, with stated estimate uncertainty of roughly -30% to +50% or greater; it excludes O&M and policy/finance assumptions."
+  },
+  {
+    "id": "hydropower-022",
+    "name": "waterSHED Small Hydropower Design Model",
+    "department": "hydropower",
+    "subcategory": "Run-of-river and low-head hydropower design",
+    "type": "Open-source hydropower engineering software",
+    "url": "https://github.com/waterSHED-Model-ORNL/waterSHED-Model",
+    "docs": "https://github.com/waterSHED-Model-ORNL/waterSHED-Model",
+    "description": "Open-source, user-oriented hydropower design model applying Standard Modular Hydropower principles to low-head, in-stream, run-of-river projects.",
+    "uses": "Explore modular small-hydropower configurations and support preliminary design and environmental planning for low-head run-of-river projects.",
+    "audience": "Small hydropower engineers, researchers, developers and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "waterSHED",
+      "small hydropower",
+      "run-of-river",
+      "open source",
+      "ORNL"
+    ],
+    "industry": "Hydropower engineering",
+    "organizationType": "National laboratory-associated open-source research software",
+    "access": "Public GitHub repository; repository README describes free download, while modification and contribution conditions should be checked in the repository licence and settings",
+    "pricing": "Public repository states download is free",
+    "evidence": [
+      "https://smh.ornl.gov/tools/",
+      "https://github.com/waterSHED-Model-ORNL/waterSHED-Model"
+    ],
+    "verificationNotes": "Reviewed the official ORNL SMH tools page and linked project repository. The repository describes a low-head run-of-river design model; check the repository licence and current maintenance state before commercial reuse."
+  },
+  {
+    "id": "electrical-011",
+    "name": "IEC TC 57 — Power Systems Management and Information Exchange",
+    "department": "electrical",
+    "subcategory": "Power-system control, SCADA and interoperability standards",
+    "type": "International standards technical committee",
+    "url": "https://tc57.iec.ch/",
+    "docs": "https://tc57.iec.ch/",
+    "description": "IEC technical committee responsible for international standards for power-system control equipment and systems, including EMS, SCADA, distribution automation, teleprotection and information exchange.",
+    "uses": "Identify standards families and interoperability frameworks for control centres, substations, telecontrol, utility databases and power-system operations.",
+    "audience": "Grid operators, electrical engineers, SCADA/EMS vendors, utility architects and standards professionals",
+    "status": "Pending verification",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "IEC",
+      "TC 57",
+      "SCADA",
+      "EMS",
+      "power-system interoperability"
+    ],
+    "industry": "Electrical power systems and utilities",
+    "organizationType": "International standards body technical committee",
+    "access": "Public committee scope information; individual IEC standards may require purchase or subscription",
+    "pricing": "Standards access and pricing vary by publication",
+    "evidence": [
+      "https://tc57.iec.ch/"
+    ],
+    "verificationNotes": "Official IEC search result provides the committee scope, but direct page retrieval returned a 502 error during this run. Keep Pending until the page is reachable and individual standards are mapped."
+  },
+  {
+    "id": "electrical-012",
+    "name": "IEEE 1662-2023 — Power Electronics in Electrical Power Systems",
+    "department": "electrical",
+    "subcategory": "Power electronics and grid-connected systems standards",
+    "type": "IEEE recommended practice",
+    "url": "https://standards.ieee.org/ieee/1662/10897/",
+    "docs": "https://standards.ieee.org/ieee/1662/10897/",
+    "description": "Active IEEE recommended practice for the design and application of power electronics in land-based and marine electrical power systems, covering equipment at and above 100 kW and voltage levels up to 52 kV AC or DC.",
+    "uses": "Guide design, application, testing and maintenance criteria for integrated power-electronic equipment in electrical power systems.",
+    "audience": "Power-system engineers, electrical equipment manufacturers, offshore-energy developers and standards specialists",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "IEEE 1662",
+      "power electronics",
+      "electrical power systems",
+      "offshore"
+    ],
+    "industry": "Electrical engineering and power systems",
+    "organizationType": "IEEE Standards Association",
+    "access": "Standard catalogue is public; full text is sold or available through subscription",
+    "pricing": "Purchase or subscription; current price depends on IEEE access channel",
+    "evidence": [
+      "https://standards.ieee.org/ieee/1662/10897/"
+    ],
+    "verificationNotes": "Reviewed the official IEEE SA page. It identifies IEEE 1662-2023 as an active standard and describes the voltage and power scope; full standard text is not freely displayed."
+  },
+  {
+    "id": "electrical-013",
+    "name": "IEEE 1729-2025 — Electric Power Distribution System Analysis",
+    "department": "electrical",
+    "subcategory": "Distribution-system modelling and analysis standards",
+    "type": "IEEE recommended practice",
+    "url": "https://standards.ieee.org/ieee/1729/11171/",
+    "docs": "https://standards.ieee.org/ieee/1729/11171/",
+    "description": "Active IEEE recommended practice expanding use of distribution-system test feeders for software development and analysis, including steady-state, event-based, probabilistic, stochastic and dynamic utility-distribution studies.",
+    "uses": "Support development and validation of distribution-system analysis software, distributed-resource models, reliability studies, voltage/frequency response and interoperability functions.",
+    "audience": "Distribution engineers, grid-software developers, utility planners, researchers and standards professionals",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "IEEE 1729",
+      "distribution systems",
+      "test feeders",
+      "grid analysis"
+    ],
+    "industry": "Electrical engineering and electric utilities",
+    "organizationType": "IEEE Standards Association",
+    "access": "Public standard catalogue; full standard text requires purchase or subscription",
+    "pricing": "Purchase or subscription; current price depends on IEEE access channel",
+    "evidence": [
+      "https://standards.ieee.org/ieee/1729/11171/"
+    ],
+    "verificationNotes": "Reviewed the official IEEE SA page, which identifies IEEE 1729-2025 as active and explains its use of distribution test feeders and analysis methods."
+  },
+  {
+    "id": "robotics-008",
+    "name": "NVIDIA Isaac ROS",
+    "department": "robotics",
+    "subcategory": "ROS 2 accelerated robotics and physical AI",
+    "type": "Open-source robotics software framework",
+    "url": "https://developer.nvidia.com/isaac/ros",
+    "docs": "https://nvidia-isaac-ros.github.io/",
+    "description": "NVIDIA open-source software foundation for AI-powered robots built on ROS 2, combining accelerated computing, robotics packages, AI models and deployment workflows for perception and autonomy.",
+    "uses": "Build and deploy robotic perception, localization, mapping, manipulation, teleoperation and AI inference pipelines on supported NVIDIA platforms.",
+    "audience": "Robotics developers, autonomous-machine engineers, researchers and industrial robotics teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "NVIDIA Isaac ROS",
+      "ROS 2",
+      "robotics",
+      "physical AI",
+      "Jetson",
+      "CUDA"
+    ],
+    "industry": "Robotics and embodied AI",
+    "organizationType": "Technology vendor developer platform with open-source components",
+    "access": "Public documentation and source repositories; hardware acceleration features depend on supported NVIDIA hardware and software versions",
+    "pricing": "Core software is open source; NVIDIA hardware and associated services are separately priced",
+    "evidence": [
+      "https://developer.nvidia.com/isaac/ros",
+      "https://nvidia-isaac-ros.github.io/"
+    ],
+    "verificationNotes": "Reviewed NVIDIA's official Isaac ROS page and linked documentation. The platform builds on ROS 2 and provides accelerated packages; hardware compatibility and deployment requirements should be checked per release."
+  },
+  {
+    "id": "ai-010",
+    "name": "OpenAI Evals",
+    "department": "ai",
+    "subcategory": "LLM evaluation and benchmark development",
+    "type": "Open-source model evaluation framework",
+    "url": "https://github.com/openai/evals",
+    "docs": "https://github.com/openai/evals",
+    "description": "Open-source framework and registry for evaluating large language models and LLM-based systems, including built-in benchmark evaluations and user-defined private evaluations.",
+    "uses": "Measure model and application performance, compare model versions, define task-specific benchmarks and run repeatable evaluations.",
+    "audience": "AI developers, ML engineers, evaluation researchers and teams deploying LLM applications",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "LLM evaluation",
+      "benchmarks",
+      "OpenAI",
+      "AI quality",
+      "evals"
+    ],
+    "industry": "Artificial intelligence research and software development",
+    "organizationType": "Open-source developer framework",
+    "access": "Public GitHub repository; API-backed evaluation runs require credentials and may incur API usage charges",
+    "pricing": "Repository is open source; API and hosted dashboard usage may be billed separately",
+    "evidence": [
+      "https://github.com/openai/evals"
+    ],
+    "verificationNotes": "Reviewed the official OpenAI Evals repository. It describes an evaluation framework and benchmark registry; the README notes API-key requirements for API-driven runs and Git LFS for registry data."
+  },
+  {
+    "id": "ai-011",
+    "name": "Hugging Face Evaluate",
+    "department": "ai",
+    "subcategory": "Model evaluation metrics and benchmark workflows",
+    "type": "Open-source AI evaluation library",
+    "url": "https://huggingface.co/docs/evaluate/main/index",
+    "docs": "https://huggingface.co/docs/evaluate/main/index",
+    "description": "Hugging Face documentation and library for evaluating machine-learning models using metrics, evaluators and evaluation suites, with integrations for Transformers, Keras, TensorFlow and scikit-learn.",
+    "uses": "Select metrics, run model evaluations, create custom evaluations and compare model behaviour across tasks and frameworks.",
+    "audience": "ML engineers, data scientists, NLP and vision researchers, model developers and students",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "Hugging Face",
+      "Evaluate",
+      "model metrics",
+      "benchmarks",
+      "Transformers"
+    ],
+    "industry": "Artificial intelligence and machine learning",
+    "organizationType": "Open-source developer platform and library",
+    "access": "Public documentation and open-source library; hosted Hub features have separate service terms",
+    "pricing": "Core library is open source; hosted services and inference may be paid",
+    "evidence": [
+      "https://huggingface.co/docs/evaluate/main/index"
+    ],
+    "verificationNotes": "Reviewed official Hugging Face Evaluate documentation. It covers metrics, evaluator workflows, evaluation suites and integration with major ML frameworks."
+  },
+  {
+    "id": "ai-012",
+    "name": "LangSmith Online Evaluators",
+    "department": "ai",
+    "subcategory": "LLM application observability and production evaluation",
+    "type": "AI developer platform feature",
+    "url": "https://docs.langchain.com/langsmith/online-evaluations-llm-as-judge",
+    "docs": "https://docs.langchain.com/langsmith/online-evaluations-llm-as-judge",
+    "description": "LangSmith feature for running online evaluators against production traces, including LLM-as-a-judge evaluation of individual runs and multi-turn conversations.",
+    "uses": "Continuously monitor agent and LLM application traces, detect quality regressions and measure production behaviour with automated evaluation criteria.",
+    "audience": "LLM application developers, AI platform engineers, evaluation teams and production operators",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "LangSmith",
+      "LLM evaluation",
+      "observability",
+      "agents",
+      "production monitoring"
+    ],
+    "industry": "Artificial intelligence software and developer tooling",
+    "organizationType": "Commercial AI developer platform",
+    "access": "Documentation is public; use of the LangSmith hosted platform requires an account and is governed by plan and retention settings",
+    "pricing": "Plan and usage dependent; consult vendor pricing",
+    "pricingUrl": "https://www.langchain.com/pricing",
+    "evidence": [
+      "https://docs.langchain.com/langsmith/online-evaluations-llm-as-judge"
+    ],
+    "verificationNotes": "Reviewed LangChain's official documentation. Online evaluators provide real-time feedback on production traces; retention settings can be affected by evaluation configuration. Check workspace retention controls and current plan terms."
+  },
+  {
+    "id": "ai-013",
+    "name": "MLflow Model Registry",
+    "department": "ai",
+    "subcategory": "MLOps model lifecycle and governance",
+    "type": "Open-source model registry component",
+    "url": "https://mlflow.org/docs/latest/ml/model-registry/workflow/",
+    "docs": "https://mlflow.org/docs/latest/ml/model-registry/workflow/",
+    "description": "MLflow model-registry workflow for registering models, managing versions, applying aliases and tags, and organizing models for deployment through UI and APIs.",
+    "uses": "Maintain model version history, coordinate review and promotion, identify deployable versions and preserve model metadata for operational traceability.",
+    "audience": "MLOps engineers, ML platform teams, data scientists and model governance teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "MLflow",
+      "model registry",
+      "MLOps",
+      "model versioning",
+      "governance"
+    ],
+    "industry": "Artificial intelligence engineering and enterprise software",
+    "organizationType": "Open-source software component",
+    "access": "Public documentation; registry use in a self-hosted MLflow server requires a database-backed backend store",
+    "pricing": "Open-source component; managed offerings may be paid",
+    "evidence": [
+      "https://mlflow.org/docs/latest/ml/model-registry/workflow/",
+      "https://mlflow.org/docs/latest/tracking/"
+    ],
+    "verificationNotes": "Reviewed the official MLflow Model Registry workflow. Documentation states that self-hosted registry UI/API access requires a database-backed backend store and supports model version, alias and tag management."
+  },
+  {
+    "id": "industry-031",
+    "name": "Rockwell Automation Plex Manufacturing Execution System (MES)",
+    "department": "industry",
+    "subcategory": "Manufacturing execution, quality and production operations",
+    "type": "Commercial cloud MES platform",
+    "url": "https://www.rockwellautomation.com/en-us/products/software/factorytalk/operationsuite/mes/plex-mes.html",
+    "docs": "https://www.rockwellautomation.com/en-us/products/software/factorytalk/operationsuite/mes/plex-mes.html",
+    "description": "Cloud-based manufacturing execution platform connecting plant-floor production processes with ERP and external systems, with production management, scheduling, inventory traceability, quality and connected-worker functions.",
+    "uses": "Coordinate paperless shop-floor execution, trace materials, manage production schedules, support in-line quality and monitor manufacturing performance.",
+    "audience": "Discrete, hybrid and regulated manufacturers, plant managers, quality teams, production planners and operations IT",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "Plex MES",
+      "Rockwell Automation",
+      "MES",
+      "manufacturing",
+      "quality management",
+      "IIoT"
+    ],
+    "industry": "Manufacturing and industrial automation",
+    "organizationType": "Industrial automation and enterprise software vendor",
+    "access": "Commercial SaaS platform; vendor demo and sales engagement required",
+    "pricing": "Quote-based; no public list price shown on the reviewed product page",
+    "evidence": [
+      "https://www.rockwellautomation.com/en-us/products/software/factorytalk/operationsuite/mes/plex-mes.html"
+    ],
+    "verificationNotes": "Reviewed Rockwell Automation's official Plex MES page. It describes cloud MES, ERP connectivity, production scheduling, quality, inventory traceability and connected-worker features; vendor-reported performance metrics are not independently validated here."
+  },
+  {
+    "id": "industry-032",
+    "name": "Oracle Fusion Cloud Applications Documentation",
+    "department": "industry",
+    "subcategory": "ERP, supply chain, manufacturing and enterprise applications",
+    "type": "Official enterprise software documentation portal",
+    "url": "https://docs.oracle.com/en/cloud/saas/index.html",
+    "docs": "https://docs.oracle.com/en/cloud/saas/index.html",
+    "description": "Oracle's official documentation portal for Fusion Cloud Applications, covering ERP, supply chain and manufacturing, human capital management, customer experience, industry applications and Fusion AI.",
+    "uses": "Find implementation, administration and product documentation for enterprise finance, procurement, manufacturing, supply chain, HR and customer experience applications.",
+    "audience": "Enterprise architects, ERP consultants, finance and supply-chain teams, IT administrators and developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "Oracle Fusion",
+      "ERP",
+      "SCM",
+      "manufacturing",
+      "HCM",
+      "CX"
+    ],
+    "industry": "Enterprise software and corporate technology",
+    "organizationType": "Enterprise software vendor documentation portal",
+    "access": "Public documentation; use of cloud applications requires Oracle account, subscription and applicable licensing",
+    "pricing": "Applications are commercially licensed; pricing depends on modules, users and contract",
+    "evidence": [
+      "https://docs.oracle.com/en/cloud/saas/index.html"
+    ],
+    "verificationNotes": "Reviewed Oracle's official Fusion Cloud Applications documentation index. It links to ERP, SCM & Manufacturing, HCM, CX and Fusion AI documentation."
+  },
+  {
+    "id": "industry-033",
+    "name": "SAP S/4HANA Cloud Public Edition",
+    "department": "industry",
+    "subcategory": "Cloud ERP, finance, manufacturing and supply chain",
+    "type": "Commercial enterprise resource planning platform",
+    "url": "https://help.sap.com/docs/r/product/SAP_S4HANA_CLOUD",
+    "docs": "https://help.sap.com/docs/r/product/SAP_S4HANA_CLOUD",
+    "description": "SAP cloud ERP documentation covering business processes and product assistance for finance, manufacturing, sourcing and procurement, supply chain, project management and enterprise operations.",
+    "uses": "Plan and execute finance, procurement, production, quality, inventory, logistics and integrated enterprise workflows.",
+    "audience": "SMEs and large enterprises, finance teams, manufacturers, supply-chain professionals, ERP consultants and system integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "SAP S/4HANA",
+      "ERP",
+      "manufacturing",
+      "procurement",
+      "supply chain",
+      "cloud"
+    ],
+    "industry": "Enterprise software and industrial business systems",
+    "organizationType": "Enterprise software vendor",
+    "access": "Commercial cloud ERP; official help portal is public but customer-specific system access and some release material require an SAP account",
+    "pricing": "Subscription and licensing are quote-based and scope-dependent",
+    "evidence": [
+      "https://help.sap.com/docs/r/product/SAP_S4HANA_CLOUD",
+      "https://help.sap.com/docs/SAP_S4HANA_CLOUD/a376cd9ea00d476b96f18dea1247e6a5/5c00965653691e5ee10000000a4450e5.html"
+    ],
+    "verificationNotes": "Reviewed SAP Help Portal product information and its manufacturing documentation search result. The documentation describes cloud ERP features, release scope, manufacturing, procurement and supply-chain capabilities; commercial availability depends on SAP licensing."
+  },
+  {
+    "id": "industry-034",
+    "name": "SAP S/4HANA Cloud Manufacturing Documentation",
+    "department": "industry",
+    "subcategory": "Manufacturing planning, execution and quality management",
+    "type": "Official enterprise manufacturing module documentation",
+    "url": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/a376cd9ea00d476b96f18dea1247e6a5/5c00965653691e5ee10000000a4450e5.html",
+    "docs": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/a376cd9ea00d476b96f18dea1247e6a5/5c00965653691e5ee10000000a4450e5.html",
+    "description": "SAP S/4HANA Cloud manufacturing product assistance describing production engineering, planning, execution, quality management and production-control capabilities.",
+    "uses": "Reference manufacturing process configuration, production planning and control, quality and related enterprise manufacturing workflows.",
+    "audience": "Manufacturing engineers, production planners, SAP consultants, quality managers and enterprise architects",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "SAP",
+      "manufacturing",
+      "production planning",
+      "quality management",
+      "ERP"
+    ],
+    "industry": "Manufacturing and enterprise systems",
+    "organizationType": "Enterprise software vendor documentation",
+    "access": "Public documentation portal; customer system use requires SAP licensing",
+    "pricing": "Included within applicable SAP product licensing; scope and commercial terms vary",
+    "evidence": [
+      "https://help.sap.com/docs/SAP_S4HANA_CLOUD/a376cd9ea00d476b96f18dea1247e6a5/5c00965653691e5ee10000000a4450e5.html",
+      "https://help.sap.com/docs/r/product/SAP_S4HANA_CLOUD"
+    ],
+    "verificationNotes": "Reviewed SAP's official manufacturing help result, which describes production engineering, planning, execution and quality tasks. Page rendering was limited in the browser, so the product-level documentation is the stronger navigational source."
+  },
+  {
+    "id": "industry-035",
+    "name": "Microsoft Power Automate Desktop Flows",
+    "department": "industry",
+    "subcategory": "Enterprise workflow automation and robotic process automation",
+    "type": "Official RPA product documentation",
+    "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow",
+    "docs": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow",
+    "description": "Microsoft Power Automate documentation for creating desktop automation flows that automate tasks on desktop and web applications and can be triggered from cloud flows.",
+    "uses": "Automate repetitive user-interface tasks, connect desktop automation with cloud workflows and build attended or unattended RPA processes subject to licensing and machine prerequisites.",
+    "audience": "SME and enterprise process owners, business analysts, RPA developers, IT administrators and operations teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-02",
+    "tags": [
+      "Power Automate",
+      "RPA",
+      "desktop flows",
+      "workflow automation",
+      "Microsoft"
+    ],
+    "industry": "Enterprise automation and corporate IT",
+    "organizationType": "Enterprise software vendor",
+    "access": "Public documentation; product use requires Microsoft account and applicable Power Automate licensing",
+    "pricing": "Some attended and unattended RPA capabilities require premium licensing; confirm current plan and regional pricing",
+    "pricingUrl": "https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing",
+    "evidence": [
+      "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow",
+      "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manage"
+    ],
+    "verificationNotes": "Reviewed Microsoft Learn pages. Desktop flows automate desktop/web tasks, can be initiated from cloud flows, and have sharing/permission and unattended-run configuration requirements. Pricing/licensing varies by scenario."
   }
 ]
