@@ -1,0 +1,284 @@
+{
+  "catalogue": "Practical AI Tools & Agents",
+  "version": "1.0",
+  "reviewDate": "2026-12-03",
+  "scope": "Real-world tools for building, orchestrating, deploying and operating AI agents and business automations",
+  "editorialNote": "Verified means the official source reviewed supports the stated product capability. It does not mean independent performance testing, security certification, Nepal billing eligibility, or current commercial availability has been independently established.",
+  "records": [
+    {
+      "id": "practical-agent-001",
+      "name": "n8n",
+      "category": "Visual workflow automation and AI agents",
+      "officialWebsite": "https://n8n.io/",
+      "officialDocumentation": "https://docs.n8n.io/",
+      "agentDocumentation": "https://docs.n8n.io/advanced-ai/",
+      "developer": "n8n GmbH",
+      "whatItDoes": "Workflow automation platform with integrations, AI nodes and agent capabilities; supports hosted and self-hosted deployment.",
+      "realWorldUse": "Capture a website enquiry, classify the lead, look up CRM context, draft a WhatsApp or email response, and route it for human approval before sending.",
+      "gettingStarted": [
+        "Create a cloud workspace or install the self-hosted Community Edition.",
+        "Create a workflow and add a trigger such as a webhook or form submission.",
+        "Add an AI Agent node, select a model, and attach only the tools the agent needs.",
+        "Connect CRM, email or messaging services using their official credentials.",
+        "Test with sample records; add an approval step before external messages or irreversible actions.",
+        "Monitor executions and failures before enabling production traffic."
+      ],
+      "integrations": "Official node catalogue and API/webhook connections; integrations depend on the connected service and credentials.",
+      "access": "Cloud service and self-hosted Community Edition are documented. Nepal-specific signup, payment and provider availability were not independently tested.",
+      "pricing": "A standard self-hosted Community Edition is available. Official pricing page lists hosted plans; Starter was shown at €20/month billed annually when reviewed. Verify current plan limits and taxes before purchase.",
+      "pricingUrl": "https://n8n.io/pricing/",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official n8n documentation describes agent construction and notes that the Agents feature is in Preview; self-hosted Agents require n8n 2.32.3 or later in the reviewed documentation. Pricing is changeable.",
+      "evidence": [
+        "https://github.com/n8n-io/n8n-docs/blob/main/docs/build/build-and-manage-agents/README.md",
+        "https://n8n.io/pricing/"
+      ],
+      "tags": ["automation", "self-hosted", "AI agent", "CRM", "webhook", "human approval"]
+    },
+    {
+      "id": "practical-agent-002",
+      "name": "OpenAI Agents SDK",
+      "category": "Code-first agent framework",
+      "officialWebsite": "https://openai.com/",
+      "officialDocumentation": "https://developers.openai.com/api/docs/guides/agents/sdk",
+      "developer": "OpenAI",
+      "whatItDoes": "Python and TypeScript SDKs for building agents that use tools, hand off work to specialist agents, apply guardrails, maintain sessions and emit traces.",
+      "realWorldUse": "Build a lead-research agent that gathers company details, calls approved lookup tools, produces a structured report and hands the result to a human reviewer.",
+      "gettingStarted": [
+        "Choose the Python or TypeScript SDK and follow its official quickstart.",
+        "Define one narrowly scoped agent with explicit instructions.",
+        "Add a small set of typed function tools or approved MCP integrations.",
+        "Add guardrails and a human-review checkpoint for consequential actions.",
+        "Run test cases and inspect traces before connecting production data."
+      ],
+      "integrations": "Function tools, hosted tools and MCP integrations are documented; application code controls deployment, storage and approval decisions.",
+      "access": "SDK documentation and source are public. Model/API access requires an eligible provider account and credentials; Nepal-specific billing eligibility was not independently tested.",
+      "pricing": "SDK itself is documented as a developer toolkit; model and hosted-tool usage may incur separate API charges. Check current API pricing.",
+      "pricingUrl": "https://openai.com/api/pricing/",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official SDK guide documents tools, handoffs, guardrails, sessions, tracing and human review. No fixed SDK licence price is inferred.",
+      "evidence": [
+        "https://developers.openai.com/api/docs/guides/agents/sdk",
+        "https://developers.openai.com/api/docs/guides/agents/integrations-observability",
+        "https://github.com/openai/openai-agents-python"
+      ],
+      "tags": ["developer", "Python", "TypeScript", "MCP", "multi-agent", "guardrails"]
+    },
+    {
+      "id": "practical-agent-003",
+      "name": "CrewAI",
+      "category": "Multi-agent orchestration framework",
+      "officialWebsite": "https://www.crewai.com/",
+      "officialDocumentation": "https://docs.crewai.com/",
+      "developer": "CrewAI",
+      "whatItDoes": "Framework for defining role-based agents, assigning tasks and coordinating agent teams (Crews) with stateful Flows, tools, memory and human-in-the-loop controls.",
+      "realWorldUse": "Coordinate a research agent, fact-checking agent and report-writing agent to prepare a sourced business brief for review.",
+      "gettingStarted": [
+        "Install the CrewAI CLI and create a project using the official quickstart.",
+        "Define each agent's role, goal, tools and expected output.",
+        "Create tasks with clear inputs and completion criteria.",
+        "Use a Flow to control triggers, state and execution order.",
+        "Add guardrails, callbacks and human approval before publishing results.",
+        "Test on a small set of known tasks and review outputs."
+      ],
+      "integrations": "Official documentation describes tool integrations and connections to services such as Gmail, Slack and Salesforce; availability depends on the selected integration and plan.",
+      "access": "Public documentation and developer framework. Hosted/enterprise features and third-party model access may have separate requirements. Nepal-specific account/payment eligibility not tested.",
+      "pricing": "Core developer framework is available as an open-source project; hosted or enterprise services and model/API usage may be separately charged. Confirm current terms with vendor.",
+      "pricingUrl": "https://www.crewai.com/",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official CrewAI documentation reviewed for agents, crews, flows, memory, guardrails and human-in-the-loop execution. Exact commercial pricing not independently captured.",
+      "evidence": [
+        "https://github.com/crewAIInc/crewAI/blob/main/docs/index.mdx",
+        "https://docs.crewai.com/"
+      ],
+      "tags": ["multi-agent", "Python", "crew", "workflow", "research", "human approval"]
+    },
+    {
+      "id": "practical-agent-004",
+      "name": "Dify",
+      "category": "Low-code LLM apps, agent workflows and RAG",
+      "officialWebsite": "https://dify.ai/",
+      "officialDocumentation": "https://docs.dify.ai/",
+      "developer": "LangGenius",
+      "whatItDoes": "Open-source platform for developing LLM applications with visual workflows, agent capabilities, RAG pipelines, model management and observability.",
+      "realWorldUse": "Create a company knowledge assistant that answers staff questions from approved policy documents and escalates uncertain questions.",
+      "gettingStarted": [
+        "Choose Dify Cloud or self-hosting with the official Docker Compose guide.",
+        "Configure a supported model provider and credentials.",
+        "Create a knowledge base from approved documents.",
+        "Build a chatbot, agent app or workflow and connect the knowledge base.",
+        "Test retrieval quality and add fallback/escalation behavior.",
+        "Publish only after access controls and data handling are reviewed."
+      ],
+      "integrations": "Model-provider connections, knowledge bases, tools and application APIs are supported; exact integrations depend on the deployed version and configuration.",
+      "access": "Open-source self-hosting is documented; cloud service is also offered. Nepal-specific cloud signup and payment availability not independently tested.",
+      "pricing": "Self-hosted software is open source; cloud plans and usage limits are subject to current vendor terms. No unverified price is stated.",
+      "pricingUrl": "https://dify.ai/pricing",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official project documentation/repository confirms agentic workflows, RAG, model management and self-hosting. Hardware and operating requirements should be checked before deployment.",
+      "evidence": [
+        "https://github.com/langgenius/dify",
+        "https://docs.dify.ai/"
+      ],
+      "tags": ["low-code", "RAG", "self-hosted", "knowledge assistant", "workflow"]
+    },
+    {
+      "id": "practical-agent-005",
+      "name": "Flowise",
+      "category": "Visual AI agent and LLM workflow builder",
+      "officialWebsite": "https://flowiseai.com/",
+      "officialDocumentation": "https://docs.flowiseai.com/",
+      "developer": "FlowiseAI",
+      "whatItDoes": "Open-source visual platform for building AI agents and LLM workflows with visual builders, tracing, evaluation, human-in-the-loop features and APIs.",
+      "realWorldUse": "Prototype an internal support assistant that retrieves answers from uploaded manuals and exposes a controlled API to a website.",
+      "gettingStarted": [
+        "Use the official installation guide to run Flowise locally or on a server.",
+        "Create an Assistant, Chatflow or Agentflow.",
+        "Connect a model, retrieval source and only the required tools.",
+        "Test questions against a known answer set.",
+        "Enable authentication and review deployment security before exposing endpoints."
+      ],
+      "integrations": "Visual nodes, API, CLI, SDK and embedded chatbot options are documented; individual model and data connectors vary.",
+      "access": "Open-source self-hosting is available. Hosted options and Nepal-specific signup/payment were not independently tested.",
+      "pricing": "Open-source self-hosting is available; any hosted/commercial plan should be checked on the current official site.",
+      "pricingUrl": "https://flowiseai.com/",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official documentation describes Assistant, Chatflow and Agentflow, along with tracing, evaluations, human-in-the-loop and APIs.",
+      "evidence": [
+        "https://docs.flowiseai.com/",
+        "https://github.com/FlowiseAI/Flowise"
+      ],
+      "tags": ["visual builder", "open source", "agentflow", "chatbot", "RAG", "API"]
+    },
+    {
+      "id": "practical-agent-006",
+      "name": "LangGraph",
+      "category": "Stateful agent orchestration framework",
+      "officialWebsite": "https://www.langchain.com/langgraph",
+      "officialDocumentation": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "developer": "LangChain",
+      "whatItDoes": "Low-level framework/runtime for long-running stateful agents, graph-based workflows, persistence, streaming and human-in-the-loop control.",
+      "realWorldUse": "Build a multi-step claims or lead-processing agent that can pause for approval, resume after interruption and retain workflow state.",
+      "gettingStarted": [
+        "Install the Python or JavaScript package using the official quickstart.",
+        "Define the shared workflow state, nodes and transitions.",
+        "Separate deterministic validation steps from model-driven decisions.",
+        "Add persistence/checkpointing and human approval interrupts.",
+        "Test failure recovery and edge cases before deployment."
+      ],
+      "integrations": "Can be used independently or with LangChain model/tool integrations; LangSmith can provide tracing, evaluation and deployment services.",
+      "access": "Open-source framework with public documentation. Hosted LangSmith services and model providers may require separate accounts; Nepal eligibility not tested.",
+      "pricing": "Core framework is open source; hosted deployment/observability and model/API usage may be paid. Confirm current vendor terms.",
+      "pricingUrl": "https://www.langchain.com/pricing",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official LangGraph documentation confirms stateful orchestration, durable execution, persistence, streaming and human-in-the-loop patterns.",
+      "evidence": [
+        "https://github.com/langchain-ai/docs/blob/main/src/oss/langgraph/overview.mdx",
+        "https://github.com/langchain-ai/langgraph"
+      ],
+      "tags": ["stateful", "orchestration", "checkpointing", "human-in-the-loop", "developer"]
+    },
+    {
+      "id": "practical-agent-007",
+      "name": "Relevance AI",
+      "category": "No-code AI agents and multi-agent workforces",
+      "officialWebsite": "https://relevanceai.com/",
+      "officialDocumentation": "https://relevanceai.com/docs/get-started/introduction",
+      "developer": "Relevance AI",
+      "whatItDoes": "Low/no-code platform for building agents, tools, knowledge sources and multi-agent workforces with triggers, integrations and approval workflows.",
+      "realWorldUse": "Build a sales-research agent that researches a prospect, enriches CRM fields and drafts a personalised follow-up for staff approval.",
+      "gettingStarted": [
+        "Create an account and start with Invent, a template or a blank agent.",
+        "Describe the task, expected output and boundaries.",
+        "Connect only approved tools, APIs and knowledge sources.",
+        "Add escalation and approval rules for external actions.",
+        "Test with sample cases and monitor agent runs before scaling."
+      ],
+      "integrations": "Official documentation describes integrations, API tools, knowledge sources and multi-agent workforces; connector availability depends on the plan and account.",
+      "access": "Official quick-start documentation invites users to sign up for a free account. Nepal-specific signup, payment and feature eligibility were not independently tested.",
+      "pricing": "Free account entry is referenced in official onboarding documentation; exact quotas and paid plan prices were not captured in this review.",
+      "pricingUrl": "https://relevanceai.com/pricing",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official documentation supports agent creation, tools, knowledge, workforces and human oversight. Commercial quotas/prices require a current account-level check.",
+      "evidence": [
+        "https://relevanceai.com/docs/get-started/introduction",
+        "https://relevanceai.com/docs/get-started/quick-start-guide"
+      ],
+      "tags": ["no-code", "sales", "CRM", "multi-agent", "workforce", "approval"]
+    },
+    {
+      "id": "practical-agent-008",
+      "name": "Botpress",
+      "category": "Conversational AI agents and customer support",
+      "officialWebsite": "https://botpress.com/",
+      "officialDocumentation": "https://botpress.com/docs/",
+      "developer": "Botpress",
+      "whatItDoes": "Platform for building, connecting and deploying conversational AI agents, with visual studio, developer tooling, webchat and support operations.",
+      "realWorldUse": "Deploy a website support agent that answers FAQs, qualifies leads and escalates unresolved questions to a human.",
+      "gettingStarted": [
+        "Create a Botpress workspace and start a new agent in Studio.",
+        "Add approved knowledge sources and define the agent's scope.",
+        "Configure integrations/channels and escalation behavior.",
+        "Test common, ambiguous and adversarial customer questions.",
+        "Publish the webchat only after reviewing data access and handoff behavior."
+      ],
+      "integrations": "Official documentation covers integrations, webchat, platform API and support operations; WhatsApp and other channel access may require additional setup.",
+      "access": "Cloud platform. Nepal-specific signup, channel availability and payment eligibility were not independently tested.",
+      "pricing": "Official pricing page showed a Free plan at $0 with 100 conversations/month, 3 seats and 3 AI agents when reviewed. Paid plans and usage allowances can change.",
+      "pricingUrl": "https://botpress.com/pricing/",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official documentation and pricing page reviewed. Free tier limits are snapshot values and must be rechecked before making a purchase decision.",
+      "evidence": [
+        "https://botpress.com/docs/",
+        "https://botpress.com/pricing/"
+      ],
+      "tags": ["chatbot", "customer support", "webchat", "lead qualification", "human handoff"]
+    },
+    {
+      "id": "practical-agent-009",
+      "name": "Make AI Agents",
+      "category": "AI-assisted no-code business automation",
+      "officialWebsite": "https://www.make.com/",
+      "officialDocumentation": "https://help.make.com/make-ai-agents-the-next-step-in-automation",
+      "developer": "Make",
+      "whatItDoes": "AI agents that operate within Make scenarios, combining model-driven decisions with existing automation modules and connected apps.",
+      "realWorldUse": "Classify incoming customer enquiries, select a workflow path and prepare a CRM update or response draft for approval.",
+      "gettingStarted": [
+        "Create a Make account and open a scenario.",
+        "Add the AI Agents module and configure its instructions and model.",
+        "Connect the required scenario modules and app accounts.",
+        "Define limits and test with representative inputs.",
+        "Add explicit approval before customer-facing or irreversible actions."
+      ],
+      "integrations": "Runs within Make scenarios and can use the platform's connected apps and modules.",
+      "access": "Official help documentation states AI Agents are available on paid Make plans. Nepal-specific signup and payment eligibility were not independently tested.",
+      "pricing": "AI Agents were documented as available on paid plans when reviewed; exact plan and credit costs should be checked on the current pricing page.",
+      "pricingUrl": "https://www.make.com/en/pricing",
+      "status": "Verified",
+      "verificationDate": "2026-12-03",
+      "verificationNotes": "Official Make Help Center announcement reviewed; it describes reusable agents, configurable models and scenario integration, and states paid-plan availability.",
+      "evidence": [
+        "https://help.make.com/make-ai-agents-the-next-step-in-automation",
+        "https://www.make.com/en/pricing"
+      ],
+      "tags": ["no-code", "business automation", "scenarios", "integrations", "AI agent"]
+    }
+  ],
+  "notYetIncluded": [
+    {
+      "name": "Zapier Agents / AI by Zapier",
+      "reason": "Zapier's official documentation says the standalone Agents product is migrating to AI by Zapier inside the Zap editor. Reassess product naming, availability and current limits before adding it as a separate current product.",
+      "evidence": [
+        "https://help.zapier.com/hc/en-us/articles/47402591569805-Migrating-from-Agents-to-AI-by-Zapier"
+      ]
+    }
+  ]
+}
