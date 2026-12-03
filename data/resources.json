@@ -24833,5 +24833,207 @@
       "https://docs.nvidia.com/nemo-framework/user-guide/24.07/getting-started.html"
     ],
     "verificationNotes": "The official NVIDIA NeMo Framework guide search result describes multimodal and speech AI support, but the located page is versioned 24.07. Current latest documentation endpoint needs direct confirmation before marking Verified."
+  },
+  {
+    "id": "industry-036",
+    "name": "Siemens Industrial Edge",
+    "department": "industry",
+    "subcategory": "Industrial edge computing and OT/IT integration",
+    "type": "Industrial edge platform",
+    "url": "https://www.siemens.com/en-gb/products/industrial-edge/",
+    "docs": "https://www.siemens.com/en-gb/products/industrial-edge/",
+    "description": "Siemens platform combining edge devices, OT/IT connectivity, industrial applications and centralized management to process and manage factory data close to production assets.",
+    "uses": "Deploy edge applications, collect and process shop-floor data, manage software across factories, and support analytics and low-latency industrial workloads.",
+    "audience": "Manufacturers, OT architects, automation engineers, plant IT teams and system integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-03",
+    "tags": [
+      "industrial edge",
+      "OT IT convergence",
+      "manufacturing",
+      "edge analytics"
+    ],
+    "industry": "Manufacturing and industrial operations",
+    "organizationType": "Industrial automation and software vendor",
+    "access": "Commercial platform; public product overview and partner ecosystem information available",
+    "pricing": "No public list price confirmed; licensing and hardware costs require vendor quotation",
+    "evidence": [
+      "https://www.siemens.com/en-gb/products/industrial-edge/",
+      "https://press.siemens.com/global/en/pressrelease/siemens-xcelerator-siemens-accelerates-it-and-ot-integration-microsoft-edge-cloud-ai"
+    ],
+    "verificationNotes": "Official Siemens product page describes edge hardware, software, connectivity, applications and central management. Siemens' 20 March 2025 announcement documents integration with Azure IoT Operations; verify deployment compatibility and commercial terms with Siemens."
+  },
+  {
+    "id": "industry-037",
+    "name": "Siemens Xcelerator",
+    "department": "industry",
+    "subcategory": "Industrial digital ecosystem and technology marketplace",
+    "type": "Industrial technology marketplace and partner ecosystem",
+    "url": "https://www.siemens.com/en-us/company/digital-transformation/",
+    "docs": "https://www.siemens.com/en-us/company/digital-transformation/",
+    "description": "Open digital business platform and curated marketplace bringing together Siemens and partner software, IoT-enabled hardware and digital services for industry, buildings, electrification, grids and transportation.",
+    "uses": "Discover industrial solutions, partner integrations and digital transformation products; evaluate tools for predictive maintenance, energy optimization and digital operations.",
+    "audience": "SMEs, industrial enterprises, engineering teams, technology buyers, integrators and developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-03",
+    "tags": [
+      "industrial marketplace",
+      "digital transformation",
+      "partner ecosystem",
+      "Industry 4.0"
+    ],
+    "industry": "Manufacturing, buildings, energy, grids and mobility",
+    "organizationType": "Industrial technology platform operator",
+    "access": "Public marketplace information; product trials and purchases depend on individual listing",
+    "pricing": "Varies by listed product and partner; no single platform-wide price",
+    "evidence": [
+      "https://www.siemens.com/en-us/company/digital-transformation/"
+    ],
+    "verificationNotes": "Official Siemens page describes Xcelerator as an open digital business platform and marketplace; counts and seller listings can change."
+  },
+  {
+    "id": "industry-038",
+    "name": "Siemens Opcenter / SIMATIC IT MES",
+    "department": "industry",
+    "subcategory": "Manufacturing execution systems and manufacturing operations management",
+    "type": "Manufacturing execution software portfolio",
+    "url": "https://www.siemens.com/en-us/technology/simatic-it/",
+    "docs": "https://www.siemens.com/en-us/technology/simatic-it/",
+    "description": "Manufacturing execution system portfolio for discrete, process and pharmaceutical manufacturing, connecting shop-floor execution with ERP, PLM and other enterprise systems.",
+    "uses": "Execute and monitor production, manage quality and operations, improve production visibility and coordinate manufacturing workflows.",
+    "audience": "Manufacturing operations leaders, plant managers, production engineers, quality teams and MES architects",
+    "status": "Verified",
+    "lastChecked": "2026-12-03",
+    "tags": [
+      "MES",
+      "MOM",
+      "manufacturing",
+      "ERP integration",
+      "quality"
+    ],
+    "industry": "Discrete, process and pharmaceutical manufacturing",
+    "organizationType": "Industrial software vendor",
+    "access": "Commercial enterprise software; product information publicly available",
+    "pricing": "Quote-based; no public price confirmed",
+    "evidence": [
+      "https://www.siemens.com/en-us/technology/simatic-it/"
+    ],
+    "verificationNotes": "Official Siemens page identifies SIMATIC IT as part of Opcenter and describes MES functions and ERP/PLM/shop-floor integration. Confirm current product naming and modules with vendor."
+  },
+  {
+    "id": "industry-039",
+    "name": "Siemens Digital Enterprise",
+    "department": "industry",
+    "subcategory": "Digital manufacturing and product lifecycle integration",
+    "type": "Industrial digital transformation portfolio",
+    "url": "https://www.siemens.com/en-us/company/insights/digital-enterprise/",
+    "docs": "https://www.siemens.com/en-us/company/insights/digital-enterprise/",
+    "description": "Siemens portfolio approach integrating product lifecycle, production, supply chain, industrial software, automation, digital twins and data/AI across the enterprise.",
+    "uses": "Connect product design, simulation, manufacturing execution and supply-chain operations; build digital twin workflows and improve production decision-making.",
+    "audience": "Large manufacturers, industrial CIOs, engineering leaders, operations executives and digital transformation teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-03",
+    "tags": [
+      "digital enterprise",
+      "digital twin",
+      "PLM",
+      "manufacturing",
+      "supply chain"
+    ],
+    "industry": "Manufacturing and industrial enterprise",
+    "organizationType": "Industrial technology vendor",
+    "access": "Public portfolio information; underlying products are commercial",
+    "pricing": "Individual product and service pricing varies; quotation required",
+    "evidence": [
+      "https://www.siemens.com/en-us/company/insights/digital-enterprise/"
+    ],
+    "verificationNotes": "Official Siemens page describes lifecycle and supply-chain digitalization, digital twins and industrial automation; portfolio overview is not an independent customer outcome study."
+  },
+  {
+    "id": "hydropower-023",
+    "name": "Hydropower RAPID Toolkit",
+    "department": "hydropower",
+    "subcategory": "Hydropower project permitting and regulatory information",
+    "type": "Permitting information and decision-support toolkit",
+    "url": "https://www.energy.gov/cmei/water/hydropower-rapid-toolkit",
+    "docs": "https://www.energy.gov/cmei/water/hydropower-rapid-toolkit",
+    "description": "DOE Hydropower Regulatory and Permitting Information Desktop toolkit centralizing links to permitting processes, applications, manuals, federal and state approvals and best-practice guidance.",
+    "uses": "Map permit requirements and regulatory pathways for conventional, run-of-river, in-conduit and pumped-storage hydropower projects.",
+    "audience": "Hydropower developers, permitting agencies, manufacturers, consultants and project stakeholders",
+    "status": "Verified",
+    "lastChecked": "2026-12-03",
+    "tags": [
+      "RAPID toolkit",
+      "hydropower permitting",
+      "regulatory workflow",
+      "pumped storage"
+    ],
+    "industry": "Hydropower project development",
+    "organizationType": "Government-backed research and permitting information service",
+    "access": "Public online toolkit and reference information",
+    "pricing": "No access fee stated by DOE",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/hydropower-rapid-toolkit",
+      "https://www.energy.gov/cmei/water/water-power-tools-and-datasets"
+    ],
+    "verificationNotes": "Official DOE page explains toolkit contents, intended users and project types. It is a navigation and information resource, not a substitute for legal/regulatory advice or agency approval."
+  },
+  {
+    "id": "hydropower-024",
+    "name": "Hydropower Data Access and Analytics",
+    "department": "hydropower",
+    "subcategory": "Hydropower fleet, river-basin and water-energy data",
+    "type": "Government research data programme",
+    "url": "https://www.energy.gov/cmei/water/hydropower-data-access-and-analytics",
+    "docs": "https://www.energy.gov/cmei/water/hydropower-data-access-and-analytics",
+    "description": "DOE programme addressing access to integrated water and hydropower data and analytical capabilities for river-basin planning, fleet performance, costs, environmental factors and grid reliability.",
+    "uses": "Identify datasets and analytical approaches for hydropower fleet assessment, river-basin planning, water quality, ecology, flood control and grid resilience.",
+    "audience": "Hydropower researchers, utilities, basin planners, regulators, developers and energy-system analysts",
+    "status": "Verified",
+    "lastChecked": "2026-12-03",
+    "tags": [
+      "hydropower data",
+      "river basin",
+      "water-energy nexus",
+      "grid resilience"
+    ],
+    "industry": "Hydropower, water resources and electricity systems",
+    "organizationType": "Government research programme",
+    "access": "Public programme information and linked research outputs",
+    "pricing": "No programme access fee stated; underlying data terms vary",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/hydropower-data-access-and-analytics",
+      "https://www.energy.gov/cmei/water/water-power-tools-and-datasets"
+    ],
+    "verificationNotes": "Official DOE programme page describes data-access gaps, objectives and the need for integrated water-data standards and analytics."
+  },
+  {
+    "id": "electrical-014",
+    "name": "NREL Regional Energy Deployment System (ReEDS)",
+    "department": "electrical",
+    "subcategory": "Power-system capacity expansion and transmission planning",
+    "type": "Open-source power-sector planning model",
+    "url": "https://www.nlr.gov/analysis/reeds",
+    "docs": "https://www.nlr.gov/analysis/reeds",
+    "description": "National Laboratory of the Rockies capacity-planning model simulating possible evolution of bulk electricity generation and transmission systems over long-term planning horizons.",
+    "uses": "Analyze generation and transmission expansion scenarios, technology deployment, grid planning, energy integration and policy questions.",
+    "audience": "Power-system planners, utilities, regulators, researchers, energy economists and model developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-03",
+    "tags": [
+      "ReEDS",
+      "power systems",
+      "capacity expansion",
+      "transmission planning",
+      "open source"
+    ],
+    "industry": "Electricity generation and transmission",
+    "organizationType": "National laboratory research model",
+    "access": "Open-source model with user guide, GitHub repository and scenario data links",
+    "pricing": "No model licence fee stated; computing and data infrastructure costs may apply",
+    "evidence": [
+      "https://www.nlr.gov/analysis/reeds"
+    ],
+    "verificationNotes": "Official NLR page states ReEDS is its flagship capacity-planning model, now open source, and links GitHub, user guide, training and scenario viewer. Confirm model version and assumptions before analytical use."
   }
 ]
