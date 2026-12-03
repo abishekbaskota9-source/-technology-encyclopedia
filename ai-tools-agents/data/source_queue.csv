@@ -1,0 +1,7 @@
+source_id,source_name,source_status,source_record_ref,official_url,documentation_url,reason_for_inclusion,review_status,review_notes,last_checked
+candidate-001,n8n,candidate_unverified,,,,Named in approved scope; validate official product, docs, pricing, API and Nepal access,pending,,
+candidate-002,CrewAI,candidate_unverified,,,,Named in approved scope; validate official product, docs, pricing, API and Nepal access,pending,,
+candidate-003,OpenAI Agents SDK,candidate_unverified,,,,Named in approved scope; validate official product, docs, pricing, API and Nepal access,pending,,
+candidate-004,Dify,candidate_unverified,,,,Named in approved scope; validate official product, docs, pricing, API and Nepal access,pending,,
+candidate-005,LangGraph,candidate_unverified,,,,Named in approved scope; validate official product, docs, pricing, API and Nepal access,pending,,
+candidate-006,Relevance AI,candidate_unverified,,,,Named in approved scope; validate official product, docs, pricing, API and Nepal access,pending,,
