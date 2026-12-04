@@ -251,17 +251,20 @@
     "lastChecked": "2026-12-02",
     "tags": [
       "PLC",
-      "SCADA"
+      "SCADA",
+      "industry",
+      "official source"
     ],
     "reviewBatch": "industry-corporate-pending-100-2026-12-02",
     "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
+    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor. Merged duplicate canonical-URL record industry-source-003 during audit on 2026-12-04; source metadata and evidence retained.",
     "industry": "Industry & Corporate Technology",
     "organizationType": "Industrial technology vendor or service provider",
     "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
     "pricing": "Pricing was not independently confirmed in this review; consult the vendor's current pricing page or request a quote. Do not assume free access.",
     "evidence": [
-      "https://www.rockwellautomation.com/"
+      "https://www.rockwellautomation.com/",
+      "https://rockwellautomation.com/"
     ],
     "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review."
   },
@@ -342,8 +345,14 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "renewables",
-      "grid"
-    ]
+      "grid",
+      "hydropower",
+      "official source"
+    ],
+    "evidence": [
+      "https://nrel.gov/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record hydropower-source-017 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "electrical-004",
@@ -488,8 +497,14 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "codes",
-      "pressure vessels"
-    ]
+      "pressure vessels",
+      "mechanical",
+      "official source"
+    ],
+    "evidence": [
+      "https://asme.org/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record mechanical-source-013 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "mechanical-002",
@@ -558,8 +573,14 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "PCB",
-      "EDA"
-    ]
+      "EDA",
+      "electronics",
+      "official source"
+    ],
+    "evidence": [
+      "https://kicad.org/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record electronics-source-012 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "electronics-002",
@@ -576,8 +597,14 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "microcontroller",
-      "IoT"
-    ]
+      "IoT",
+      "electronics",
+      "official source"
+    ],
+    "evidence": [
+      "https://arduino.cc/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record electronics-source-011 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "robotics-001",
@@ -595,8 +622,13 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "ROS 2",
-      "robotics"
-    ]
+      "robotics",
+      "official source"
+    ],
+    "evidence": [
+      "https://ros.org/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record robotics-source-007 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "robotics-002",
@@ -612,8 +644,14 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "cobots",
-      "robot arms"
-    ]
+      "robot arms",
+      "robotics",
+      "official source"
+    ],
+    "evidence": [
+      "https://universal-robots.com/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record robotics-source-003 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "software-001",
@@ -648,8 +686,14 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "programming",
-      "automation"
-    ]
+      "automation",
+      "software",
+      "official source"
+    ],
+    "evidence": [
+      "https://python.org/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record software-source-005 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "software-003",
@@ -718,8 +762,14 @@
     "lastChecked": "2026-11-30",
     "tags": [
       "cybersecurity",
-      "risk"
-    ]
+      "risk",
+      "cloud",
+      "official source"
+    ],
+    "evidence": [
+      "https://nist.gov/cyberframework/"
+    ],
+    "verificationNotes": " Merged duplicate canonical-URL record cloud-source-019 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "cloud-004",
@@ -1124,34 +1174,6 @@
     "pricing": "Pricing was not independently confirmed in this review; consult the vendor's current pricing page or request a quote. Do not assume free access.",
     "evidence": [
       "https://se.com/"
-    ],
-    "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review."
-  },
-  {
-    "id": "industry-source-003",
-    "name": "Rockwell Automation",
-    "department": "industry",
-    "subcategory": "Industry & Corporate Technology",
-    "type": "Official website",
-    "url": "https://rockwellautomation.com/",
-    "description": "Industrial automation, manufacturing systems, enterprise software and Industry 4.0.",
-    "uses": "Use the official Rockwell Automation site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Verified",
-    "lastChecked": "2026-12-02",
-    "tags": [
-      "industry",
-      "official source"
-    ],
-    "reviewBatch": "industry-corporate-pending-100-2026-12-02",
-    "reviewSelectedDate": "2026-12-02",
-    "verificationNotes": "Selected for the 100-record Industry & Corporate review batch on 2026-12-02; primary-source evidence or product-specific documentation was not sufficiently confirmed in this pass. Do not treat as verified. Official primary website or product page reviewed on 2026-12-02. This confirms the organization/product page and broad technology category; product-specific scope and commercial terms should be checked with the vendor.",
-    "industry": "Industry & Corporate Technology",
-    "organizationType": "Technology vendor / organization",
-    "access": "Official public website/product information; operational use may require an account, licence, subscription or commercial agreement.",
-    "pricing": "Pricing was not independently confirmed in this review; consult the vendor's current pricing page or request a quote. Do not assume free access.",
-    "evidence": [
-      "https://rockwellautomation.com/"
     ],
     "verificationLevel": "Official organization/product page confirmed; technical documentation and commercial terms require separate product-level review."
   },
@@ -2210,23 +2232,6 @@
     ]
   },
   {
-    "id": "hydropower-source-017",
-    "name": "NREL",
-    "department": "hydropower",
-    "subcategory": "Hydropower Engineering",
-    "type": "Official website",
-    "url": "https://nrel.gov/",
-    "description": "Hydropower plants, dams, turbines, generators, water resources and operations.",
-    "uses": "Use the official NREL site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "hydropower",
-      "official source"
-    ]
-  },
-  {
     "id": "hydropower-source-018",
     "name": "Energy Institute",
     "department": "hydropower",
@@ -2456,23 +2461,6 @@
     "url": "https://misumi-ec.com/",
     "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
     "uses": "Use the official Misumi site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "mechanical",
-      "official source"
-    ]
-  },
-  {
-    "id": "mechanical-source-013",
-    "name": "ASME",
-    "department": "mechanical",
-    "subcategory": "Mechanical Engineering",
-    "type": "Official website",
-    "url": "https://asme.org/",
-    "description": "Mechanical design, CAD/CAE, simulation, manufacturing and engineering standards.",
-    "uses": "Use the official ASME site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
     "status": "Pending verification",
     "lastChecked": "Not yet verified",
@@ -3094,40 +3082,6 @@
     ]
   },
   {
-    "id": "electronics-source-011",
-    "name": "Arduino",
-    "department": "electronics",
-    "subcategory": "Electronics & Embedded Systems",
-    "type": "Official website",
-    "url": "https://arduino.cc/",
-    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
-    "uses": "Use the official Arduino site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "electronics",
-      "official source"
-    ]
-  },
-  {
-    "id": "electronics-source-012",
-    "name": "KiCad",
-    "department": "electronics",
-    "subcategory": "Electronics & Embedded Systems",
-    "type": "Official website",
-    "url": "https://kicad.org/",
-    "description": "Semiconductors, circuits, PCB design, embedded processors and electronics prototyping.",
-    "uses": "Use the official KiCad site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "electronics",
-      "official source"
-    ]
-  },
-  {
     "id": "electronics-source-013",
     "name": "Altium",
     "department": "electronics",
@@ -3298,23 +3252,6 @@
     ]
   },
   {
-    "id": "robotics-source-003",
-    "name": "Universal Robots",
-    "department": "robotics",
-    "subcategory": "Robotics & Automation",
-    "type": "Official website",
-    "url": "https://universal-robots.com/",
-    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
-    "uses": "Use the official Universal Robots site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "robotics",
-      "official source"
-    ]
-  },
-  {
     "id": "robotics-source-004",
     "name": "FANUC Robotics",
     "department": "robotics",
@@ -3366,23 +3303,6 @@
     ]
   },
   {
-    "id": "robotics-source-007",
-    "name": "ROS",
-    "department": "robotics",
-    "subcategory": "Robotics & Automation",
-    "type": "Official website",
-    "url": "https://ros.org/",
-    "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
-    "uses": "Use the official ROS site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "robotics",
-      "official source"
-    ]
-  },
-  {
     "id": "robotics-source-008",
     "name": "Open Robotics",
     "department": "robotics",
@@ -3396,8 +3316,17 @@
     "lastChecked": "Not yet verified",
     "tags": [
       "robotics",
-      "official source"
-    ]
+      "official source",
+      "Open Robotics",
+      "ROS",
+      "Gazebo",
+      "Open-RMF"
+    ],
+    "evidence": [
+      "https://www.openrobotics.org/"
+    ],
+    "docs": "https://www.openrobotics.org/",
+    "verificationNotes": " Merged duplicate canonical-URL record robotics-004 during audit on 2026-12-04; source metadata and evidence retained."
   },
   {
     "id": "robotics-source-009",
@@ -3646,23 +3575,6 @@
     "url": "https://w3.org/",
     "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
     "uses": "Use the official W3C site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "software",
-      "official source"
-    ]
-  },
-  {
-    "id": "software-source-005",
-    "name": "Python",
-    "department": "software",
-    "subcategory": "Software & Computer Science",
-    "type": "Official website",
-    "url": "https://python.org/",
-    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
-    "uses": "Use the official Python site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
     "status": "Pending verification",
     "lastChecked": "Not yet verified",
@@ -4200,23 +4112,6 @@
     "url": "https://owasp.org/",
     "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
     "uses": "Use the official OWASP site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
-    "tags": [
-      "cloud",
-      "official source"
-    ]
-  },
-  {
-    "id": "cloud-source-019",
-    "name": "NIST Cybersecurity Framework",
-    "department": "cloud",
-    "subcategory": "Cloud, Networking & Cybersecurity",
-    "type": "Official website",
-    "url": "https://nist.gov/cyberframework/",
-    "description": "Cloud infrastructure, networking, cybersecurity, edge services and security standards.",
-    "uses": "Use the official NIST Cybersecurity Framework site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
     "status": "Pending verification",
     "lastChecked": "Not yet verified",
@@ -22971,31 +22866,6 @@
       "https://www.usgs.gov/office-of-science-quality-and-integrity/acceptable-digital-repositories-usgs-scientific-data"
     ],
     "verificationNotes": "USGS official repository list identifies CESMD and its institutional owners; direct service page requires a separate check."
-  },
-  {
-    "id": "robotics-004",
-    "name": "Open Robotics",
-    "department": "robotics",
-    "subcategory": "Open-source robotics middleware and simulation ecosystem",
-    "type": "Robotics platform organization",
-    "url": "https://www.openrobotics.org/",
-    "docs": "https://www.openrobotics.org/",
-    "description": "Open Robotics develops and supports open platforms and infrastructure for robotics, including ROS, ros-controls, Gazebo and Open-RMF.",
-    "uses": "Build robot applications, integrate sensors and controllers, simulate robotic systems, and coordinate heterogeneous robot fleets.",
-    "audience": "Robotics engineers, researchers, educators and developers",
-    "status": "Verified",
-    "lastChecked": "2026-12-01",
-    "tags": [
-      "Open Robotics",
-      "ROS",
-      "Gazebo",
-      "Open-RMF",
-      "robotics"
-    ],
-    "evidence": [
-      "https://www.openrobotics.org/"
-    ],
-    "verificationNotes": "Official Open Robotics site reviewed; it describes its ROS, ros-controls, Gazebo and Open-RMF platforms."
   },
   {
     "name": "ROS Index",
