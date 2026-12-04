@@ -25035,5 +25035,160 @@
       "https://www.nlr.gov/analysis/reeds"
     ],
     "verificationNotes": "Official NLR page states ReEDS is its flagship capacity-planning model, now open source, and links GitHub, user guide, training and scenario viewer. Confirm model version and assumptions before analytical use."
+  },
+  {
+    "id": "ai-323",
+    "name": "MLflow AI Engineering Platform for Agents and LLMs",
+    "department": "ai",
+    "subcategory": "LLMOps, agent observability and evaluation",
+    "type": "Open-source developer platform",
+    "url": "https://mlflow.org/docs/latest/llms/index.html",
+    "docs": "https://mlflow.org/docs/latest/genai/eval-monitor/",
+    "description": "Open-source AI engineering platform for tracing, debugging, evaluating, monitoring and optimizing LLM applications and AI agents, with prompt management and model-access controls.",
+    "uses": "Instrument agent traces; manage evaluation datasets; run LLM-judge and custom scorers; monitor quality and costs; manage prompt versions and model routing.",
+    "audience": "AI/ML engineers, LLM application developers, MLOps and enterprise AI teams.",
+    "status": "Verified",
+    "lastChecked": "2026-12-04",
+    "tags": [
+      "LLMOps",
+      "AI agents",
+      "LLM evaluation",
+      "observability",
+      "MLOps",
+      "open source"
+    ],
+    "industry": "AI software and enterprise software",
+    "organizationType": "Open-source software project / Linux Foundation ecosystem",
+    "access": "Open-source self-hosted deployment; managed hosting may have separate terms.",
+    "pricing": "Core project is open source; managed hosting and compute may be paid.",
+    "pricingUrl": "https://mlflow.org/",
+    "evidence": [
+      "https://mlflow.org/docs/latest/llms/index.html",
+      "https://mlflow.org/docs/latest/genai/eval-monitor/",
+      "https://mlflow.org/docs/latest/genai/eval-monitor/quickstart/"
+    ],
+    "verificationNotes": "Official MLflow docs reviewed 2026-12-04; documents tracing, evaluation datasets, human feedback, LLM judges, production monitoring and prompt management."
+  },
+  {
+    "id": "industry-734",
+    "name": "ISO/TS 25271:2026 Industrial Digital Twin Interface Architecture",
+    "department": "industry",
+    "subcategory": "Industry 4.0/5.0 and digital twin interoperability",
+    "type": "International technical specification",
+    "url": "https://www.iso.org/standard/89689.html",
+    "docs": "https://www.iso.org/standard/89689.html",
+    "description": "Published ISO technical specification defining an interface architecture for industrial digital twin systems: digital twin, physical twin and their connecting interface.",
+    "uses": "Reference architecture for interoperable industrial digital twin systems and interface design.",
+    "audience": "Industrial automation architects, manufacturing IT/OT teams, system integrators and standards specialists.",
+    "status": "Verified",
+    "lastChecked": "2026-12-04",
+    "tags": [
+      "digital twin",
+      "Industry 4.0",
+      "interoperability",
+      "ISO"
+    ],
+    "industry": "Manufacturing and industrial automation",
+    "organizationType": "International standards body",
+    "access": "Abstract and metadata public; full standard sold through ISO catalogue.",
+    "pricing": "ISO catalogue lists CHF 159 at time of review; verify current checkout price.",
+    "pricingUrl": "https://www.iso.org/standard/89689.html",
+    "evidence": [
+      "https://www.iso.org/standard/89689.html"
+    ],
+    "verificationNotes": "ISO catalogue reviewed 2026-12-04. Identifies ISO/TS 25271:2026, Edition 1, published August 2026, scope and committee ISO/TC 184/SC 4. Full text is paywalled."
+  },
+  {
+    "id": "electrical-833",
+    "name": "pandapower",
+    "department": "electrical",
+    "subcategory": "Power-system modelling and analysis",
+    "type": "Open-source engineering software",
+    "url": "https://www.pandapower.org/",
+    "docs": "https://pandapower.readthedocs.io/en/stable/",
+    "description": "Python-based open-source tool for automated electrical power-system modelling, analysis and optimization using validated equivalent circuit models.",
+    "uses": "Build network models; perform power flow, optimal power flow, state estimation, short-circuit analysis, topology searches and time-series simulation.",
+    "audience": "Power-system engineers, utility planners, researchers and grid consultants.",
+    "status": "Verified",
+    "lastChecked": "2026-12-04",
+    "tags": [
+      "power systems",
+      "load flow",
+      "short circuit",
+      "optimal power flow",
+      "Python",
+      "open source"
+    ],
+    "industry": "Electric utilities and power engineering",
+    "organizationType": "Open-source engineering software project",
+    "access": "Free to install and use under BSD licence; public documentation available.",
+    "pricing": "Core software free and open source; support or third-party services may be separately priced.",
+    "pricingUrl": "https://www.pandapower.org/",
+    "evidence": [
+      "https://www.pandapower.org/",
+      "https://pandapower.readthedocs.io/en/stable/"
+    ],
+    "verificationNotes": "Official project site and stable documentation reviewed 2026-12-04; documents pip installation and supported analyses, network elements, controllers, time-series and state estimation."
+  },
+  {
+    "id": "electrical-834",
+    "name": "Electrisim Power System Analysis",
+    "department": "electrical",
+    "subcategory": "Power system studies and simulation",
+    "type": "Engineering software platform",
+    "url": "https://electrisim.com/documentation",
+    "docs": "https://electrisim.com/documentation",
+    "description": "Browser-based power-system analysis application with local and cloud workflows for single-line network modelling and electrical studies.",
+    "uses": "Create single-line diagrams and run load-flow, short-circuit, arc-flash, harmonics, optimal power flow and dynamic studies; import pandapower and OpenDSS models.",
+    "audience": "Electrical design engineers, power-system consultants and educators.",
+    "status": "Verified",
+    "lastChecked": "2026-12-04",
+    "tags": [
+      "power system analysis",
+      "load flow",
+      "arc flash",
+      "short circuit",
+      "OpenDSS",
+      "pandapower"
+    ],
+    "industry": "Electrical consulting and engineering software",
+    "organizationType": "Engineering software vendor / developer platform",
+    "access": "Documentation describes local use as free and cloud-hosted use as fee-based.",
+    "pricing": "Local execution described as free; cloud usage fee applies, exact current rates not confirmed.",
+    "pricingUrl": "https://electrisim.com/documentation",
+    "evidence": [
+      "https://electrisim.com/documentation"
+    ],
+    "verificationNotes": "Official documentation reviewed 2026-12-04; page states last updated November 2026 for Electrisim 1.24 and lists supported studies, import formats and local/cloud distinction."
+  },
+  {
+    "id": "hydropower-813",
+    "name": "NLR Water Research Data and Tools",
+    "department": "hydropower",
+    "subcategory": "Hydropower resource assessment and cybersecurity",
+    "type": "National laboratory data and tools portal",
+    "url": "https://www.nlr.gov/water/data-tools",
+    "docs": "https://www.nlr.gov/water/data-tools",
+    "description": "National laboratory portal for water-related research datasets and analytical tools supporting hydropower, marine energy and integrated water systems.",
+    "uses": "Access closed-loop pumped-storage hydropower supply curves, hydropower cybersecurity situational-awareness tools and cybersecurity value-at-risk methods.",
+    "audience": "Hydropower developers, plant operators, grid cybersecurity teams and energy researchers.",
+    "status": "Verified",
+    "lastChecked": "2026-12-04",
+    "tags": [
+      "hydropower",
+      "pumped storage",
+      "cybersecurity",
+      "resource assessment",
+      "research data"
+    ],
+    "industry": "Hydropower, energy utilities and critical infrastructure cybersecurity",
+    "organizationType": "National laboratory research and data platform",
+    "access": "Public research portal and linked tools/data; individual resource conditions may vary.",
+    "pricing": "No general portal price stated; check individual tool or dataset terms.",
+    "pricingUrl": "https://www.nlr.gov/water/data-tools",
+    "evidence": [
+      "https://www.nlr.gov/water/data-tools"
+    ],
+    "verificationNotes": "Official NLR page reviewed 2026-12-04; identifies pumped-storage supply curves, cybersecurity situational-awareness tool and cybersecurity value-at-risk framework."
   }
 ]
