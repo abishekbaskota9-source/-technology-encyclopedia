@@ -1,30 +1,30 @@
 # Technology Encyclopedia — Research & Database Progress (2026-12-04)
 
-## Audited repository state
+## Audited repository status after duplicate cleanup
 
-- Total records: **1316**
-- Verified records: **224**
-- Pending / not Verified: **1092**
-- New records added in this run: **5**
+- Total records: **1306**
+- Verified records: **222**
+- Pending / not Verified: **1084**
+- New researched records added in this run: **5**
 - Newly Verified in this run: **5**
-- Existing records updated in this run: **0**
-- Primary source pages checked for this batch: **8**
-- Duplicate IDs: **0**
-- Duplicate canonical URLs: **10**
+- Existing records updated with technical research: **0**
+- Duplicate canonical-URL records merged and removed: **10**
+- Duplicate IDs after cleanup: **0**
+- Duplicate canonical URLs after cleanup: **0**
 - Records missing one or more core fields: **0**
-- Remaining to 10,000: **8684**
+- Remaining to 10,000: **8694**
+
+The 10 merged duplicate entries were pre-existing canonical URL duplicates discovered during the post-update audit. Their tags, evidence URLs and available metadata were merged into the retained records before removing duplicate rows. No duplicate records were added in this run.
 
 ## Work completed
 
 ### Artificial Intelligence
 - Added `ai-323`: MLflow AI Engineering Platform for Agents and LLMs.
 - Reviewed official documentation for tracing, GenAI evaluation, dataset management, human feedback, LLM-as-a-judge, production monitoring and prompt management.
-- Evidence and technical documentation saved in the resource record.
 
 ### Industry & Corporate Technology
 - Added `industry-734`: ISO/TS 25271:2026, Industrial Digital Twin Interface Architecture.
-- Confirmed publication metadata, scope, committee and catalogue price from ISO's official standard page.
-- Full standard text is paywalled; the record explicitly distinguishes public metadata from the paid standard.
+- Confirmed publication metadata, scope, committee and catalogue price from ISO's official standard page. Full standard text is paywalled.
 
 ### Electrical Engineering
 - Added `electrical-833`: pandapower, an open-source Python power-system analysis tool.
@@ -35,15 +35,15 @@
 - Added `hydropower-813`: NLR Water Research Data and Tools.
 - Official national-laboratory page documents pumped-storage supply curves, hydropower cybersecurity situational awareness and cybersecurity value-at-risk resources.
 
-## New records
+## New records added
 
-- `ai-323` — MLflow AI Engineering Platform for Agents and LLMs — https://mlflow.org/docs/latest/llms/index.html
-- `industry-734` — ISO/TS 25271:2026 Industrial Digital Twin Interface Architecture — https://www.iso.org/standard/89689.html
-- `electrical-833` — pandapower — https://www.pandapower.org/
-- `electrical-834` — Electrisim Power System Analysis — https://electrisim.com/documentation
-- `hydropower-813` — NLR Water Research Data and Tools — https://www.nlr.gov/water/data-tools
+- `ai-323` — MLflow AI Engineering Platform for Agents and LLMs
+- `industry-734` — ISO/TS 25271:2026 Industrial Digital Twin Interface Architecture
+- `electrical-833` — pandapower
+- `electrical-834` — Electrisim Power System Analysis
+- `hydropower-813` — NLR Water Research Data and Tools
 
-## Source pages checked
+## Official source pages checked
 
 1. https://mlflow.org/docs/latest/llms/index.html
 2. https://mlflow.org/docs/latest/genai/eval-monitor/
@@ -58,20 +58,20 @@
 
 - ai: 151
 - civil: 135
-- cloud: 120
+- cloud: 119
 - electrical: 122
-- electronics: 109
-- hydropower: 150
-- industry: 161
-- mechanical: 115
-- robotics: 122
-- software: 131
+- electronics: 107
+- hydropower: 149
+- industry: 160
+- mechanical: 114
+- robotics: 119
+- software: 130
 
 ## Unresolved items and caveats
 
-- Pricing is not uniformly public. The records distinguish open-source licensing, paid standard access, and cloud/managed-service fees where official pages state them.
-- The ISO full-text standard was not available as open text; only official catalogue metadata and abstract were checked.
-- Electrisim's exact cloud tariff was not established from its documentation page.
+- Pricing is not uniformly public. Records distinguish open-source licensing, paid standard access, and cloud/managed-service fees where official pages state them.
+- ISO full-text standard was not available as open text; only official catalogue metadata and abstract were checked.
+- Electrisim exact cloud tariff was not established from its documentation page.
 - NLR linked tools may carry individual access or data-use conditions.
 - This run adds five researched records; it does not complete the 10,000-record target or imply all older Pending records have been audited.
 
