@@ -3,8 +3,8 @@
 ## Audited repository status after duplicate cleanup
 
 - Total records: **1306**
-- Verified records: **222**
-- Pending / not Verified: **1084**
+- Verified records: **223**
+- Pending / not Verified: **1083**
 - New researched records added in this run: **5**
 - Newly Verified in this run: **5**
 - Existing records updated with technical research: **0**
@@ -14,7 +14,7 @@
 - Records missing one or more core fields: **0**
 - Remaining to 10,000: **8694**
 
-The 10 merged duplicate entries were pre-existing canonical URL duplicates discovered during the post-update audit. Their tags, evidence URLs and available metadata were merged into the retained records before removing duplicate rows. No duplicate records were added in this run.
+The 10 merged duplicate entries were pre-existing canonical URL duplicates discovered during the post-update audit. Their tags, evidence URLs and available metadata were merged into the retained records before removing duplicate rows. The Verified status and review date of the Open Robotics entry were also preserved from the merged duplicate. No duplicate records were added in this run.
 
 ## Work completed
 
