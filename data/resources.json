@@ -3312,8 +3312,8 @@
     "description": "Industrial robots, autonomous systems, robot software, simulation and research.",
     "uses": "Use the official Open Robotics site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-01",
     "tags": [
       "robotics",
       "official source",
@@ -3326,7 +3326,7 @@
       "https://www.openrobotics.org/"
     ],
     "docs": "https://www.openrobotics.org/",
-    "verificationNotes": " Merged duplicate canonical-URL record robotics-004 during audit on 2026-12-04; source metadata and evidence retained."
+    "verificationNotes": " Merged duplicate canonical-URL record robotics-004 during audit on 2026-12-04; source metadata and evidence retained. Verification status and 2026-12-01 review date preserved from merged duplicate canonical-URL record robotics-004 during 2026-12-04 deduplication."
   },
   {
     "id": "robotics-source-009",
