@@ -1799,12 +1799,18 @@
     "description": "Electrical power engineering, grid systems, protection, equipment and standards.",
     "uses": "Use the official OpenDSS site to access products, technical resources, tools, standards or learning materials.",
     "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
     "tags": [
       "electrical",
       "official source"
-    ]
+    ],
+    "docs": "https://opendss.epri.com/",
+    "evidence": [
+      "https://opendss.epri.com/",
+      "https://opendss.epri.com/OpenDSSRepository.html"
+    ],
+    "verificationNotes": " EPRI official introduction and repository reviewed 2026-12-05; confirms distribution simulation and DER integration."
   },
   {
     "id": "electrical-source-012",
@@ -9564,12 +9570,17 @@
     "description": "Electrical equipment, power system planning, protection and grid technologies.",
     "uses": "Official GridLAB-D Simulation Software technical, product, research or documentation resource.",
     "audience": "Students, engineers, researchers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
     "tags": [
       "electrical",
       "technical resource"
-    ]
+    ],
+    "docs": "https://www.pnnl.gov/available-technologies/gridlab-dtm",
+    "evidence": [
+      "https://www.pnnl.gov/available-technologies/gridlab-dtm"
+    ],
+    "verificationNotes": " PNNL official technology profile reviewed 2026-12-05; confirms distribution-grid simulation scope."
   },
   {
     "id": "electrical-web-122",
@@ -23202,7 +23213,7 @@
     "uses": "Instrument distributed applications, collect telemetry and build interoperable observability pipelines across services and platforms.",
     "audience": "SREs, platform engineers, cloud architects, developers and DevOps teams",
     "status": "Verified",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-05",
     "tags": [
       "OpenTelemetry",
       "observability",
@@ -23212,9 +23223,10 @@
     ],
     "evidence": [
       "https://opentelemetry.io/",
-      "https://github.com/open-telemetry"
+      "https://github.com/open-telemetry",
+      "https://opentelemetry.io/docs/"
     ],
-    "verificationNotes": "Official project site and verified GitHub organization reviewed; project scope and telemetry signals confirmed.",
+    "verificationNotes": "Official project site and verified GitHub organization reviewed; project scope and telemetry signals confirmed. Official docs reviewed 2026-12-05; confirms vendor-neutral collection/export of traces, metrics and logs.",
     "id": "cloud-012"
   },
   {
@@ -25060,5 +25072,247 @@
       "https://www.nlr.gov/water/data-tools"
     ],
     "verificationNotes": "Official NLR page reviewed 2026-12-04; identifies pumped-storage supply curves, cybersecurity situational-awareness tool and cybersecurity value-at-risk framework."
+  },
+  {
+    "id": "electrical-835",
+    "name": "PyPSA",
+    "department": "electrical",
+    "subcategory": "PyPSA",
+    "type": "Official project / technical platform",
+    "url": "https://pypsa.org/",
+    "docs": "https://docs.pypsa.org/latest/",
+    "description": "Open-source Python framework for optimizing and simulating electricity and coupled energy systems, including generators, hydro, renewables, storage, sector coupling and network power flow.",
+    "uses": "Capacity expansion, dispatch optimization, power flow, renewable integration and energy-system scenario analysis.",
+    "audience": "Power engineers, energy planners, researchers and utilities",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "electrical",
+      "PyPSA"
+    ],
+    "industry": "Power and renewable energy",
+    "organizationType": "Open-source research software project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Free open-source software under MIT licence; compute and consulting are separate costs.",
+    "evidence": [
+      "https://docs.pypsa.org/latest/",
+      "https://github.com/PyPSA/PyPSA"
+    ],
+    "verificationNotes": "Official documentation reviewed 2026-12-05; describes hydro, storage, unit commitment, AC/DC power flow and large-network optimization."
+  },
+  {
+    "id": "electrical-836",
+    "name": "OpenEMS",
+    "department": "electrical",
+    "subcategory": "OpenEMS",
+    "type": "Official project / technical platform",
+    "url": "https://openems.io/",
+    "docs": "https://docs.openems.io/",
+    "description": "Modular open-source energy management system for monitoring and controlling storage, renewables, EV charging, heat pumps and related assets.",
+    "uses": "Coordinate battery storage, PV, EV charging, tariffs and site energy management.",
+    "audience": "Energy integrators, storage operators, utilities and developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "electrical",
+      "OpenEMS"
+    ],
+    "industry": "Energy management and distributed energy resources",
+    "organizationType": "Open-source software project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Core software open source; hardware, deployment and support may cost.",
+    "evidence": [
+      "https://docs.openems.io/"
+    ],
+    "verificationNotes": "Official OpenEMS documentation reviewed 2026-12-05; confirms modular monitoring/control platform and supported energy assets. Track published security advisories."
+  },
+  {
+    "id": "ai-324",
+    "name": "vLLM",
+    "department": "ai",
+    "subcategory": "vLLM",
+    "type": "Official project / technical platform",
+    "url": "https://docs.vllm.ai/en/latest/",
+    "docs": "https://docs.vllm.ai/en/latest/serving/openai_compatible_server/",
+    "description": "Open-source high-throughput inference engine for large language models, exposing OpenAI-compatible and other model-serving APIs.",
+    "uses": "Self-host LLM inference; serve chat, completion, embedding and supported audio endpoints.",
+    "audience": "AI infrastructure engineers, ML platform teams and enterprises",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "ai",
+      "vLLM"
+    ],
+    "industry": "AI infrastructure",
+    "organizationType": "Open-source AI infrastructure project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Software open source; GPU compute, hosting and model licences may cost.",
+    "evidence": [
+      "https://docs.vllm.ai/en/latest/serving/openai_compatible_server/",
+      "https://docs.vllm.ai/en/latest/getting_started/quickstart/"
+    ],
+    "verificationNotes": "Official vLLM documentation reviewed 2026-12-05; confirms compatible chat/completion and additional model-serving endpoints."
+  },
+  {
+    "id": "industry-735",
+    "name": "ERPNext Manufacturing",
+    "department": "industry",
+    "subcategory": "ERPNext Manufacturing",
+    "type": "Official project / technical platform",
+    "url": "https://docs.frappe.io/erpnext/manufacturing",
+    "docs": "https://docs.frappe.io/erpnext/manufacturing",
+    "description": "Manufacturing module within ERPNext connecting production operations with inventory, purchasing, quality and accounting.",
+    "uses": "Manage bills of materials, workstations, job cards, work orders, production planning and quality inspections.",
+    "audience": "SME manufacturers, production planners and ERP implementers",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "industry",
+      "ERPNext Manufacturing"
+    ],
+    "industry": "Manufacturing and ERP",
+    "organizationType": "Open-source enterprise software project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Open-source edition available; cloud hosting, support and implementation may be paid.",
+    "evidence": [
+      "https://docs.frappe.io/erpnext/manufacturing",
+      "https://docs.frappe.io/erpnext/introduction"
+    ],
+    "verificationNotes": "Official ERPNext documentation reviewed 2026-12-05; confirms manufacturing functions and open-source positioning."
+  },
+  {
+    "id": "industry-736",
+    "name": "Eclipse Ditto",
+    "department": "industry",
+    "subcategory": "Eclipse Ditto",
+    "type": "Official project / technical platform",
+    "url": "https://eclipse.dev/ditto/",
+    "docs": "https://eclipse.dev/ditto/",
+    "description": "Open-source framework for representing connected devices as digital twins with APIs, state synchronization and access control.",
+    "uses": "Create device twins, manage desired/reported state and integrate MQTT, Kafka and HTTP systems.",
+    "audience": "IIoT developers, industrial architects and system integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "industry",
+      "Eclipse Ditto"
+    ],
+    "industry": "Industrial IoT and digital manufacturing",
+    "organizationType": "Eclipse Foundation open-source project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Open-source software; infrastructure and integration may cost.",
+    "evidence": [
+      "https://eclipse.dev/ditto/"
+    ],
+    "verificationNotes": "Official Eclipse page reviewed 2026-12-05; confirms twin APIs, state management, fine-grained access and integration protocols."
+  },
+  {
+    "id": "industry-737",
+    "name": "Eclipse Sparkplug Specification",
+    "department": "industry",
+    "subcategory": "Eclipse Sparkplug Specification",
+    "type": "Official project / technical platform",
+    "url": "https://sparkplug.eclipse.org/specification/",
+    "docs": "https://sparkplug.eclipse.org/specification/",
+    "description": "Open industrial MQTT specification defining topic namespace, payload structure and session-state management for IIoT devices, gateways and applications.",
+    "uses": "Connect sensors, PLC gateways, SCADA/HMI and MES through consistent MQTT data structures.",
+    "audience": "OT/IT architects, automation engineers and IIoT developers",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "industry",
+      "Eclipse Sparkplug Specification"
+    ],
+    "industry": "Industrial automation and IIoT",
+    "organizationType": "Eclipse Foundation specification project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Specification may be used and distributed without fee or royalty; compatible products may cost.",
+    "evidence": [
+      "https://sparkplug.eclipse.org/specification/",
+      "https://metrics.eclipse.org/projects/iot.sparkplug/"
+    ],
+    "verificationNotes": "Official Eclipse specification reviewed 2026-12-05; confirms MQTT topic, payload and session-state requirements."
+  },
+  {
+    "id": "industry-738",
+    "name": "OpenProject",
+    "department": "industry",
+    "subcategory": "OpenProject",
+    "type": "Official project / technical platform",
+    "url": "https://www.openproject.org/",
+    "docs": "https://www.openproject.org/docs/getting-started/openproject-introduction/",
+    "description": "Open-source project-management platform supporting work packages, agile boards, budgets, time tracking and project documentation.",
+    "uses": "Plan projects, track deliverables and risks, manage agile work, budgets and time.",
+    "audience": "SMEs, engineering firms, IT teams and project offices",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "industry",
+      "OpenProject"
+    ],
+    "industry": "Enterprise project management",
+    "organizationType": "Open-source enterprise software project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Community self-hosting available; hosted plans and support may be paid.",
+    "evidence": [
+      "https://www.openproject.org/docs/getting-started/openproject-introduction/",
+      "https://www.openproject.org/docs/getting-started/"
+    ],
+    "verificationNotes": "Official documentation reviewed 2026-12-05; confirms lifecycle, work packages, boards, budgets and time/cost reporting."
+  },
+  {
+    "id": "cloud-014",
+    "name": "OpenSearch",
+    "department": "cloud",
+    "subcategory": "OpenSearch",
+    "type": "Official project / technical platform",
+    "url": "https://opensearch.org/",
+    "docs": "https://docs.opensearch.org/latest/",
+    "description": "Open-source distributed search and analytics suite for full-text search, logs, traces, vector search and AI retrieval.",
+    "uses": "Enterprise search, RAG/vector retrieval, log analytics, observability and dashboards.",
+    "audience": "Developers, SRE, security operations, data and AI teams",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "cloud",
+      "OpenSearch"
+    ],
+    "industry": "Cloud infrastructure and data platforms",
+    "organizationType": "Open-source software project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Self-managed software available; infrastructure and managed services may be paid.",
+    "evidence": [
+      "https://docs.opensearch.org/latest/getting-started/",
+      "https://docs.opensearch.org/latest/vector-search/",
+      "https://docs.opensearch.org/latest/observing-your-data/"
+    ],
+    "verificationNotes": "Official docs reviewed 2026-12-05; confirms search, vector retrieval for RAG and observability."
+  },
+  {
+    "id": "industry-739",
+    "name": "Eclipse Milo",
+    "department": "industry",
+    "subcategory": "Eclipse Milo",
+    "type": "Official project / technical platform",
+    "url": "https://github.com/eclipse-milo/milo",
+    "docs": "https://github.com/eclipse-milo/milo/wiki/Home",
+    "description": "Open-source Java implementation of OPC UA (IEC 62541), providing protocol stack and client/server SDKs.",
+    "uses": "Develop OPC UA clients and servers, browse address spaces, read/write nodes and subscribe to industrial data.",
+    "audience": "Industrial software developers, automation vendors and OT/IT integrators",
+    "status": "Verified",
+    "lastChecked": "2026-12-05",
+    "tags": [
+      "industry",
+      "Eclipse Milo"
+    ],
+    "industry": "Industrial automation and machine connectivity",
+    "organizationType": "Eclipse Foundation open-source project",
+    "access": "Public official documentation; deployment and integration prerequisites apply.",
+    "pricing": "Open-source software; engineering and support may cost.",
+    "evidence": [
+      "https://github.com/eclipse-milo/milo",
+      "https://github.com/eclipse-milo/milo/wiki/Home"
+    ],
+    "verificationNotes": "Official repository and wiki reviewed 2026-12-05; confirms OPC UA 1.05 SDKs and Java 17+ requirements."
   }
 ]
