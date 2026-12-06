@@ -3729,18 +3729,33 @@
     "id": "software-source-014",
     "name": "PostgreSQL",
     "department": "software",
-    "subcategory": "Software & Computer Science",
-    "type": "Official website",
-    "url": "https://postgresql.org/",
-    "description": "Programming, software engineering, databases, web platforms and developer ecosystems.",
-    "uses": "Use the official PostgreSQL site to access products, technical resources, tools, standards or learning materials.",
-    "audience": "Students, engineers, researchers, developers and industry professionals",
-    "status": "Pending verification",
-    "lastChecked": "Not yet verified",
+    "subcategory": "Database systems; relational databases; SQL; transaction processing",
+    "type": "Open-source relational database management system",
+    "url": "https://www.postgresql.org/",
+    "description": "Open-source object-relational database system with official manuals covering SQL, database creation, querying, transactions and advanced database features.",
+    "uses": "Store and query structured application data; power transactional systems, analytics workloads and application backends.",
+    "audience": "Software developers, database administrators, data engineers, platform teams and organizations",
+    "status": "Verified",
+    "lastChecked": "2026-12-06",
     "tags": [
-      "software",
-      "official source"
-    ]
+      "PostgreSQL",
+      "SQL",
+      "database",
+      "ACID",
+      "open source",
+      "backend"
+    ],
+    "docs": "https://www.postgresql.org/docs/",
+    "industry": "Software; financial services; public sector; healthcare; enterprise IT",
+    "organizationType": "Open-source project and community-developed database",
+    "access": "Open-source software with public official documentation; commercial support and managed hosting are separate offerings.",
+    "pricing": "Core PostgreSQL software is open source; hosting, support and infrastructure can incur costs.",
+    "evidence": [
+      "https://www.postgresql.org/",
+      "https://www.postgresql.org/docs/",
+      "https://www.postgresql.org/docs/current/tutorial.html"
+    ],
+    "verificationNotes": "Promoted from a generic pending PostgreSQL listing after review of the official PostgreSQL documentation and tutorial. Canonical primary URL retained on this existing record ID; no duplicate resource record created."
   },
   {
     "id": "software-source-015",
@@ -25442,37 +25457,5 @@
     "status": "Verified",
     "lastChecked": "2026-12-06",
     "verificationNotes": "Official USACE publication catalogue lists EM 1110-2-3006, title and 22 April 2024 publication date, and notes it supersedes older editions. Catalogue listing confirms publication metadata; detailed engineering recommendations must be checked in the manual itself and validated for jurisdiction and project."
-  },
-  {
-    "id": "software-011",
-    "name": "PostgreSQL",
-    "department": "software",
-    "subcategory": "Database systems; relational databases; SQL; transaction processing",
-    "type": "Open-source relational database management system",
-    "url": "https://www.postgresql.org/",
-    "docs": "https://www.postgresql.org/docs/",
-    "description": "Open-source object-relational database system with official manuals covering SQL, database creation, querying, transactions and advanced database features.",
-    "uses": "Store and query structured application data; power transactional systems, analytics workloads and application backends.",
-    "audience": "Software developers, database administrators, data engineers, platform teams and organizations",
-    "industry": "Software; financial services; public sector; healthcare; enterprise IT",
-    "organizationType": "Open-source project and community-developed database",
-    "access": "Open-source software with public official documentation; commercial support and managed hosting are separate offerings.",
-    "pricing": "Core PostgreSQL software is open source; hosting, support and infrastructure can incur costs.",
-    "evidence": [
-      "https://www.postgresql.org/",
-      "https://www.postgresql.org/docs/",
-      "https://www.postgresql.org/docs/current/tutorial.html"
-    ],
-    "tags": [
-      "PostgreSQL",
-      "SQL",
-      "database",
-      "ACID",
-      "open source",
-      "backend"
-    ],
-    "status": "Verified",
-    "lastChecked": "2026-12-06",
-    "verificationNotes": "Official PostgreSQL documentation includes current manuals and a tutorial covering relational concepts, SQL, creating tables, queries, joins, updates and transactions. Documentation does not imply that a particular managed service is free."
   }
 ]
