@@ -1,19 +1,21 @@
 # Technology Encyclopedia — Progress Report (2026-12-06)
 
 ## Audited database status
-- Total records: **1320**
+- Total records: **1319**
 - Verified: **239**
-- Pending / not verified: **1081**
-- Remaining to 10,000: **8680**
+- Pending / not verified: **1080**
+- Remaining to 10,000: **8681**
 - Duplicate IDs: **0**
-- Duplicate canonical primary URLs (normalized host/path, query and fragment removed): **0**
+- Duplicate canonical primary URLs: **0**
 - Records missing required core fields: **0**
 
 ## Work completed in this batch
-- New records added and marked Verified: **5**
-- Existing records updated: **0**
+- New records added and marked Verified: **4**
+- Existing records promoted to Verified with new primary evidence: **1** (PostgreSQL; reused existing record ID `software-source-014`)
+- Existing records updated otherwise: **0**
 - Candidate URLs screened but not added because an equivalent canonical record already existed: **1** (Kubernetes)
-- Database commit: `3113d0b2ae5e4fd314bce6f113dd85fded033e34`
+- A transient duplicate PostgreSQL row introduced during initial ingestion was removed; its verified metadata was merged into the existing canonical record.
+- Final database commit: `8ace3ef37efa02d2747c37498ce3fcb4681c33b2`
 
 ## New records
 | ID | Resource | Division | Primary evidence |
@@ -22,7 +24,9 @@
 | industry-040 | FactoryTalk Optix | Industry & Corporate Technology | https://www.rockwellautomation.com/en-us/products/software/factorytalk/optix.html |
 | industry-041 | Schneider Electric EcoStruxure Platform | Industry & Corporate Technology | https://www.se.com/ww/en/work/campaign/innovation/platform/ |
 | hydropower-025 | USACE Engineer Manual EM 1110-2-3006 | Hydropower Engineering | https://www.publications.usace.army.mil/USACE-Publications/Engineer-Manuals/u43544q/776169766572/ |
-| software-011 | PostgreSQL | Software & Computer Science | https://www.postgresql.org/docs/ |
+
+## Existing record verified
+- PostgreSQL — existing record `software-source-014` enriched with official documentation, scope, intended audience, access/pricing caveats and evidence. Duplicate candidate row removed.
 
 ## Primary sources reviewed
 - NVIDIA NeMo and NeMo Framework official documentation: agent lifecycle tooling, generative/multimodal model development, speech AI, evaluation and guardrails.
@@ -42,7 +46,7 @@
 - industry: 167
 - mechanical: 114
 - robotics: 119
-- software: 131
+- software: 130
 
 ## Verification caveats
 - “Verified” means the cited primary source supports the recorded scope and description. It does not certify product quality, independent performance, security, legal compliance, suitability for a specific project, or every version/feature.
