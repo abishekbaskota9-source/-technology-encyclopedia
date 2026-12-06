@@ -42,9 +42,9 @@ No license has been selected yet; add one before accepting external contribution
 
 ## Verification status and directory audit
 
-The directory contains 1,198 resource records across the 10 departments as of 2026-12-01. In the 2026-12-01 review batch, 32 first-party resources were added and 5 existing records were promoted to **Verified** after their official pages or documentation were reviewed. The current totals are **37 Verified** and **1,161 Pending verification**. Resource IDs and exact primary URLs are unique. “Not yet verified” in `lastChecked` means no successful source review has been recorded; it is not a claim that a link is live. Recheck official ownership, destination availability, technical relevance, documentation quality, and pricing/access details before changing a record to a verified status.
+The audited directory contains **1320 resource records** as of 2026-12-06. Current status: **239 Verified** and **1081 Pending verification**. The database has 0 duplicate IDs, 0 duplicate canonical primary URLs and 0 records missing required core fields. See [the 2026-12-06 progress report](./PROGRESS_REPORT_2026-12-06.md) for the latest batch, evidence checked, department counts, caveats and next actions.
 
-Automated structural checks do not prove that every external website is reachable or that its content is current. Duplicate root domains can occur when a single organization has relevant resources in more than one department; exact duplicate primary URLs are not retained.
+Automated structural checks do not prove that every external website is reachable or that its content is current. Verification applies only to the scope supported by the cited primary evidence.
 
 ## AI development workbench
 
