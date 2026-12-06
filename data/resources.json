@@ -25314,5 +25314,165 @@
       "https://github.com/eclipse-milo/milo/wiki/Home"
     ],
     "verificationNotes": "Official repository and wiki reviewed 2026-12-05; confirms OPC UA 1.05 SDKs and Java 17+ requirements."
+  },
+  {
+    "id": "ai-021",
+    "name": "NVIDIA NeMo",
+    "department": "ai",
+    "subcategory": "Generative AI; LLMs; multimodal AI; speech AI; AI agents; model evaluation and guardrails",
+    "type": "AI development framework and microservices",
+    "url": "https://docs.nvidia.com/nemo/index.html",
+    "docs": "https://docs.nvidia.com/nemo-framework/index.html",
+    "description": "Modular NVIDIA software suite and APIs for developing, customizing, evaluating, deploying and optimizing generative AI models and AI-agent systems.",
+    "uses": "Train and customize LLMs and multimodal models; build speech AI; prepare data; evaluate models and agents; add guardrails; deploy inference services.",
+    "audience": "AI researchers, ML engineers, enterprise AI platform teams and developers",
+    "industry": "Artificial intelligence; software; enterprise AI infrastructure",
+    "organizationType": "Technology company; AI developer platform",
+    "access": "Public documentation; framework components include open-source offerings, while hosted and enterprise services may have separate terms.",
+    "pricing": "No single price established by the reviewed documentation; infrastructure, support and managed services may be chargeable.",
+    "evidence": [
+      "https://docs.nvidia.com/nemo/index.html",
+      "https://docs.nvidia.com/nemo-framework/index.html"
+    ],
+    "tags": [
+      "NeMo",
+      "LLM",
+      "multimodal",
+      "ASR",
+      "TTS",
+      "AI agents",
+      "evaluation",
+      "guardrails",
+      "MLOps"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-06",
+    "verificationNotes": "NVIDIA's official NeMo and NeMo Framework documentation describes agent lifecycle services, model training/customization, evaluation, guardrails, retrieval, speech, multimodal model development and deployment. This verifies documented scope, not independent performance or availability of every microservice."
+  },
+  {
+    "id": "industry-040",
+    "name": "FactoryTalk Optix",
+    "department": "industry",
+    "subcategory": "Industrial automation; HMI; IIoT; edge computing; industrial data visualization",
+    "type": "Industrial HMI and IIoT software platform",
+    "url": "https://www.rockwellautomation.com/en-us/products/software/factorytalk/optix.html",
+    "docs": "https://www.rockwellautomation.com/en-us/docs/factorytalk-optix/1-2-0/contents-ditamap/getting-started/overview.html",
+    "description": "Rockwell Automation platform for designing, testing and deploying HMI and IoT applications with collaboration, versioning, OPC UA connectivity and industrial data visualization.",
+    "uses": "Develop operator interfaces, industrial dashboards and IoT applications for panels, industrial PCs, web clients and supported Windows/Linux systems.",
+    "audience": "Industrial automation engineers, OEMs, system integrators and manufacturers",
+    "industry": "Manufacturing; industrial automation; process and discrete industries",
+    "organizationType": "Industrial automation vendor",
+    "access": "Commercial software; vendor describes pay-for-use options and deployment choices. Exact entitlement depends on product and contract.",
+    "pricing": "Public documentation reviewed does not establish a universal price; obtain a current vendor quote.",
+    "evidence": [
+      "https://www.rockwellautomation.com/en-us/products/software/factorytalk/optix.html",
+      "https://www.rockwellautomation.com/en-us/docs/factorytalk-optix/1-2-0/contents-ditamap/getting-started/overview.html"
+    ],
+    "tags": [
+      "HMI",
+      "IIoT",
+      "OPC UA",
+      "edge",
+      "industrial automation",
+      "SCADA"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-06",
+    "verificationNotes": "Rockwell's official product page and FactoryTalk Optix overview documentation describe HMI/IoT application development, client deployment, OPC UA, C# extensibility and Windows/Linux support. The cited technical overview is versioned 1.2.0; verify current version before implementation."
+  },
+  {
+    "id": "industry-041",
+    "name": "Schneider Electric EcoStruxure Platform",
+    "department": "industry",
+    "subcategory": "Industrial technology; energy management; building automation; digital operations",
+    "type": "Industrial and energy technology platform",
+    "url": "https://www.se.com/ww/en/work/campaign/innovation/platform/",
+    "docs": "https://www.se.com/uk/en/download/document/EIO0000005358/",
+    "description": "Schneider Electric's platform connecting products, controls, software and services across energy, buildings, industry, grid and IT environments.",
+    "uses": "Integrate operational and energy data; support edge control, automation, analytics, predictive insight and operational optimization.",
+    "audience": "Industrial operators, utilities, building operators, data-center teams and enterprise energy managers",
+    "industry": "Energy and utilities; manufacturing; buildings; data centers; infrastructure",
+    "organizationType": "Industrial technology and energy management vendor",
+    "access": "Commercial product and service ecosystem; access and capabilities vary by product, deployment and contract.",
+    "pricing": "No general platform price confirmed in the reviewed official source; product-level quotation required.",
+    "evidence": [
+      "https://www.se.com/ww/en/work/campaign/innovation/platform/",
+      "https://www.se.com/uk/en/download/document/EIO0000005358/"
+    ],
+    "tags": [
+      "EcoStruxure",
+      "energy management",
+      "industrial automation",
+      "AI",
+      "digital operations",
+      "OT"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-06",
+    "verificationNotes": "Schneider Electric's official platform page describes its device-to-enterprise energy and industrial stack. The cited Automation Expert guide is a product-specific official user guide; it should not be read as documentation for every EcoStruxure component."
+  },
+  {
+    "id": "hydropower-025",
+    "name": "USACE Engineer Manual EM 1110-2-3006",
+    "department": "hydropower",
+    "subcategory": "Hydroelectric power plant mechanical and electrical design",
+    "type": "Official engineering manual",
+    "url": "https://www.publications.usace.army.mil/USACE-Publications/Engineer-Manuals/u43544q/776169766572/",
+    "docs": "https://www.publications.usace.army.mil/USACE-Publications/Engineer-Manuals/u43544q/776169766572/",
+    "description": "U.S. Army Corps of Engineers engineering manual titled Mechanical and Electrical Design of Hydroelectric Power Plants, listed in the official USACE publications repository with publication date 22 April 2024.",
+    "uses": "Reference for engineering teams researching mechanical and electrical design considerations for hydroelectric power plants; consult the actual manual and applicable local codes before project use.",
+    "audience": "Hydropower engineers, electrical and mechanical designers, public works agencies and plant technical teams",
+    "industry": "Hydropower; energy and utilities; civil works",
+    "organizationType": "Government engineering authority; technical standards and guidance publisher",
+    "access": "Official USACE publication catalogue is publicly accessible; document access is subject to the publication page's availability and terms.",
+    "pricing": "No purchase price stated in the reviewed catalogue entry.",
+    "evidence": [
+      "https://www.publications.usace.army.mil/USACE-Publications/Engineer-Manuals/u43544q/776169766572/",
+      "https://www.publications.usace.army.mil/USACE-Publications/Engineer-Manuals/u43544q/6D656368616E6963616C/"
+    ],
+    "tags": [
+      "hydropower",
+      "hydroelectric",
+      "turbine",
+      "generator",
+      "mechanical design",
+      "electrical design",
+      "USACE"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-06",
+    "verificationNotes": "Official USACE publication catalogue lists EM 1110-2-3006, title and 22 April 2024 publication date, and notes it supersedes older editions. Catalogue listing confirms publication metadata; detailed engineering recommendations must be checked in the manual itself and validated for jurisdiction and project."
+  },
+  {
+    "id": "software-011",
+    "name": "PostgreSQL",
+    "department": "software",
+    "subcategory": "Database systems; relational databases; SQL; transaction processing",
+    "type": "Open-source relational database management system",
+    "url": "https://www.postgresql.org/",
+    "docs": "https://www.postgresql.org/docs/",
+    "description": "Open-source object-relational database system with official manuals covering SQL, database creation, querying, transactions and advanced database features.",
+    "uses": "Store and query structured application data; power transactional systems, analytics workloads and application backends.",
+    "audience": "Software developers, database administrators, data engineers, platform teams and organizations",
+    "industry": "Software; financial services; public sector; healthcare; enterprise IT",
+    "organizationType": "Open-source project and community-developed database",
+    "access": "Open-source software with public official documentation; commercial support and managed hosting are separate offerings.",
+    "pricing": "Core PostgreSQL software is open source; hosting, support and infrastructure can incur costs.",
+    "evidence": [
+      "https://www.postgresql.org/",
+      "https://www.postgresql.org/docs/",
+      "https://www.postgresql.org/docs/current/tutorial.html"
+    ],
+    "tags": [
+      "PostgreSQL",
+      "SQL",
+      "database",
+      "ACID",
+      "open source",
+      "backend"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-06",
+    "verificationNotes": "Official PostgreSQL documentation includes current manuals and a tutorial covering relational concepts, SQL, creating tables, queries, joins, updates and transactions. Documentation does not imply that a particular managed service is free."
   }
 ]
