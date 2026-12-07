@@ -25457,5 +25457,132 @@
     "status": "Verified",
     "lastChecked": "2026-12-06",
     "verificationNotes": "Official USACE publication catalogue lists EM 1110-2-3006, title and 22 April 2024 publication date, and notes it supersedes older editions. Catalogue listing confirms publication metadata; detailed engineering recommendations must be checked in the manual itself and validated for jurisdiction and project."
+  },
+  {
+    "id": "ai-325",
+    "name": "NIST AI Risk Management Framework: Generative AI Profile (NIST AI 600-1)",
+    "department": "ai",
+    "subcategory": "AI safety; governance; generative AI risk management; model evaluation",
+    "type": "Government technical framework",
+    "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+    "docs": "https://doi.org/10.6028/NIST.AI.600-1",
+    "description": "NIST cross-sector profile accompanying the AI Risk Management Framework, identifying generative-AI-specific risks and actions for organizations designing, developing, deploying or evaluating generative AI systems.",
+    "uses": "Structure risk identification, measurement and management across the generative-AI lifecycle; inform organizational controls, evaluation and governance.",
+    "audience": "AI developers, deployers, risk owners, auditors, policymakers and enterprise governance teams",
+    "industry": "Artificial intelligence; cross-sector enterprise risk and governance",
+    "organizationType": "Government standards and research institute",
+    "access": "Public NIST publication and downloadable report",
+    "pricing": "No charge stated for the public report",
+    "evidence": [
+      "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "https://doi.org/10.6028/NIST.AI.600-1"
+    ],
+    "tags": [
+      "NIST",
+      "AI RMF",
+      "Generative AI",
+      "AI safety",
+      "AI governance",
+      "risk management",
+      "evaluation"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-07",
+    "verificationNotes": "NIST publication record identifies AI 600-1, its authorship, scope and cross-sector role as a Generative AI profile companion to AI RMF 1.0. This is voluntary risk-management guidance, not a certification or law."
+  },
+  {
+    "id": "industry-740",
+    "name": "ISA-95 Series — Enterprise-Control System Integration",
+    "department": "industry",
+    "subcategory": "Manufacturing operations management; MES-ERP integration; Industry 4.0 architecture",
+    "type": "Industrial automation standard series",
+    "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
+    "docs": "https://www.isa.org/standards-and-publications/isa-standards/isa95",
+    "description": "ISA-95 (also known as IEC 62264) defines models, terminology and information exchanges between manufacturing control functions and enterprise business functions.",
+    "uses": "Model enterprise-to-manufacturing integration, clarify interfaces between MES/manufacturing operations and ERP/business planning, and structure information exchange across plant and enterprise systems.",
+    "audience": "Manufacturing architects, MES/ERP integrators, automation engineers, operations technology teams and enterprise IT",
+    "industry": "Manufacturing; process and discrete industries; enterprise software",
+    "organizationType": "Professional association and industrial standards developer",
+    "access": "Public scope and overview pages; normative standards are commercial publications and may have edition-specific access terms",
+    "pricing": "Standards purchase required for full normative text; no single price recorded because editions and bundles vary",
+    "evidence": [
+      "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
+      "https://www.isa.org/standards-and-publications/isa-standards/isa95"
+    ],
+    "tags": [
+      "ISA-95",
+      "IEC 62264",
+      "MES",
+      "ERP",
+      "SCADA",
+      "manufacturing",
+      "enterprise integration",
+      "Purdue model"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-07",
+    "verificationNotes": "ISA's official standards page describes ISA-95/IEC 62264, its model and information-exchange purpose, and levels from physical processes and control through manufacturing operations to enterprise planning. Full standards text is not freely available from the overview."
+  },
+  {
+    "id": "electrical-837",
+    "name": "IEC TR 61850-1-1:2026 — Power Utility Automation Overview",
+    "department": "electrical",
+    "subcategory": "Substation automation; power system communications; IEC 61850; intelligent electronic devices",
+    "type": "International electrotechnical technical report",
+    "url": "https://webstore.iec.ch/en/publication/105222",
+    "docs": "https://webstore.iec.ch/en/publication/105222",
+    "description": "IEC technical report introducing and outlining the IEC 61850 series for communication networks and systems used in power utility automation, including communication between intelligent electronic devices and related system requirements.",
+    "uses": "Identify the scope and architecture of IEC 61850-based utility automation and guide engineers to the relevant parts of the series for substation and power-system communication design.",
+    "audience": "Power system protection and control engineers, utility automation teams, substation designers, IED vendors and system integrators",
+    "industry": "Electric power generation, transmission, distribution and utilities",
+    "organizationType": "International standards organization",
+    "access": "IEC Webstore catalogue is public; full technical report is a paid publication",
+    "pricing": "IEC catalogue listed CHF 260 at the checked publication record; confirm current price before purchase",
+    "evidence": [
+      "https://webstore.iec.ch/en/publication/105222"
+    ],
+    "tags": [
+      "IEC 61850",
+      "substation automation",
+      "IED",
+      "power utility automation",
+      "protection and control",
+      "communications"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-07",
+    "verificationNotes": "IEC Webstore record identifies IEC TR 61850-1-1:2026, edition 1.0, publication date 2026-02-26, scope and listed price. Catalogue record supports the report's identity and abstract; engineering designs require the full standard series and applicable utility rules."
+  },
+  {
+    "id": "cloud-019",
+    "name": "OpenTelemetry Documentation and Specification",
+    "department": "cloud",
+    "subcategory": "Observability; distributed tracing; metrics; logs; instrumentation",
+    "type": "Open-source observability framework and specification",
+    "url": "https://opentelemetry.io/docs/",
+    "docs": "https://opentelemetry.io/docs/",
+    "description": "Vendor-neutral open-source framework and specification for instrumenting, generating, collecting and exporting telemetry such as traces, metrics and logs.",
+    "uses": "Instrument applications and services, collect telemetry through SDKs and collectors, and export observability data to compatible backends.",
+    "audience": "Software engineers, SREs, platform teams, cloud architects and observability vendors",
+    "industry": "Cloud infrastructure; software platforms; enterprise IT operations",
+    "organizationType": "Open-source project under the Cloud Native Computing Foundation ecosystem",
+    "access": "Public documentation and open-source APIs, SDKs and Collector; backend vendors may charge for storage and analysis",
+    "pricing": "OpenTelemetry project is open source; downstream observability platforms and infrastructure may be paid",
+    "evidence": [
+      "https://opentelemetry.io/docs/"
+    ],
+    "tags": [
+      "OpenTelemetry",
+      "observability",
+      "tracing",
+      "metrics",
+      "logs",
+      "CNCF",
+      "SRE",
+      "cloud-native"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-07",
+    "verificationNotes": "Official OpenTelemetry documentation describes its vendor-neutral open-source scope, telemetry signals, APIs/SDKs, Collector and specifications. Vendor support statements on the site are ecosystem claims, not an independent comparative assessment."
   }
 ]
