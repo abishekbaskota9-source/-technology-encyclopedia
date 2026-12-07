@@ -21405,7 +21405,7 @@
     "uses": "Support O&M planning, maintenance procedures and technical reference work for Nepal's electricity infrastructure.",
     "audience": "Hydropower operators, electrical engineers, maintenance teams and consultants",
     "status": "Verified",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-07",
     "tags": [
       "Nepal",
       "O&M",
@@ -21415,12 +21415,13 @@
     ],
     "industry": "Hydropower and electricity infrastructure",
     "organizationType": "Government technical department",
-    "access": "Public government guideline",
-    "pricing": "No price stated on the reviewed page.",
+    "access": "Public government publication landing page; document availability depends on linked file.",
+    "pricing": "No fee stated on the reviewed landing page.",
     "evidence": [
       "https://doed.gov.np/content/33/guidelines-for-operation-and-maintenance-of-hydropower/"
     ],
-    "verificationNotes": "Official DoED guideline page reviewed; confirm whether later updates or project-specific requirements apply."
+    "verificationNotes": "Rechecked the official DoED publication page on 2026-12-07. It identifies the 2017 guideline for operation and maintenance of hydropower plants, substations and transmission lines. The landing page confirms publication identity; detailed technical provisions must be checked in the linked guideline before operational or compliance decisions.",
+    "docs": "https://doed.gov.np/content/33/guidelines-for-operation-and-maintenance-of-hydropower/"
   },
   {
     "id": "verified-20261201-020",
