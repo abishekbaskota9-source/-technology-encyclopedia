@@ -8,7 +8,7 @@
 - Duplicate canonical primary URLs: **0**
 - Newly added and marked Verified in this batch: **4**
 - Existing records promoted: **0**
-- Existing records otherwise updated: **0**
+- Existing records otherwise updated with refreshed primary-source evidence: **1**
 
 ## Work completed
 Added the following records after reviewing official primary-source pages. The database was checked for canonical primary-URL duplicates before insertion.
@@ -17,6 +17,9 @@ Added the following records after reviewing official primary-source pages. The d
 - `industry-740` — **ISA-95 Series — Enterprise-Control System Integration** (industry) — https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard
 - `electrical-837` — **IEC TR 61850-1-1:2026 — Power Utility Automation Overview** (electrical) — https://webstore.iec.ch/en/publication/105222
 - `cloud-019` — **OpenTelemetry Documentation and Specification** (cloud) — https://opentelemetry.io/docs/
+
+## Existing record refreshed
+- `verified-20261201-019` — DoED Hydropower Plant, Substation and Transmission O&M Guidelines (2017); canonical URL already existed, so it was updated rather than duplicated.
 
 ## Primary sources checked
 - NIST: AI 600-1 Generative AI Profile publication record and DOI.
