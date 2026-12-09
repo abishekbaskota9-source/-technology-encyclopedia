@@ -35962,8 +35962,8 @@
       "evaluation"
     ],
     "status": "URL reachable",
-    "lastChecked": "2026-12-07",
-    "verificationNotes": "NIST publication record identifies AI 600-1, its authorship, scope and cross-sector role as a Generative AI profile companion to AI RMF 1.0. This is voluntary risk-management guidance, not a certification or law.",
+    "lastChecked": "2026-12-09",
+    "verificationNotes": "Manually reviewed the official NIST publication record and NIST AI 600-1 DOI landing record on 2026-12-09. The source identifies this as a cross-sector Generative AI profile accompanying AI RMF 1.0. Scope supports lifecycle risk identification, measurement and management; it is voluntary guidance, not a certification or law.",
     "urlCheck": {
       "checkedAt": "2026-12-07T13:42:09+00:00",
       "httpStatus": 200,
@@ -35971,7 +35971,7 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     },
-    "verificationLevel": "Automated URL check — content not manually reviewed"
+    "verificationLevel": "Manual primary-source review"
   },
   {
     "id": "industry-740",
@@ -35990,7 +35990,8 @@
     "pricing": "Standards purchase required for full normative text; no single price recorded because editions and bundles vary",
     "evidence": [
       "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
-      "https://www.isa.org/standards-and-publications/isa-standards/isa95"
+      "https://www.isa.org/standards/isa-95-series-of-standards",
+      "https://www.isa.org/standard/isa-95-00-01"
     ],
     "tags": [
       "ISA-95",
@@ -36003,8 +36004,8 @@
       "Purdue model"
     ],
     "status": "URL reachable",
-    "lastChecked": "2026-12-07",
-    "verificationNotes": "ISA's official standards page describes ISA-95/IEC 62264, its model and information-exchange purpose, and levels from physical processes and control through manufacturing operations to enterprise planning. Full standards text is not freely available from the overview.",
+    "lastChecked": "2026-12-09",
+    "verificationNotes": "Manually reviewed ISA's official ISA-95 series and standards catalogue on 2026-12-09. ISA describes ISA-95/IEC 62264 as models, terminology and information exchange connecting manufacturing control and enterprise functions. ISA catalogue identifies ANSI/ISA-95.00.01-2025 and lists commercial prices for several editions; full normative content is not equivalent to the free overview.",
     "urlCheck": {
       "checkedAt": "2026-12-07T13:42:10+00:00",
       "httpStatus": 200,
@@ -36012,7 +36013,7 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     },
-    "verificationLevel": "Automated URL check — content not manually reviewed"
+    "verificationLevel": "Manual primary-source review"
   },
   {
     "id": "electrical-837",
@@ -36091,5 +36092,41 @@
       "note": "HTTP response received; content relevance not manually reviewed"
     },
     "verificationLevel": "Automated URL check — content not manually reviewed"
+  },
+  {
+    "id": "ai-326",
+    "name": "NVIDIA NeMo Guardrails",
+    "department": "ai",
+    "subcategory": "AI safety; LLM security; AI agents; model evaluation; RAG safeguards",
+    "type": "Open-source AI safety and developer framework",
+    "url": "https://docs.nvidia.com/nemo/guardrails/latest/index.html",
+    "docs": "https://docs.nvidia.com/nemo/guardrails/latest/home",
+    "repository": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "description": "Open-source Python library for adding programmable safety and security controls to LLM and agentic applications, including input/output checks, tool-call validation and retrieval-content safeguards.",
+    "uses": "Filter unsafe or policy-violating inputs and outputs; validate agent tool calls; check retrieved content and RAG answers against evidence; configure rule-based and model-backed checks.",
+    "audience": "AI application developers, LLM platform engineers, security teams and enterprise AI architects",
+    "industry": "Artificial intelligence; enterprise software; cybersecurity",
+    "organizationType": "Technology company; open-source AI developer tooling",
+    "access": "Public documentation and open-source Python package; deployment requires compatible software and compute infrastructure.",
+    "pricing": "No license or hosted-service price inferred from the documentation page; infrastructure and optional enterprise services may incur costs.",
+    "evidence": [
+      "https://docs.nvidia.com/nemo/guardrails/latest/index.html",
+      "https://docs.nvidia.com/nemo/guardrails/latest/home",
+      "https://github.com/NVIDIA-NeMo/Guardrails"
+    ],
+    "tags": [
+      "NeMo Guardrails",
+      "LLM security",
+      "AI safety",
+      "AI agents",
+      "RAG",
+      "guardrails",
+      "Python",
+      "model evaluation"
+    ],
+    "status": "URL reachable",
+    "lastChecked": "2026-12-09",
+    "verificationNotes": "Manually reviewed NVIDIA's official NeMo Guardrails developer documentation. It describes programmable guardrails for LLM and agentic systems, tool-call validation, input/output checks and RAG content safeguards. This verifies documented capability, not a security certification or guarantee that guardrails eliminate model risk.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
