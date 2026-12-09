@@ -27,7 +27,7 @@
 - New manual-review records: **1**
 - Existing records upgraded to manual primary-source review: **2**
 - Duplicate IDs: **0**
-- Duplicate canonical primary URLs: **1323**
+- Duplicate canonical primary URLs: **0**
 - Missing required core fields: **0**
 
 ### Department counts
