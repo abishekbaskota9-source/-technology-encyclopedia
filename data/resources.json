@@ -36128,5 +36128,65 @@
     "lastChecked": "2026-12-09",
     "verificationNotes": "Manually reviewed NVIDIA's official NeMo Guardrails developer documentation. It describes programmable guardrails for LLM and agentic systems, tool-call validation, input/output checks and RAG content safeguards. This verifies documented capability, not a security certification or guarantee that guardrails eliminate model risk.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "cloud",
+    "name": "OpenTelemetry Semantic Conventions",
+    "subcategory": "Observability and telemetry standards",
+    "type": "Open-source technical specification",
+    "url": "https://opentelemetry.io/docs/specs/semconv/",
+    "docs": "https://opentelemetry.io/docs/specs/semconv/",
+    "description": "A common specification of names, types, meanings and valid values for telemetry attributes, spans, metrics and events across application and infrastructure domains.",
+    "uses": "Standardize telemetry across services, databases, messaging, HTTP, networks, cloud providers and system instrumentation to improve correlation and portability.",
+    "audience": "Platform engineers, SREs, observability engineers, instrumentation authors and software teams",
+    "status": "URL reachable",
+    "lastChecked": "2026-12-10",
+    "tags": [
+      "OpenTelemetry",
+      "semantic conventions",
+      "observability",
+      "metrics",
+      "tracing",
+      "logs"
+    ],
+    "industry": "Software, cloud infrastructure and enterprise IT",
+    "organizationType": "Open-source standards community",
+    "access": "Open documentation and specification",
+    "pricing": "Free; implementation and hosted observability costs depend on selected vendors",
+    "evidence": [
+      "https://opentelemetry.io/docs/specs/semconv/",
+      "https://opentelemetry.io/docs/specs/semconv/how-to-write-conventions/"
+    ],
+    "verificationNotes": "Official OpenTelemetry specification describes semantic conventions version 1.45.0 and lists supported domains/signals. Convention maturity varies; check stability status before production adoption.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical",
+    "name": "SEL-401 Protection, Automation, and Control Merging Unit",
+    "subcategory": "Digital substation and IEC 61850 protection",
+    "type": "Protection and automation product documentation",
+    "url": "https://selinc.com/products/401/docs/",
+    "docs": "https://selinc.com/products/401/docs/",
+    "description": "Official documentation portal for SEL-401 merging unit and SEL-400 series relays, including instruction manuals, application guides, datasheets and IEC 61850 Edition 2 conformance materials.",
+    "uses": "Review sampled-values and merging-unit configurations, relay protection applications, IEC 61850 conformance documents and digital-substation engineering.",
+    "audience": "Protection engineers, utility engineers, substation integrators and commissioning teams",
+    "status": "URL reachable",
+    "lastChecked": "2026-12-10",
+    "tags": [
+      "protection relay",
+      "merging unit",
+      "IEC 61850",
+      "sampled values",
+      "digital substation"
+    ],
+    "industry": "Electric power generation, transmission and distribution",
+    "organizationType": "Industrial electrical equipment manufacturer",
+    "access": "Public product documentation; product purchase and some services require vendor engagement",
+    "pricing": "No public product price stated on documentation page",
+    "evidence": [
+      "https://selinc.com/products/401/docs/"
+    ],
+    "verificationNotes": "SEL documentation page lists the instruction manual, application guides and IEC 61850 Edition 2 conformance artifacts (MICS, PICS, PIXIT and TICS). Product capabilities should be checked against the specific manual and firmware revision.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
