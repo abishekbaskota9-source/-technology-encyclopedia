@@ -36130,7 +36130,7 @@
     "verificationLevel": "Manual primary-source review"
   },
   {
-    "id": "cloud",
+    "id": "cloud-020",
     "name": "OpenTelemetry Semantic Conventions",
     "subcategory": "Observability and telemetry standards",
     "type": "Open-source technical specification",
@@ -36158,10 +36158,11 @@
       "https://opentelemetry.io/docs/specs/semconv/how-to-write-conventions/"
     ],
     "verificationNotes": "Official OpenTelemetry specification describes semantic conventions version 1.45.0 and lists supported domains/signals. Convention maturity varies; check stability status before production adoption.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "department": "cloud"
   },
   {
-    "id": "electrical",
+    "id": "electrical-838",
     "name": "SEL-401 Protection, Automation, and Control Merging Unit",
     "subcategory": "Digital substation and IEC 61850 protection",
     "type": "Protection and automation product documentation",
@@ -36187,6 +36188,7 @@
       "https://selinc.com/products/401/docs/"
     ],
     "verificationNotes": "SEL documentation page lists the instruction manual, application guides and IEC 61850 Edition 2 conformance artifacts (MICS, PICS, PIXIT and TICS). Product capabilities should be checked against the specific manual and firmware revision.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "department": "electrical"
   }
 ]
