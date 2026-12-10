@@ -3,8 +3,8 @@
 **Run date:** 2026-12-10
 
 ## Work completed
-- Added three new searchable records after reviewing their official primary documentation:
-  - `undefined` — NIST SP 800-82 Rev. 4 Initial Public Draft (OT/ICS security).
+- Added two new searchable records after reviewing their official primary documentation:
+  - NIST SP 800-82 Rev. 4 Initial Public Draft was reviewed but not added because its canonical URL already exists in the database.
   - `cloud-020` — OpenTelemetry Semantic Conventions (observability specifications).
   - `electrical-838` — SEL-401 merging unit official documentation (protection and IEC 61850).
 - No pre-existing records were promoted to a content-verified state in this batch.
@@ -26,7 +26,7 @@
 - Existing records promoted to manual verification: **0**
 - Duplicate IDs: **0**
 - Duplicate canonical primary URLs (normalized URL host/path, query and fragment removed): **0**
-- Missing required core fields: **2**
+- Missing required core fields: **0**
 
 ### Department counts
 - ai: 155
@@ -39,7 +39,6 @@
 - mechanical: 114
 - robotics: 119
 - software: 130
-- undefined: 2
 
 ### Status field counts
 - Access restricted — manual review: 95
