@@ -31,8 +31,8 @@
 ### Department counts
 - ai: 155
 - civil: 135
-- cloud: 121
-- electrical: 125
+- cloud: 122
+- electrical: 126
 - electronics: 107
 - hydropower: 150
 - industry: 168
