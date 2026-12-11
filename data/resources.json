@@ -36190,5 +36190,73 @@
     "verificationNotes": "SEL documentation page lists the instruction manual, application guides and IEC 61850 Edition 2 conformance artifacts (MICS, PICS, PIXIT and TICS). Product capabilities should be checked against the specific manual and firmware revision.",
     "verificationLevel": "Manual primary-source review",
     "department": "electrical"
+  },
+  {
+    "id": "ai-327",
+    "name": "Stanford HELM — Holistic Evaluation of Language Models",
+    "department": "ai",
+    "subcategory": "Model evaluation; LLM benchmarking; multimodal evaluation; transparency",
+    "type": "Academic research benchmark and evaluation framework",
+    "url": "https://crfm.stanford.edu/helm/",
+    "docs": "https://crfm.stanford.edu/helm/",
+    "description": "Stanford CRFM's reproducible and transparent framework for evaluating foundation models across scenarios and metrics, with leaderboards for language, vision-language, audio-language and other model capabilities.",
+    "uses": "Compare model capabilities and limitations across standardized scenarios; inspect evaluation metrics and prompt-level results; support evidence-based model selection and research.",
+    "audience": "AI researchers, model developers, evaluation teams, enterprise AI architects and procurement teams",
+    "industry": "Artificial intelligence research; software and enterprise AI",
+    "organizationType": "University research center",
+    "access": "Public benchmark website, documentation and published results; reproducing evaluations may require compute and access to evaluated models.",
+    "pricing": "Public website and research materials; model inference and compute costs depend on the selected systems.",
+    "evidence": [
+      "https://crfm.stanford.edu/helm/",
+      "https://crfm.stanford.edu/helm/capabilities/latest/",
+      "https://crfm.stanford.edu/helm/vhelm/latest/"
+    ],
+    "tags": [
+      "HELM",
+      "foundation models",
+      "LLM evaluation",
+      "benchmark",
+      "multimodal AI",
+      "VHELM",
+      "Stanford CRFM"
+    ],
+    "status": "URL reachable",
+    "lastChecked": "2026-12-11",
+    "verificationNotes": "Stanford CRFM's official HELM pages describe a reproducible, transparent evaluation framework, scenario/metric coverage and specialized capabilities including VHELM. Leaderboard scores are benchmark results under stated evaluation conditions, not universal measures of model quality.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-741",
+    "name": "Siemens Opcenter Execution — Manufacturing Execution System",
+    "department": "industry",
+    "subcategory": "Manufacturing; MES; production tracking; quality management; digital manufacturing",
+    "type": "Commercial enterprise manufacturing software portfolio",
+    "url": "https://www.siemens.com/en-us/products/opcenter/execution/",
+    "docs": "https://www.siemens.com/en-us/products/opcenter/execution/",
+    "description": "Siemens manufacturing execution system portfolio connecting production planning and engineering data with shop-floor operations to manage production execution, traceability, resource use and performance.",
+    "uses": "Track and trace work orders and materials; coordinate production sequencing and resources; monitor manufacturing performance; support quality and compliance workflows; connect enterprise systems with automated production.",
+    "audience": "Manufacturers, plant operations leaders, manufacturing engineers, quality teams, IT/OT architects and system integrators",
+    "industry": "Discrete and process manufacturing; electronics; pharmaceuticals; medical devices; semiconductor production",
+    "organizationType": "Industrial automation and enterprise software vendor",
+    "access": "Commercial software; product information is public and deployment is arranged through Siemens.",
+    "pricing": "No public list price on the reviewed product page; contact vendor for quotation.",
+    "evidence": [
+      "https://www.siemens.com/en-us/products/opcenter/execution/",
+      "https://www.siemens.com/en-us/products/opcenter/execution/process/",
+      "https://www.siemens.com/en-us/products/opcenter/"
+    ],
+    "tags": [
+      "Siemens",
+      "Opcenter",
+      "MES",
+      "MOM",
+      "manufacturing execution",
+      "Industry 4.0",
+      "production traceability"
+    ],
+    "status": "URL reachable",
+    "lastChecked": "2026-12-11",
+    "verificationNotes": "Siemens official product pages identify Opcenter Execution as an MES portfolio and describe production tracking, traceability, resource allocation, performance reporting and process/discrete manufacturing variants. Vendor claims are not independent performance validation; deployment scope and integrations require project-specific assessment.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
