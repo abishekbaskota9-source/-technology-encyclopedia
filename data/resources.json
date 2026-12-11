@@ -30692,7 +30692,7 @@
     "uses": "Use as a Nepal-specific reference during hydropower powerhouse planning and design review.",
     "audience": "Hydropower civil and mechanical engineers, project developers and consultants",
     "status": "URL reachable",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-11",
     "tags": [
       "Nepal",
       "powerhouse",
@@ -30704,9 +30704,10 @@
     "access": "Public government guideline",
     "pricing": "No price stated on the reviewed page.",
     "evidence": [
-      "https://doed.gov.np/content/34/powerhouse-design-guidelines-for-hydropower-projects--2018/"
+      "https://doed.gov.np/content/34/powerhouse-design-guidelines-for-hydropower-projects--2018/",
+      "https://doed.gov.np/category/manuals/"
     ],
-    "verificationNotes": "Official DoED publication page reviewed; confirm the applicable edition and any later amendments before design use.",
+    "verificationNotes": "Re-reviewed the official DoED publication landing page and official manuals index on 2026-12-11. The landing page identifies the PowerHouse Design Guidelines for Hydropower Projects (2018); the manuals index lists it among DoED technical publications. The page-level evidence confirms publication identity and official provenance, not detailed engineering correctness or current applicability. Confirm full document text, revision and project-specific codes before design use.",
     "urlCheck": {
       "checkedAt": "2026-12-07T13:42:05+00:00",
       "httpStatus": 200,
@@ -30714,7 +30715,7 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     },
-    "verificationLevel": "Automated URL check — content not manually reviewed"
+    "verificationLevel": "Manual primary-source review"
   },
   {
     "id": "verified-20261201-019",
