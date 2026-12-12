@@ -30656,7 +30656,7 @@
     "uses": "Support early-stage planning and engineering review of run-of-river hydropower headworks in Nepal.",
     "audience": "Hydropower civil engineers, developers, consultants and project reviewers",
     "status": "URL reachable",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-12",
     "tags": [
       "Nepal",
       "headworks",
@@ -30669,9 +30669,9 @@
     "pricing": "No price stated on the reviewed page.",
     "evidence": [
       "https://doed.gov.np/content/31/design-guidelines-for-headworks-of-hydropower-projects/",
-      "https://doed.gov.np/storage/listies/December2019/design-guidelines-for-headworks.pdf"
+      "https://doed.gov.np/category/manuals/"
     ],
-    "verificationNotes": "Official DoED guideline page and linked guideline PDF search result reviewed; site-specific engineering judgment remains necessary.",
+    "verificationNotes": "DoED's official manuals catalogue and dedicated publication page list the Design Guidelines for Headworks of Hydropower Projects. This confirms the government publication's identity and official provenance; the full downloadable document must be consulted for detailed engineering clauses. Existing canonical record retained.",
     "urlCheck": {
       "checkedAt": "2026-12-07T13:42:05+00:00",
       "httpStatus": 200,
@@ -30679,7 +30679,8 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     },
-    "verificationLevel": "Automated URL check — content not manually reviewed"
+    "verificationLevel": "Manual primary-source review",
+    "docs": "https://doed.gov.np/content/31/design-guidelines-for-headworks-of-hydropower-projects/"
   },
   {
     "id": "verified-20261201-018",
@@ -35981,7 +35982,7 @@
     "subcategory": "Manufacturing operations management; MES-ERP integration; Industry 4.0 architecture",
     "type": "Industrial automation standard series",
     "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
-    "docs": "https://www.isa.org/standards-and-publications/isa-standards/isa95",
+    "docs": "https://www.isa.org/standards/isa-95-series-of-standards",
     "description": "ISA-95 (also known as IEC 62264) defines models, terminology and information exchanges between manufacturing control functions and enterprise business functions.",
     "uses": "Model enterprise-to-manufacturing integration, clarify interfaces between MES/manufacturing operations and ERP/business planning, and structure information exchange across plant and enterprise systems.",
     "audience": "Manufacturing architects, MES/ERP integrators, automation engineers, operations technology teams and enterprise IT",
@@ -35990,9 +35991,9 @@
     "access": "Public scope and overview pages; normative standards are commercial publications and may have edition-specific access terms",
     "pricing": "Standards purchase required for full normative text; no single price recorded because editions and bundles vary",
     "evidence": [
-      "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
       "https://www.isa.org/standards/isa-95-series-of-standards",
-      "https://www.isa.org/standard/isa-95-00-01"
+      "https://www.isa.org/standard/isa-95-00-01",
+      "https://www.isa.org/article/ansi-isa-95-00-01-2025-iec-62264-1-mod-published-isa-standards-news-csv-019"
     ],
     "tags": [
       "ISA-95",
@@ -36005,8 +36006,8 @@
       "Purdue model"
     ],
     "status": "URL reachable",
-    "lastChecked": "2026-12-09",
-    "verificationNotes": "Manually reviewed ISA's official ISA-95 series and standards catalogue on 2026-12-09. ISA describes ISA-95/IEC 62264 as models, terminology and information exchange connecting manufacturing control and enterprise functions. ISA catalogue identifies ANSI/ISA-95.00.01-2025 and lists commercial prices for several editions; full normative content is not equivalent to the free overview.",
+    "lastChecked": "2026-12-12",
+    "verificationNotes": "ISA's current series page confirms ISA-95's enterprise-to-manufacturing integration scope and five-level model. ISA announced ANSI/ISA-95.00.01-2025 (IEC 62264-1 Modified), replacing the 2010 Part 1. The listed Part 1 price is USD 470 on the reviewed catalogue page; prices can change and the IEC-adopted standard has access restrictions. Existing series URL retained to avoid duplicate canonical records.",
     "urlCheck": {
       "checkedAt": "2026-12-07T13:42:10+00:00",
       "httpStatus": 200,
@@ -36258,6 +36259,38 @@
     "status": "URL reachable",
     "lastChecked": "2026-12-11",
     "verificationNotes": "Siemens official product pages identify Opcenter Execution as an MES portfolio and describe production tracking, traceability, resource allocation, performance reporting and process/discrete manufacturing variants. Vendor claims are not independent performance validation; deployment scope and integrations require project-specific assessment.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "ai-328",
+    "name": "NVIDIA TensorRT-LLM",
+    "department": "ai",
+    "subcategory": "LLM inference optimization; model serving; quantization; GPU acceleration",
+    "type": "Open-source inference optimization toolkit",
+    "url": "https://docs.nvidia.com/tensorrt-llm/index.html",
+    "docs": "https://docs.nvidia.com/tensorrt-llm/index.html",
+    "description": "NVIDIA toolkit and documentation for building optimized large-language-model inference engines and serving workloads on NVIDIA GPUs.",
+    "uses": "Optimize LLM inference; configure Python and C++ runtimes; use model implementations, multi-GPU execution, batching, KV-cache techniques and quantization for production serving.",
+    "audience": "AI infrastructure engineers, ML platform teams, model-serving developers and researchers",
+    "industry": "Artificial intelligence infrastructure; cloud and enterprise software",
+    "organizationType": "GPU and AI computing platform vendor",
+    "access": "Public documentation and source repository; execution requires compatible NVIDIA GPU hardware and software dependencies.",
+    "pricing": "Documentation is public; hardware, cloud GPU capacity and enterprise support may incur costs.",
+    "evidence": [
+      "https://docs.nvidia.com/tensorrt-llm/index.html",
+      "https://docs.nvidia.com/tensorrt/"
+    ],
+    "tags": [
+      "NVIDIA",
+      "TensorRT-LLM",
+      "LLM inference",
+      "GPU",
+      "quantization",
+      "model serving"
+    ],
+    "status": "URL reachable",
+    "lastChecked": "2026-12-12",
+    "verificationNotes": "NVIDIA documentation describes TensorRT-LLM architecture and Python/C++ APIs, quantization and runtime components. Performance depends on model, GPU, software version and workload; vendor documentation is not an independent benchmark.",
     "verificationLevel": "Manual primary-source review"
   }
 ]
