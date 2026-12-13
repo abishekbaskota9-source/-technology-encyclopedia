@@ -36292,5 +36292,40 @@
     "lastChecked": "2026-12-12",
     "verificationNotes": "NVIDIA documentation describes TensorRT-LLM architecture and Python/C++ APIs, quantization and runtime components. Performance depends on model, GPU, software version and workload; vendor documentation is not an independent benchmark.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "ai-329",
+    "name": "NVIDIA TensorRT for RTX",
+    "department": "ai",
+    "subcategory": "AI inference optimization and desktop/edge deployment",
+    "type": "Official developer platform and SDK",
+    "url": "https://docs.nvidia.com/deeplearning/tensorrt-rtx/latest/index.html",
+    "docs": "https://docs.nvidia.com/deeplearning/tensorrt-rtx/latest/index.html",
+    "repository": "https://github.com/NVIDIA/TensorRT-RTX",
+    "description": "NVIDIA SDK for deploying optimized deep-learning inference on NVIDIA RTX desktops, laptops and workstations. It uses ahead-of-time and just-in-time engine compilation to generate runtime-optimized inference engines for supported RTX GPUs.",
+    "uses": "Package and run local AI inference in desktop applications; optimize supported ONNX/deep-learning models; use AOT/JIT compilation, runtime caching and supported quantized execution paths.",
+    "audience": "AI application developers, desktop software vendors, ML engineers and workstation users with supported NVIDIA RTX GPUs.",
+    "status": "Verified",
+    "lastChecked": "2026-12-13",
+    "tags": [
+      "TensorRT-RTX",
+      "inference",
+      "JIT",
+      "AOT",
+      "RTX GPU",
+      "desktop AI",
+      "model deployment"
+    ],
+    "industry": "Artificial intelligence, GPU computing and developer infrastructure",
+    "organizationType": "GPU and AI software vendor",
+    "access": "Public official documentation; SDK downloads and supported capabilities depend on platform, hardware and NVIDIA distribution terms.",
+    "pricing": "No standalone public price stated in the reviewed documentation; hardware and any commercial distribution terms are separate.",
+    "evidence": [
+      "https://docs.nvidia.com/deeplearning/tensorrt-rtx/latest/index.html",
+      "https://docs.nvidia.com/deeplearning/tensorrt-rtx/latest/inference-library/index.html",
+      "https://docs.nvidia.com/deeplearning/tensorrt-rtx/latest/release-notes.html"
+    ],
+    "verificationNotes": "Reviewed NVIDIA's official TensorRT-RTX documentation. The documentation describes the RTX-targeted inference runtime, AOT/JIT engine generation, platform installation paths and release-specific capabilities. This entry is distinct from TensorRT-LLM: TensorRT-RTX targets general AI inference on supported RTX PCs; hardware, OS, model and runtime compatibility must be checked in the current support documentation. No independent performance claim is made.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
