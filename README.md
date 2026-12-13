@@ -42,9 +42,7 @@ No license has been selected yet; add one before accepting external contribution
 
 ## Verification status and directory audit
 
-The audited directory contains **1319 resource records** as of 2026-12-06. Current status: **239 Verified** and **1080 Pending verification**. The database has 0 duplicate IDs, 0 duplicate canonical primary URLs and 0 records missing required core fields. See [the 2026-12-06 progress report](./PROGRESS_REPORT_2026-12-06.md) for the latest batch, evidence checked, department counts, caveats and next actions.
-
-Automated structural checks do not prove that every external website is reachable or that its content is current. Verification applies only to the scope supported by the cited primary evidence.
+The directory currently contains **1,330 resource records** across ten departments as of 2026-12-13. The structural audit for this batch found 0 duplicate IDs, 0 duplicate normalized primary URLs and 0 records missing the required core fields checked. These structural checks do not establish content-level verification for every record. A record marked `Verified` must be supported by reviewed primary evidence; automated URL reachability is a separate measurement. See [the 2026-12-13 progress report](./PROGRESS_REPORT_2026-12-13.md) for department counts, work completed, source evidence, limitations and next steps.
 
 ## AI development workbench
 
