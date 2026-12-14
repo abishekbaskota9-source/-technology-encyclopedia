@@ -30655,7 +30655,7 @@
     "description": "Nepal's Department of Electricity Development publishes technical guidance for planning and laying out hydropower headworks, including site-specific considerations.",
     "uses": "Support early-stage planning and engineering review of run-of-river hydropower headworks in Nepal.",
     "audience": "Hydropower civil engineers, developers, consultants and project reviewers",
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-12",
     "tags": [
       "Nepal",
@@ -30692,7 +30692,7 @@
     "description": "Nepal's Department of Electricity Development publishes a technical guideline dedicated to powerhouse design for hydropower projects.",
     "uses": "Use as a Nepal-specific reference during hydropower powerhouse planning and design review.",
     "audience": "Hydropower civil and mechanical engineers, project developers and consultants",
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-11",
     "tags": [
       "Nepal",
@@ -35963,7 +35963,7 @@
       "risk management",
       "evaluation"
     ],
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-09",
     "verificationNotes": "Manually reviewed the official NIST publication record and NIST AI 600-1 DOI landing record on 2026-12-09. The source identifies this as a cross-sector Generative AI profile accompanying AI RMF 1.0. Scope supports lifecycle risk identification, measurement and management; it is voluntary guidance, not a certification or law.",
     "urlCheck": {
@@ -36005,7 +36005,7 @@
       "enterprise integration",
       "Purdue model"
     ],
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-12",
     "verificationNotes": "ISA's current series page confirms ISA-95's enterprise-to-manufacturing integration scope and five-level model. ISA announced ANSI/ISA-95.00.01-2025 (IEC 62264-1 Modified), replacing the 2010 Part 1. The listed Part 1 price is USD 470 on the reviewed catalogue page; prices can change and the IEC-adopted standard has access restrictions. Existing series URL retained to avoid duplicate canonical records.",
     "urlCheck": {
@@ -36126,7 +36126,7 @@
       "Python",
       "model evaluation"
     ],
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-09",
     "verificationNotes": "Manually reviewed NVIDIA's official NeMo Guardrails developer documentation. It describes programmable guardrails for LLM and agentic systems, tool-call validation, input/output checks and RAG content safeguards. This verifies documented capability, not a security certification or guarantee that guardrails eliminate model risk.",
     "verificationLevel": "Manual primary-source review"
@@ -36141,7 +36141,7 @@
     "description": "A common specification of names, types, meanings and valid values for telemetry attributes, spans, metrics and events across application and infrastructure domains.",
     "uses": "Standardize telemetry across services, databases, messaging, HTTP, networks, cloud providers and system instrumentation to improve correlation and portability.",
     "audience": "Platform engineers, SREs, observability engineers, instrumentation authors and software teams",
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-10",
     "tags": [
       "OpenTelemetry",
@@ -36173,7 +36173,7 @@
     "description": "Official documentation portal for SEL-401 merging unit and SEL-400 series relays, including instruction manuals, application guides, datasheets and IEC 61850 Edition 2 conformance materials.",
     "uses": "Review sampled-values and merging-unit configurations, relay protection applications, IEC 61850 conformance documents and digital-substation engineering.",
     "audience": "Protection engineers, utility engineers, substation integrators and commissioning teams",
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-10",
     "tags": [
       "protection relay",
@@ -36222,7 +36222,7 @@
       "VHELM",
       "Stanford CRFM"
     ],
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-11",
     "verificationNotes": "Stanford CRFM's official HELM pages describe a reproducible, transparent evaluation framework, scenario/metric coverage and specialized capabilities including VHELM. Leaderboard scores are benchmark results under stated evaluation conditions, not universal measures of model quality.",
     "verificationLevel": "Manual primary-source review"
@@ -36256,7 +36256,7 @@
       "Industry 4.0",
       "production traceability"
     ],
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-11",
     "verificationNotes": "Siemens official product pages identify Opcenter Execution as an MES portfolio and describe production tracking, traceability, resource allocation, performance reporting and process/discrete manufacturing variants. Vendor claims are not independent performance validation; deployment scope and integrations require project-specific assessment.",
     "verificationLevel": "Manual primary-source review"
@@ -36288,7 +36288,7 @@
       "quantization",
       "model serving"
     ],
-    "status": "URL reachable",
+    "status": "Verified",
     "lastChecked": "2026-12-12",
     "verificationNotes": "NVIDIA documentation describes TensorRT-LLM architecture and Python/C++ APIs, quantization and runtime components. Performance depends on model, GPU, software version and workload; vendor documentation is not an independent benchmark.",
     "verificationLevel": "Manual primary-source review"
