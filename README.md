@@ -30,7 +30,8 @@ Department IDs: `ai`, `industry`, `electrical`, `hydropower`, `mechanical`, `civ
 - Record the actual review date. A date alone is not proof of verification.
 - Be clear when standards, software or documents require payment or institutional access.
 - Never invent capabilities, prices, standards clauses or technical specifications.
-- Current entries are a starter set and remain marked **Pending**. This is not a claim that 1,000 resources have been researched or verified.
+- `Verified` means a manual primary-source review supports the record's description; `URL reachable` is only an automated HTTP check and does not establish content accuracy.
+- Keep content-verification status separate from URL-check results. Do not promote a record based on reachability alone.
 
 ## GitHub Pages
 The workflow in `.github/workflows/pages.yml` deploys the static site after a push to `main`. In repository Settings → Pages, select **GitHub Actions** as the source. Ensure Actions are permitted to deploy Pages.
@@ -42,7 +43,7 @@ No license has been selected yet; add one before accepting external contribution
 
 ## Verification status and directory audit
 
-The directory currently contains **1,330 resource records** across ten departments as of 2026-12-13. The structural audit for this batch found 0 duplicate IDs, 0 duplicate normalized primary URLs and 0 records missing the required core fields checked. These structural checks do not establish content-level verification for every record. A record marked `Verified` must be supported by reviewed primary evidence; automated URL reachability is a separate measurement. See [the 2026-12-13 progress report](./PROGRESS_REPORT_2026-12-13.md) for department counts, work completed, source evidence, limitations and next steps.
+The directory currently contains **1,334 resource records** across ten departments as of 2026-12-14. The latest structural audit found 0 duplicate IDs, 0 duplicate normalized primary URLs and 0 records missing the required core fields checked. **15 records** carry a manual primary-source review marker; the other records are not content-verified merely because their URLs respond. URL-check states are stored separately from content-verification status. See [the 2026-12-14 progress report](./PROGRESS_REPORT_2026-12-14.md) for department counts, new entries, status reconciliation, source evidence, limitations and next steps.
 
 ## AI development workbench
 
