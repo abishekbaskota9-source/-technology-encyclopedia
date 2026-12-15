@@ -36398,7 +36398,8 @@
       "https://docs.nvidia.com/nemo/evaluator/get-started/install",
       "https://docs.nvidia.com/nemo/evaluator/architecture",
       "https://docs.nvidia.com/nemo/evaluator/nightly/get-started/quickstart",
-      "https://github.com/NVIDIA-NeMo/Evaluator"
+      "https://github.com/NVIDIA-NeMo/Evaluator",
+      "https://docs.cloud.google.com/gemini/platform/models/evaluation/agents"
     ],
     "tags": [
       "NVIDIA",
@@ -36410,10 +36411,10 @@
       "quality gates",
       "multimodal evaluation"
     ],
-    "verificationNotes": "Reviewed NVIDIA's official NeMo Evaluator documentation for framework scope, installation, architecture, benchmark/solver design and quickstart, plus the official source repository for its open-source license. The docs list 17 built-in benchmarks and statistical comparison/quality-gate workflows. Evaluation scores depend on benchmark, prompts, model endpoint, scoring method and runtime; they are not universal quality guarantees.",
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
-    "verificationLevel": "Automated URL check — content not manually reviewed",
+    "verificationNotes": "Manual review performed 2026-12-15 against NVIDIA NeMo Evaluator official documentation and repository, plus cross-check against Google Cloud agent evaluation documentation. Confirms model/agent benchmark workflows, trajectories, tool-use metrics and quality evaluation. Benchmark results remain task-, dataset-, model- and scorer-dependent.",
+    "status": "Verified",
+    "lastChecked": "2026-12-15",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:52+00:00",
       "httpStatus": 206,
@@ -36441,7 +36442,8 @@
       "https://reference.opcfoundation.org/",
       "https://reference.opcfoundation.org/specs/OPC-10000-1/full",
       "https://reference.opcfoundation.org/specs/OPC-10000-1/4.2",
-      "https://profiles.opcfoundation.org/document/1"
+      "https://profiles.opcfoundation.org/document/1",
+      "https://webstore.iec.ch/en/publication/81514"
     ],
     "tags": [
       "OPC UA",
@@ -36454,10 +36456,10 @@
       "OT security",
       "information models"
     ],
-    "verificationNotes": "Reviewed the OPC Foundation's live online reference and OPC 10000-1 specification pages. The official text describes platform-independent industrial information exchange, client/server and PubSub models, information modelling, authentication, encryption and integrity mechanisms. Individual specification parts have separate scope and version numbers; check current versions and companion specifications before implementation.",
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
-    "verificationLevel": "Automated URL check — content not manually reviewed",
+    "verificationNotes": "Manual review performed 2026-12-15 against OPC Foundation's official reference and IEC 62541-2:2026 catalogue entry. OPC UA is an industrial interoperability specification family; security features are defined across specification parts and deployment profiles. IEC 62541-2:2026 specifically documents the OPC UA security model. Check edition and companion specifications before implementation.",
+    "status": "Verified",
+    "lastChecked": "2026-12-15",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:52+00:00",
       "httpStatus": 200,
@@ -36483,7 +36485,8 @@
     "pricing": "Public government guidance; no purchase price stated.",
     "evidence": [
       "https://www.cisa.gov/sites/default/files/2025-08/joint-guide-foundations-for-OT-cybersecurity-asset-inventory-guidance_508c.pdf",
-      "https://www.ic3.gov/CSA/2025/250813.pdf"
+      "https://www.ic3.gov/CSA/2025/250813.pdf",
+      "https://www.isa.org/standards/isa-62443-series-of-standards"
     ],
     "tags": [
       "CISA",
@@ -36495,10 +36498,10 @@
       "network segmentation",
       "risk management"
     ],
-    "verificationNotes": "Reviewed the official CISA-hosted joint guide PDF and its matching FBI IC3-hosted copy. The guidance defines OT asset inventory and taxonomy practices and discusses risk, vulnerability management and operational continuity. It is guidance, not a product certification or a substitute for sector-specific regulatory requirements.",
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
-    "verificationLevel": "Automated URL check — content not manually reviewed",
+    "verificationNotes": "Manual review performed 2026-12-15 against CISA-hosted joint OT cybersecurity asset inventory guidance and the official ISA/IEC 62443 series overview. Confirms asset inventory and lifecycle security relevance. Guidance is not a product certification; apply sector and site-specific requirements.",
+    "status": "Verified",
+    "lastChecked": "2026-12-15",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:52+00:00",
       "httpStatus": 206,
@@ -36536,10 +36539,10 @@
       "DOE",
       "supply chain"
     ],
-    "verificationNotes": "Reviewed the U.S. DOE-hosted report sections describing governor and excitation-system functions. The report explains that governors regulate turbine speed, power and frequency by controlling water flow/wicket gates, and that excitation systems regulate DC current in generator rotor windings. It is a 2022 supply-chain report, not a current vendor specification or a substitute for plant-specific OEM manuals.",
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
-    "verificationLevel": "Automated URL check — content not manually reviewed",
+    "verificationNotes": "Manual review performed 2026-12-15 against the DOE-hosted Hydropower Supply Chain Report, including governor and excitation sections. Confirms digital/mechanical governor roles, hydraulic power units, wicket-gate actuation and generator excitation. Report is a 2022 supply-chain study, not a current OEM design specification.",
+    "status": "Verified",
+    "lastChecked": "2026-12-15",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:52+00:00",
       "httpStatus": 206,
@@ -36547,5 +36550,71 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     }
+  },
+  {
+    "id": "ai-331",
+    "name": "Google Cloud Gen AI Agent Evaluation",
+    "department": "ai",
+    "subcategory": "AI agents; model evaluation; trajectory evaluation; safety evaluation; LLMOps",
+    "type": "Managed AI evaluation service and developer platform",
+    "url": "https://docs.cloud.google.com/gemini/platform/models/evaluation/agents",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/evaluation/agents",
+    "description": "Google Cloud documentation for evaluating generative AI agents using final-response and trajectory evaluation, including tool-call sequence metrics and custom evaluators.",
+    "uses": "Create agent evaluation datasets; assess task outcomes and final responses; compare predicted tool-call trajectories with reference trajectories; add custom and rubric-based evaluation metrics for development and regression testing.",
+    "audience": "AI developers, ML engineers, evaluation engineers, platform teams and enterprise AI governance teams",
+    "industry": "Artificial intelligence; cloud computing; enterprise software",
+    "organizationType": "Cloud technology vendor and developer platform provider",
+    "access": "Public documentation; execution uses Google Cloud Gemini/Vertex AI services and a configured project, SDK and billing account.",
+    "pricing": "No fixed price stated on the reviewed documentation page; applicable cloud model and evaluation service charges depend on usage and region. Check current Google Cloud pricing.",
+    "evidence": [
+      "https://docs.cloud.google.com/gemini/platform/models/evaluation/agents",
+      "https://docs.cloud.google.com/gemini/platform/optimize/evaluation/agent-evaluation"
+    ],
+    "tags": [
+      "Google Cloud",
+      "agent evaluation",
+      "trajectory evaluation",
+      "tool calls",
+      "LLM evaluation",
+      "AI safety",
+      "regression testing"
+    ],
+    "verificationNotes": "Manually reviewed Google's official Gemini platform documentation. It distinguishes final-response evaluation from trajectory evaluation and documents exact trajectory match, tool-use and custom metrics. Supported agent types and SDK capabilities may evolve; validate region, SDK version and pricing before deployment.",
+    "status": "Verified",
+    "lastChecked": "2026-12-15",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-744",
+    "name": "IEC PAS 62443-1-6:2025 — Applying IEC 62443 to IIoT",
+    "department": "industry",
+    "subcategory": "Industrial cybersecurity; IIoT; OT security architecture; IACS risk management",
+    "type": "IEC Publicly Available Specification",
+    "url": "https://webstore.iec.ch/en/publication/102885",
+    "docs": "https://webstore.iec.ch/en/publication/102885",
+    "description": "IEC PAS providing guidance on applying the IEC 62443 industrial automation and control systems cybersecurity series to Industrial Internet of Things deployments and existing IIoT in automation solutions.",
+    "uses": "Map IIoT deployment risks to relevant IEC 62443 requirements; guide asset owners, service providers and product suppliers in selecting applicable security practices for connected industrial automation systems.",
+    "audience": "Industrial asset owners, OT cybersecurity teams, IIoT architects, automation suppliers, system integrators and service providers",
+    "industry": "Manufacturing; industrial automation; energy and utilities; process industries; industrial IoT",
+    "organizationType": "International standards organization and technical specification publisher",
+    "access": "IEC Webstore catalogue and paid publication; the catalogue describes scope and edition.",
+    "pricing": "CHF 260 listed by the IEC Webstore at review time.",
+    "evidence": [
+      "https://webstore.iec.ch/en/publication/102885",
+      "https://www.isa.org/standards/isa-62443-series-of-standards"
+    ],
+    "tags": [
+      "IEC",
+      "IEC 62443",
+      "IIoT",
+      "OT cybersecurity",
+      "IACS",
+      "industrial security",
+      "standards"
+    ],
+    "verificationNotes": "Manually reviewed the IEC Webstore publication record and ISA's official overview of the ISA/IEC 62443 series. IEC PAS 62443-1-6:2025 is a Publicly Available Specification, edition 1.0, published 2025-12-19; catalogue listed CHF 260 and a 2027 stability date. A PAS is not interchangeable with every normative IEC 62443 standard; check lifecycle and current catalogue status before procurement.",
+    "status": "Verified",
+    "lastChecked": "2026-12-15",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
