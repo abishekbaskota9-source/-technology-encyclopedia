@@ -36313,7 +36313,9 @@
     "pricing": "Documentation is public; hardware, cloud GPU capacity and enterprise support may incur costs.",
     "evidence": [
       "https://docs.nvidia.com/tensorrt-llm/index.html",
-      "https://docs.nvidia.com/tensorrt/"
+      "https://docs.nvidia.com/tensorrt/",
+      "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html",
+      "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/tensorrtllm_backend/README.html"
     ],
     "tags": [
       "NVIDIA",
@@ -36323,10 +36325,10 @@
       "quantization",
       "model serving"
     ],
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
-    "verificationNotes": "NVIDIA documentation describes TensorRT-LLM architecture and Python/C++ APIs, quantization and runtime components. Performance depends on model, GPU, software version and workload; vendor documentation is not an independent benchmark.",
-    "verificationLevel": "Automated URL check — content not manually reviewed",
+    "status": "Verified",
+    "lastChecked": "2026-12-16",
+    "verificationNotes": "Manually re-reviewed NVIDIA's current TensorRT-LLM official documentation and Triton deployment guidance on 2026-12-16. Confirms Python/C++ runtimes, model support, quantization, multi-GPU execution and serving workflows. NVIDIA's current Triton guide notes that the legacy engine-build workflow is deprecated in favour of the modern LLM API/PyTorch backend; implementation instructions must be version-pinned. Hardware and compute costs are separate from public documentation.",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:51+00:00",
       "httpStatus": 200,
@@ -36443,7 +36445,9 @@
       "https://reference.opcfoundation.org/specs/OPC-10000-1/full",
       "https://reference.opcfoundation.org/specs/OPC-10000-1/4.2",
       "https://profiles.opcfoundation.org/document/1",
-      "https://webstore.iec.ch/en/publication/81514"
+      "https://webstore.iec.ch/en/publication/81514",
+      "https://profiles.opcfoundation.org/document/15",
+      "https://reference.opcfoundation.org/specs/OPC-10000-14/full"
     ],
     "tags": [
       "OPC UA",
@@ -36456,9 +36460,9 @@
       "OT security",
       "information models"
     ],
-    "verificationNotes": "Manual review performed 2026-12-15 against OPC Foundation's official reference and IEC 62541-2:2026 catalogue entry. OPC UA is an industrial interoperability specification family; security features are defined across specification parts and deployment profiles. IEC 62541-2:2026 specifically documents the OPC UA security model. Check edition and companion specifications before implementation.",
+    "verificationNotes": "Re-reviewed OPC Foundation's current Part 1 catalogue and official Part 14 specification. The OPC UA specification family includes security, information modelling, services, PubSub and role-based security parts. PubSub Part 14 version 1.05.06 is listed as released 2025-10-31. This parent entry is a reference to the specification family; consult individual parts and conformance profiles for implementation detail.",
     "status": "Verified",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-16",
     "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:52+00:00",
@@ -36616,5 +36620,78 @@
     "status": "Verified",
     "lastChecked": "2026-12-15",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-745",
+    "name": "OPC UA Part 14 — PubSub Specification",
+    "department": "industry",
+    "subcategory": "Industrial interoperability; IIoT; PubSub; industrial messaging; OT security",
+    "type": "Official industrial communication specification",
+    "url": "https://reference.opcfoundation.org/specs/OPC-10000-14/full",
+    "docs": "https://reference.opcfoundation.org/specs/OPC-10000-14/full",
+    "description": "OPC Foundation's Part 14 specification defines the OPC UA publish-subscribe communication model that complements the client-server services model, including PubSub configuration, transport mappings and message encodings.",
+    "uses": "Distribute industrial data and events from OPC UA information sources to subscribers on device networks and IT/analytics systems; design PubSub messaging over supported transport mappings; apply message signing/encryption and SecurityGroup/key-service concepts where supported.",
+    "audience": "OT architects, automation engineers, PLC/SCADA vendors, industrial software developers, IIoT platform teams and system integrators",
+    "industry": "Manufacturing; industrial automation; energy and utilities; process industries; industrial IoT",
+    "organizationType": "Industry standards foundation and specification publisher",
+    "access": "Public online reference page; formal implementation, licensing and conformance requirements must be checked against OPC Foundation terms and relevant profiles.",
+    "pricing": "No price shown on the reviewed online specification page; do not assume certification or all related services are free.",
+    "evidence": [
+      "https://reference.opcfoundation.org/specs/OPC-10000-14/full",
+      "https://profiles.opcfoundation.org/document/15",
+      "https://reference.opcfoundation.org/specs/OPC-10000-14/5.3.5"
+    ],
+    "tags": [
+      "OPC UA",
+      "PubSub",
+      "OPC Foundation",
+      "IIoT",
+      "industrial messaging",
+      "MQTT",
+      "AMQP",
+      "UDP",
+      "message security",
+      "SecurityGroup"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-16",
+    "verificationLevel": "Manual primary-source review",
+    "verificationNotes": "Reviewed the OPC Foundation full Part 14 reference and its official profile catalogue. The catalogue lists released version 1.05.06 dated 2025-10-31. Part 14 specifies PubSub, transport mappings and message security choices (none, signing, or signing plus encryption); deployment capabilities depend on selected profiles, transport mapping and implementation. The online reference is not a substitute for checking the applicable conformance profile."
+  },
+  {
+    "id": "electrical-839",
+    "name": "SEL-751 Feeder Protection Relay — Official Documentation and IEC 61850 Conformance",
+    "department": "electrical",
+    "subcategory": "Power system protection; feeder relays; IEC 61850; digital substations; arc-flash protection",
+    "type": "Industrial protection relay product and official technical documentation",
+    "url": "https://selinc.com/products/751/docs/",
+    "docs": "https://selinc.com/products/751/docs/",
+    "description": "Schweitzer Engineering Laboratories' official documentation hub for the SEL-751 feeder protection relay, including instruction manuals, datasheets, case studies and IEC 61850 implementation/conformance documents.",
+    "uses": "Research feeder protection and automation functions; review relay configuration and commissioning documentation; examine IEC 61850 Edition 1/2 server interface MICS, PICS and PIXIT materials; study application notes for protection and arc-flash mitigation.",
+    "audience": "Protection and control engineers, utility engineers, substation designers, commissioning teams, industrial power engineers and system integrators",
+    "industry": "Electric utilities; transmission and distribution; industrial power systems; renewable energy and substations",
+    "organizationType": "Electrical protection and automation equipment manufacturer",
+    "access": "Public product documentation hub; individual manuals and certificates may be downloadable subject to vendor site terms.",
+    "pricing": "No public product price shown on the reviewed documentation page; procurement is quotation/distributor based.",
+    "evidence": [
+      "https://selinc.com/products/751/docs/",
+      "https://selinc.com/products/751/"
+    ],
+    "tags": [
+      "SEL",
+      "SEL-751",
+      "feeder protection",
+      "protection relay",
+      "IEC 61850",
+      "MICS",
+      "PICS",
+      "PIXIT",
+      "substation automation",
+      "arc flash"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-16",
+    "verificationLevel": "Manual primary-source review",
+    "verificationNotes": "Reviewed SEL's official SEL-751 documentation index, which lists its instruction manual, datasheet and IEC 61850 Edition 1/2 conformance statements including MICS, PICS and PIXIT. This is product-specific vendor documentation, not a substitute for a protection study, settings coordination, local grid code or project-specific relay testing."
   }
 ]
