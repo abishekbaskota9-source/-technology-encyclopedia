@@ -19,9 +19,9 @@
 | URL reachable; content not manually reviewed | 1,154 |
 | Access restricted; not verified | 98 |
 | Needs attention; not verified | 76 |
-| Duplicate IDs found in this audit | 0 (existing prior audit value; no full duplicate scan rerun) |
-| Duplicate canonical URLs found in this audit | 0 (existing prior audit value; no full duplicate scan rerun) |
-| Missing core fields | Not re-audited in this run |
+| Duplicate IDs found in this audit | 0 (fresh full scan) |
+| Duplicate canonical URLs found in this audit | 0 (fresh normalization and full scan) |
+| Missing required core fields (id, name, department, url, description, status, lastChecked) | 0 (fresh full scan) |
 
 Department totals, recalculated from the fetched JSON:
 
@@ -55,10 +55,10 @@ Pricing: the library is Apache-2.0 open source; infrastructure, hosted inference
 
 ## Unresolved items
 
-- No fresh manual verification was performed for the other 1,328? No: 1,328? The dataset contains 1,338 total, of which 10 are manually verified; therefore 1,328 remain outside the manually verified category.
+- The dataset contains 1,338 records; 10 are manually verified, leaving 1,328 outside the manually verified category.
 - The 1,154 URL-reachable records still have content marked as not manually reviewed.
 - 98 access-restricted and 76 needs-attention records remain unverified.
-- This run did not execute a fresh full duplicate-URL/ID scan or full required-field audit.
+- Optional enrichment fields (pricing, docs, evidence, intended users, organization type) were not exhaustively audited across the full dataset.
 - No website deployment status was checked in this run.
 
 ## Next steps
