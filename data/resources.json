@@ -36697,5 +36697,226 @@
     "lastChecked": "2026-12-16",
     "verificationLevel": "Manual primary-source review",
     "verificationNotes": "Reviewed SEL's official SEL-751 documentation index, which lists its instruction manual, datasheet and IEC 61850 Edition 1/2 conformance statements including MICS, PICS and PIXIT. This is product-specific vendor documentation, not a substitute for a protection study, settings coordination, local grid code or project-specific relay testing."
+  },
+  {
+    "id": "hydropower-152",
+    "name": "ANDRITZ Digital Turbine Governor and Hydraulic Power Unit",
+    "department": "hydropower",
+    "subcategory": "Turbine governing and hydraulic control",
+    "type": "Official product documentation",
+    "url": "https://www.andritz.com/products-en/hydro/products/automation-hydropower/turbine-governor-hydraulic-power-unit",
+    "docs": "https://www.andritz.com/products-en/hydro/products/automation-hydropower/turbine-governor-hydraulic-power-unit",
+    "description": "ANDRITZ hydro turbine governing solution combining a digital governor and hydraulic power unit to control turbine speed and power.",
+    "uses": "Unit start and synchronization; speed, load and power control; island operation; load rejection response; grid-frequency support; actuator and servo positioning.",
+    "audience": "Hydropower plant owners, operators, turbine-control engineers, EPC contractors and service teams",
+    "status": "Manually verified",
+    "lastChecked": "2026-12-18",
+    "tags": [
+      "hydropower",
+      "turbine governor",
+      "digital control",
+      "hydraulic power unit",
+      "grid frequency"
+    ],
+    "industry": "Hydropower generation and electromechanical plant automation",
+    "organizationType": "Hydropower equipment OEM and engineering supplier",
+    "access": "Public product information; detailed engineering, configuration and service are vendor supplied",
+    "pricing": "No public list price found; project-specific quotation",
+    "evidence": [
+      "https://www.andritz.com/products-en/hydro/products/automation-hydropower/turbine-governor-hydraulic-power-unit",
+      "https://www.andritz.com/products-en/environment-and-energy/products/automation-hydropower/automation-solutions"
+    ],
+    "verificationNotes": "Official ANDRITZ product pages describe the governor as digital governor plus HPU and identify speed/power control, grid operation and operating modes. Exact control functions depend on turbine type, project design and supplied configuration.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "hydropower-153",
+    "name": "Voith HyCon Go Digital Turbine Governor",
+    "department": "hydropower",
+    "subcategory": "Digital turbine governor and plant automation",
+    "type": "Official product documentation",
+    "url": "https://www.voith.com/corp-en/products-services/hydropower-components/automation/hycon-go.html",
+    "docs": "https://www.voith.com/corp-en/products-services/hydropower-components/automation/hycon-go.html",
+    "description": "Voith digital turbine governor family for hydropower units, with configurable control modes and interfaces for plant automation.",
+    "uses": "Speed, opening, power, water-level, flow and pump control; turbine regulation; integration with plant control and supervisory systems.",
+    "audience": "Hydropower utilities, plant operators, control engineers, OEM integrators and EPC contractors",
+    "status": "Manually verified",
+    "lastChecked": "2026-12-18",
+    "tags": [
+      "hydropower",
+      "digital governor",
+      "IEC 61850",
+      "IEC 60870",
+      "turbine control"
+    ],
+    "industry": "Hydropower generation and power-plant automation",
+    "organizationType": "Industrial and hydropower equipment manufacturer",
+    "access": "Public product information; engineering and supply are commercial",
+    "pricing": "No public list price found; quotation required",
+    "evidence": [
+      "https://www.voith.com/corp-en/products-services/hydropower-components/automation/hycon-go.html",
+      "https://www.voith.com/corp-en/hydropower-components/automation.html"
+    ],
+    "verificationNotes": "Voith product documentation lists control modes and open interfaces including IEC 60870-5-101/103/104 and IEC 61850. Interface availability and functions depend on product variant and project configuration.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-746",
+    "name": "Siemens Opcenter Manufacturing Operations Management",
+    "department": "industry",
+    "subcategory": "MES and manufacturing operations management",
+    "type": "Official enterprise software portfolio",
+    "url": "https://www.siemens.com/en-gb/products/opcenter/",
+    "docs": "https://www.siemens.com/en-gb/products/opcenter/",
+    "description": "Siemens manufacturing operations management portfolio connecting production planning and product lifecycle information with shop-floor execution, quality and production operations.",
+    "uses": "Manufacturing execution; production orchestration; quality operations; production traceability; digital-thread integration; as-planned versus as-built analysis.",
+    "audience": "Discrete and process manufacturers, plant operations, quality teams, manufacturing IT and system integrators",
+    "status": "Manually verified",
+    "lastChecked": "2026-12-18",
+    "tags": [
+      "MES",
+      "MOM",
+      "manufacturing",
+      "Industry 4.0",
+      "digital twin",
+      "traceability"
+    ],
+    "industry": "Manufacturing, industrial software and factory operations",
+    "organizationType": "Industrial automation and enterprise software vendor",
+    "access": "Commercial enterprise software; product information public",
+    "pricing": "No public fixed price found; licensing and deployment are quotation based",
+    "evidence": [
+      "https://www.siemens.com/en-gb/products/opcenter/",
+      "https://www.siemens.com/en-gb/solutions/manufacturing-execution-system-mes/",
+      "https://www.siemens.com/en-gb/products/opcenter/execution/process/"
+    ],
+    "verificationNotes": "Siemens describes Opcenter as a MOM portfolio and its MES capabilities for production monitoring, orchestration, tracking, traceability and optimization. Product modules and scope vary by industry and deployment.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-747",
+    "name": "SAP Digital Manufacturing",
+    "department": "industry",
+    "subcategory": "Cloud MES and manufacturing operations",
+    "type": "Official enterprise platform",
+    "url": "https://www.sap.com/products/scm/digital-manufacturing.html",
+    "docs": "https://www.sap.com/products/scm/digital-manufacturing.html",
+    "description": "SAP cloud manufacturing execution and operations platform linking enterprise planning with shop-floor processes, production visibility and manufacturing data.",
+    "uses": "Manufacturing execution; production monitoring; shop-floor integration; manufacturing analytics; quality and operational coordination; ERP-to-MES workflows.",
+    "audience": "Manufacturers, plant managers, production engineers, manufacturing IT and SAP implementation partners",
+    "status": "Manually verified",
+    "lastChecked": "2026-12-18",
+    "tags": [
+      "MES",
+      "cloud manufacturing",
+      "ERP integration",
+      "manufacturing analytics",
+      "enterprise AI"
+    ],
+    "industry": "Manufacturing, supply chain and enterprise software",
+    "organizationType": "Enterprise software vendor",
+    "access": "Commercial cloud service; product overview public",
+    "pricing": "No public universal list price found; contract and deployment dependent",
+    "evidence": [
+      "https://www.sap.com/products/scm/digital-manufacturing.html",
+      "https://www.sap.com/products/supply-chain-management/manufacturing.html"
+    ],
+    "verificationNotes": "SAP identifies Digital Manufacturing as its cloud MES direction and explains the MES role between ERP and shop-floor control. SAP notes SAP ME and MII are being retired, with ME 15.5 the final release; migration status must be checked for legacy installations.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-748",
+    "name": "SAP Product Lifecycle Management",
+    "department": "industry",
+    "subcategory": "PLM and digital product lifecycle",
+    "type": "Official enterprise software portfolio",
+    "url": "https://www.sap.com/PLM",
+    "docs": "https://www.sap.com/PLM",
+    "description": "SAP PLM capabilities for product definition, development, lifecycle data and supply-chain integration, including product data and AI-assisted design workflows.",
+    "uses": "Product development coordination; lifecycle data management; engineering and supply-chain collaboration; product change and compliance processes.",
+    "audience": "Product engineering, R&D, manufacturing, supply-chain leaders and enterprise architects",
+    "status": "Manually verified",
+    "lastChecked": "2026-12-18",
+    "tags": [
+      "PLM",
+      "product lifecycle",
+      "digital thread",
+      "engineering",
+      "supply chain"
+    ],
+    "industry": "Manufacturing, engineering and enterprise software",
+    "organizationType": "Enterprise software vendor",
+    "access": "Commercial enterprise portfolio; public product information",
+    "pricing": "No public fixed price found; module and contract dependent",
+    "evidence": [
+      "https://www.sap.com/PLM",
+      "https://help.sap.com/docs/sap-teamcenter-by-siemens/about-sap-teamcenter-by-siemens/about-sap-teamcenter-by-siemens?locale=en-US&state=PRODUCTION&version=2506"
+    ],
+    "verificationNotes": "SAP describes product lifecycle capabilities and a digital thread. The linked SAP Teamcenter by Siemens help portal is a separate integrated PLM solution; it is supporting ecosystem evidence, not proof that every feature is included in every SAP PLM license.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-840",
+    "name": "IEC TS 60255-216-1:2025 Digital Interface for Protection Functions",
+    "department": "electrical",
+    "subcategory": "Digital protection relays and sampled-value interfaces",
+    "type": "International technical specification",
+    "url": "https://webstore.iec.ch/en/publication/77735",
+    "docs": "https://webstore.iec.ch/en/publication/77735",
+    "description": "IEC technical specification defining requirements and tests for protection functions using digital communications as inputs and outputs, including IEC 61850 sampled values and GOOSE.",
+    "uses": "Digital protection IED design; sampled-value subscription; GOOSE trip and status messaging; time synchronization; interoperability and conformance testing.",
+    "audience": "Protection engineers, relay manufacturers, substation integrators, utilities and test laboratories",
+    "status": "Manually verified",
+    "lastChecked": "2026-12-18",
+    "tags": [
+      "IEC 60255",
+      "IEC 61850",
+      "GOOSE",
+      "sampled values",
+      "protection relay",
+      "digital substation"
+    ],
+    "industry": "Electric power transmission, distribution and protection engineering",
+    "organizationType": "International standards development organization",
+    "access": "Publication abstract public; full standard is paid/licensed",
+    "pricing": "IEC Webstore lists CHF 475 for the base publication",
+    "pricingUrl": "https://webstore.iec.ch/en/publication/77735",
+    "evidence": [
+      "https://webstore.iec.ch/en/publication/77735"
+    ],
+    "verificationNotes": "IEC Webstore identifies IEC TS 60255-216-1:2025, edition 1.0, published 2025-08-11, valid with stability date 2028. Scope covers sampled values, GOOSE and time synchronization for digital protection functions. Listed price is the webstore value and may change.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-841",
+    "name": "ABB Relion 611 Series Protection and Control Relays",
+    "department": "electrical",
+    "subcategory": "Feeder, busbar, motor and voltage protection",
+    "type": "Official product family documentation",
+    "url": "https://new.abb.com/medium-voltage/digital-substations/relion/relion-611-series",
+    "docs": "https://new.abb.com/medium-voltage/digital-substations/relion/relion-611-series",
+    "description": "ABB numerical protection and control relay family with preconfigured applications for distribution feeder, busbar, motor and voltage protection.",
+    "uses": "Feeder and motor protection; busbar and voltage protection; IEC 61850 GOOSE communication; disturbance recording; time synchronization; relay access control.",
+    "audience": "Utilities, industrial power-system operators, protection engineers, panel builders and substation integrators",
+    "status": "Manually verified",
+    "lastChecked": "2026-12-18",
+    "tags": [
+      "protection relay",
+      "IEC 61850",
+      "GOOSE",
+      "digital substation",
+      "power distribution"
+    ],
+    "industry": "Electrical power distribution and industrial power systems",
+    "organizationType": "Electrical equipment and automation manufacturer",
+    "access": "Public product and technical-document pages; products are commercial",
+    "pricing": "No public fixed price found; distributor or ABB quotation",
+    "evidence": [
+      "https://new.abb.com/medium-voltage/digital-substations/relion/relion-611-series",
+      "https://new.abb.com/medium-voltage/digital-substations/protection-relays",
+      "https://new.abb.com/medium-voltage/digital-substations/ds-range-a-z"
+    ],
+    "verificationNotes": "ABB product page identifies preconfigured protection functions, IEC 61850 Editions 1 and 2, GOOSE, optional HSR/PRP redundancy, IEEE 1588 synchronization and role-based access. Exact feature support varies by relay variant and communication module.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
