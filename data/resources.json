@@ -30058,11 +30058,11 @@
     "type": "Framework / guidance",
     "url": "https://www.nist.gov/itl/ai-risk-management-framework",
     "docs": "https://airc.nist.gov/airmf-resources/airmf/",
-    "description": "NIST framework and implementation resources for managing risks to people, organizations and society across the AI lifecycle.",
+    "description": "NIST voluntary AI risk-management framework and implementation resources for managing risks to people, organizations and society across the AI lifecycle. The NIST page also notes the framework revision and the 2026 concept note for a Trustworthy AI in Critical Infrastructure profile.",
     "uses": "Structure AI governance, map and assess AI risks, and plan controls for trustworthy AI systems.",
     "audience": "AI developers, risk teams, auditors, public agencies and enterprise governance teams",
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
+    "status": "Verified",
+    "lastChecked": "2026-12-19",
     "tags": [
       "AI RMF",
       "AI safety",
@@ -30076,9 +30076,10 @@
     "pricing": "Framework is publicly available; no product price stated.",
     "evidence": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
-      "https://airc.nist.gov/airmf-resources/airmf/"
+      "https://airc.nist.gov/airmf-resources/airmf/",
+      "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
     ],
-    "verificationNotes": "Official NIST AI RMF page and AI Resource Center reviewed; NIST states the framework is voluntary and that a revision is in progress.",
+    "verificationNotes": "Re-reviewed the official NIST AI RMF page on 2026-12-19. NIST states AI RMF 1.0 is voluntary and is being revised; the same page reports a concept note released 2026-04-07 for a Trustworthy AI in Critical Infrastructure profile. The concept note is not a finalized profile or binding rule.",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:44+00:00",
       "httpStatus": 200,
@@ -30086,7 +30087,7 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     },
-    "verificationLevel": "Automated URL check — content not manually reviewed"
+    "verificationLevel": "Manual primary-source review"
   },
   {
     "id": "verified-20261201-002",
@@ -35952,7 +35953,8 @@
     "pricing": "No charge stated for the public report",
     "evidence": [
       "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
-      "https://doi.org/10.6028/NIST.AI.600-1"
+      "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf",
+      "https://www.nist.gov/itl/ai-risk-management-framework"
     ],
     "tags": [
       "NIST",
@@ -35963,9 +35965,9 @@
       "risk management",
       "evaluation"
     ],
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
-    "verificationNotes": "Manually reviewed the official NIST publication record and NIST AI 600-1 DOI landing record on 2026-12-09. The source identifies this as a cross-sector Generative AI profile accompanying AI RMF 1.0. Scope supports lifecycle risk identification, measurement and management; it is voluntary guidance, not a certification or law.",
+    "status": "Verified",
+    "lastChecked": "2026-12-19",
+    "verificationNotes": "Re-reviewed the official NIST publication page and NIST AI 600-1 PDF on 2026-12-19. NIST identifies this as a cross-sector Generative AI profile accompanying AI RMF 1.0, published 2024-07-26. It is voluntary risk-management guidance, not a certification or law.",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:51+00:00",
       "httpStatus": 200,
@@ -35973,7 +35975,7 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     },
-    "verificationLevel": "Automated URL check — content not manually reviewed"
+    "verificationLevel": "Manual primary-source review"
   },
   {
     "id": "industry-740",
@@ -36043,9 +36045,9 @@
       "protection and control",
       "communications"
     ],
-    "status": "URL reachable",
-    "lastChecked": "2026-12-14",
-    "verificationNotes": "IEC Webstore record identifies IEC TR 61850-1-1:2026, edition 1.0, publication date 2026-02-26, scope and listed price. Catalogue record supports the report's identity and abstract; engineering designs require the full standard series and applicable utility rules.",
+    "status": "Verified",
+    "lastChecked": "2026-12-19",
+    "verificationNotes": "Re-reviewed the IEC Webstore primary catalogue on 2026-12-19. It identifies IEC TR 61850-1-1:2026, corrected version 2026-02, edition 1.0, publication date 2026-02-26, scope and CHF 260 listed price. This is a technical report; full engineering designs require the relevant normative parts and local utility requirements.",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:51+00:00",
       "httpStatus": 206,
@@ -36053,7 +36055,7 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     },
-    "verificationLevel": "Automated URL check — content not manually reviewed"
+    "verificationLevel": "Manual primary-source review"
   },
   {
     "id": "cloud-019",
@@ -36917,6 +36919,108 @@
       "https://new.abb.com/medium-voltage/digital-substations/ds-range-a-z"
     ],
     "verificationNotes": "ABB product page identifies preconfigured protection functions, IEC 61850 Editions 1 and 2, GOOSE, optional HSR/PRP redundancy, IEEE 1588 synchronization and role-based access. Exact feature support varies by relay variant and communication module.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "ai-332",
+    "name": "TorchAO — PyTorch-Native Model Optimization and Quantization",
+    "department": "ai",
+    "subcategory": "AI chips, accelerators, model optimization and inference",
+    "type": "Open-source developer library",
+    "url": "https://docs.pytorch.org/ao/",
+    "docs": "https://docs.pytorch.org/ao/stable/api_reference/api_ref_quantization.html",
+    "repository": "https://github.com/pytorch/ao",
+    "description": "PyTorch-native library for custom data types and model optimizations, including quantization and sparsification of weights, gradients, optimizers and activations for training and inference.",
+    "uses": "Optimize model memory footprint and compute; apply INT4, INT8 and FP8 quantization workflows; prepare models for accelerator-aware training and serving.",
+    "audience": "ML engineers, inference engineers, AI researchers and PyTorch developers",
+    "industry": "Artificial intelligence, semiconductor acceleration and software infrastructure",
+    "organizationType": "Open-source software project and developer ecosystem",
+    "access": "Public documentation and source repository; hardware/backend compatibility varies by workflow",
+    "pricing": "Open-source library; accelerator hardware and compute are separate costs",
+    "evidence": [
+      "https://docs.pytorch.org/ao/",
+      "https://docs.pytorch.org/ao/stable/api_reference/api_ref_quantization.html",
+      "https://docs.pytorch.org/ao/stable/contributing/quantization_overview.html",
+      "https://github.com/pytorch/ao"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-19",
+    "tags": [
+      "PyTorch",
+      "torchao",
+      "quantization",
+      "INT4",
+      "INT8",
+      "FP8",
+      "inference optimization",
+      "model compression"
+    ],
+    "verificationNotes": "Official torchao documentation describes native PyTorch training-to-serving optimization and quantization APIs. PyTorch's legacy quantization documentation directs users to torchao for ongoing quantization development. Performance depends on model, hardware, kernels and configuration.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "hydropower-154",
+    "name": "IEC 61850-7-410:2026 — Hydroelectric Power Plant Information Model",
+    "department": "hydropower",
+    "subcategory": "Hydropower plant automation, monitoring and control",
+    "type": "IEC international standard",
+    "url": "https://webstore.iec.ch/en/publication/67492",
+    "docs": "https://webstore.iec.ch/en/publication/67492",
+    "description": "IEC 61850 domain information model defining logical node classes for hydroelectric power stations and selected steam and gas turbine applications; for hydropower, scope covers the entire power-station automation system.",
+    "uses": "Structure interoperable plant automation models for turbine, generator, electrical, mechanical and plant-level monitoring/control functions; align IED and control-system data models.",
+    "audience": "Hydropower owners, plant automation engineers, turbine-generator OEMs, control-system integrators and utility engineers",
+    "industry": "Hydropower generation, pumped storage, power utilities and industrial automation",
+    "organizationType": "International electrotechnical standards organization",
+    "access": "IEC Webstore catalogue is public; full standard requires licensed purchase",
+    "pricing": "CHF 475 listed on the official IEC publication page; confirm current checkout price and licensing",
+    "evidence": [
+      "https://webstore.iec.ch/en/publication/67492",
+      "https://webstore.iec.ch/en/publication/67697"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-19",
+    "tags": [
+      "hydropower",
+      "IEC 61850",
+      "logical nodes",
+      "plant automation",
+      "turbine control",
+      "generator control",
+      "SCADA"
+    ],
+    "verificationNotes": "Official IEC page identifies the valid third edition published 2026-07-16. It supersedes the 2012 edition and 2015 amendment. The 2026 edition revises logical-node modelling; this is an information model standard, not a turbine-control product.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "hydropower-155",
+    "name": "IEC TR 61850-7-510:2021 — Hydropower Plant Modelling Concepts and Guidelines",
+    "department": "hydropower",
+    "subcategory": "Hydropower SCADA, plant control and information modelling",
+    "type": "IEC technical report",
+    "url": "https://webstore.iec.ch/en/publication/67697",
+    "docs": "https://webstore.iec.ch/en/publication/67697",
+    "description": "IEC technical report explaining how logical nodes from IEC 61850-7-410 and related IEC 61850 parts can be applied to model complex power-plant control functions, including variable-speed pumped-storage plants.",
+    "uses": "Translate IEC 61850 logical-node concepts into plant-level and process-control data models; guide hydro plant information structuring and data exchange.",
+    "audience": "Hydropower automation engineers, SCADA architects, control-system integrators, plant owners and OEM engineering teams",
+    "industry": "Hydropower, pumped-storage generation, utility automation and industrial control",
+    "organizationType": "International electrotechnical standards organization",
+    "access": "IEC Webstore catalogue is public; full report requires licensed access",
+    "pricing": "Price not confirmed from the reviewed official result; check IEC Webstore before purchase",
+    "evidence": [
+      "https://webstore.iec.ch/en/publication/67697",
+      "https://webstore.iec.ch/en/publication/67492"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-19",
+    "tags": [
+      "IEC 61850",
+      "hydropower",
+      "SCADA",
+      "logical nodes",
+      "pumped storage",
+      "plant automation"
+    ],
+    "verificationNotes": "Official IEC Webstore abstract states the report explains application of IEC 61850-7-410 logical nodes and related series documents to complex plant control functions, including variable-speed pumped storage. The report is guidance, not a standalone normative product specification.",
     "verificationLevel": "Manual primary-source review"
   }
 ]
