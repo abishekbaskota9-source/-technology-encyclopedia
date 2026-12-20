@@ -31521,33 +31521,37 @@
   },
   {
     "id": "industry-007",
-    "name": "NIST SP 800-82 Rev. 4 Initial Public Draft",
+    "name": "NIST SP 800-82 Rev. 4 — Guide to Operational Technology Security (Initial Public Draft)",
     "department": "industry",
-    "subcategory": "Operational technology cybersecurity",
-    "type": "Government technical guidance",
+    "subcategory": "OT cybersecurity, PLC, DCS, SCADA and industrial control systems",
+    "type": "Government technical guidance — initial public draft",
     "url": "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
     "docs": "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
-    "description": "Initial public draft of NIST guidance for securing operational technology while addressing safety, reliability and performance requirements across industrial control, building automation, transport, water and other OT environments.",
-    "uses": "Review evolving OT security architecture, asset management, monitoring, zero-trust principles and risk controls.",
-    "audience": "OT security architects, industrial cybersecurity teams and critical-infrastructure operators",
-    "status": "Needs attention — manual review",
-    "lastChecked": "2026-12-14",
+    "description": "NIST's initial public draft revision of its operational technology security guide, addressing protection of systems that monitor or directly control physical processes.",
+    "uses": "Assess OT security architecture and risk; review ICS/PLC/DCS/SCADA threats and safeguards; inform industrial network segmentation, remote access, asset management and OT security programs.",
+    "audience": "Manufacturers, utilities, water and wastewater operators, transport operators, OT security teams, system integrators and risk managers",
+    "status": "Draft — manually verified",
+    "lastChecked": "2026-12-20",
     "tags": [
-      "NIST",
       "OT security",
       "ICS",
+      "PLC",
+      "DCS",
       "SCADA",
-      "zero trust"
+      "industrial cybersecurity",
+      "critical infrastructure",
+      "NIST"
     ],
-    "industry": "Industrial cybersecurity and critical infrastructure",
-    "organizationType": "National standards and technology institute",
-    "access": "Public official publication or documentation; some standards and reports may require purchase or registration",
-    "pricing": "Not stated in the reviewed source; access conditions vary by publication",
+    "industry": "Manufacturing, energy, utilities, water, transportation, building automation and critical infrastructure",
+    "organizationType": "National standards and technology research institute",
+    "access": "Public draft and public-comment materials",
+    "pricing": "Free",
     "evidence": [
       "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
-      "https://www.nist.gov/news-events/news/2026/09/guide-operational-technology-ot-security-nist-requests-comments-draft-sp"
+      "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+      "https://csrc.nist.gov/projects/operational-technology-security/publications"
     ],
-    "verificationNotes": "NIST publication page identifies this as the September 2026 initial public draft, with scope and revision changes. Draft status retained.",
+    "verificationNotes": "NIST's OT Security publications page lists SP 800-82 Rev. 4 as Draft, released 2026-09-21. Rev. 3 remains a separate final publication. The Rev. 4 item is an initial public draft and must not be represented as final. The initial draft's public-comment deadline was 2026-11-30.",
     "urlCheck": {
       "checkedAt": "2026-12-14T19:30:46+00:00",
       "httpStatus": null,
@@ -31555,7 +31559,7 @@
       "result": "error",
       "note": "TimeoutError: The read operation timed out"
     },
-    "verificationLevel": "Not verified"
+    "verificationLevel": "Manual primary-source review"
   },
   {
     "id": "industry-008",
@@ -37021,6 +37025,74 @@
       "plant automation"
     ],
     "verificationNotes": "Official IEC Webstore abstract states the report explains application of IEC 61850-7-410 logical nodes and related series documents to complex plant control functions, including variable-speed pumped storage. The report is guidance, not a standalone normative product specification.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "ai-333",
+    "name": "NIST AI RMF Profile on Trustworthy AI in Critical Infrastructure — Concept Note",
+    "department": "ai",
+    "subcategory": "AI governance, safety and critical-infrastructure risk",
+    "type": "Government research project and technical guidance",
+    "url": "https://www.nist.gov/programs-projects/concept-note-ai-rmf-profile-trustworthy-ai-critical-infrastructure",
+    "docs": "https://www.nist.gov/programs-projects/concept-note-ai-rmf-profile-trustworthy-ai-critical-infrastructure",
+    "description": "NIST project developing a sector-focused AI Risk Management Framework profile to guide critical-infrastructure operators on trustworthy AI-enabled capabilities across IT, OT and industrial control environments.",
+    "uses": "Translate AI lifecycle risk-management practices into critical-infrastructure contexts; define trustworthiness requirements for operators, developers, vendors and supply chains; inform responsible AI agent and tool deployment in high-stakes infrastructure.",
+    "audience": "Critical-infrastructure operators, utilities, manufacturing and transport organizations, AI developers, regulators, risk managers and supply-chain partners",
+    "industry": "Artificial intelligence, energy, manufacturing, transportation, utilities and critical infrastructure",
+    "organizationType": "National standards and technology research institute",
+    "access": "Public project page and concept note; NIST invites participation through its Community of Interest",
+    "pricing": "Free public guidance and project participation",
+    "evidence": [
+      "https://www.nist.gov/programs-projects/concept-note-ai-rmf-profile-trustworthy-ai-critical-infrastructure",
+      "https://www.nist.gov/itl/ai-risk-management-framework"
+    ],
+    "status": "Ongoing project — manually verified",
+    "lastChecked": "2026-12-20",
+    "tags": [
+      "AI RMF",
+      "AI governance",
+      "critical infrastructure",
+      "AI safety",
+      "IT",
+      "OT",
+      "ICS",
+      "AI agents"
+    ],
+    "verificationNotes": "NIST project page says the concept note was created April 6, 2026 and updated July 17, 2026; project status is Ongoing. It describes a profile in development, not a finalized standard or certification. The page explicitly covers AI across IT, OT and ICS and calls for stakeholder input.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-842",
+    "name": "NIST TN 2217 — IEC 61850 Profile for Distributed Energy Resources Supporting IEEE 1547",
+    "department": "electrical",
+    "subcategory": "Smart grid, DER integration, IEC 61850 and grid automation",
+    "type": "Government technical note and interoperability profile",
+    "url": "https://www.nist.gov/publications/iec-61850-profile-distributed-energy-resources-supporting-ieee-1547",
+    "docs": "https://www.nist.gov/publications/iec-61850-profile-distributed-energy-resources-supporting-ieee-1547",
+    "description": "NIST technical note defining an IEC 61850 profile that maps IEEE 1547 distributed-energy-resource grid-support requirements to a selected subset of IEC 61850 data objects and attributes.",
+    "uses": "Integrate inverter-based DERs with IEC 61850 power-system automation; reduce model complexity; support interoperable engineering, testing and maintenance of protection, automation and control systems.",
+    "audience": "Power-system protection engineers, DER inverter vendors, utilities, microgrid developers, substation integrators and test laboratories",
+    "industry": "Electric power generation, distribution, renewable energy, microgrids and smart grids",
+    "organizationType": "National standards and technology research institute",
+    "access": "Public NIST publication and downloadable technical note",
+    "pricing": "Free",
+    "evidence": [
+      "https://www.nist.gov/publications/iec-61850-profile-distributed-energy-resources-supporting-ieee-1547",
+      "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2217.pdf"
+    ],
+    "status": "Manually verified",
+    "lastChecked": "2026-12-20",
+    "tags": [
+      "IEC 61850",
+      "IEEE 1547",
+      "DER",
+      "smart grid",
+      "grid automation",
+      "renewable integration",
+      "interoperability",
+      "protection"
+    ],
+    "verificationNotes": "NIST publication page identifies TN 2217, published 2022-05-04. The profile maps IEEE 1547 requirements to a defined IEC 61850 data-object subset and includes use cases. It is technical guidance/profile material, not a replacement for purchasing normative IEC and IEEE standards.",
     "verificationLevel": "Manual primary-source review"
   }
 ]
