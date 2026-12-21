@@ -37094,5 +37094,75 @@
     ],
     "verificationNotes": "NIST publication page identifies TN 2217, published 2022-05-04. The profile maps IEEE 1547 requirements to a defined IEC 61850 data-object subset and includes use cases. It is technical guidance/profile material, not a replacement for purchasing normative IEC and IEEE standards.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "ai-334",
+    "name": "OpenTelemetry GenAI Semantic Conventions",
+    "department": "ai",
+    "subcategory": "Generative AI observability, agent telemetry, evaluation and MCP instrumentation",
+    "type": "Open-source technical specification and developer repository",
+    "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+    "docs": "https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs",
+    "description": "OpenTelemetry community-maintained semantic conventions for generative AI operations, agents, model calls, tool execution, retrieval, evaluation, MCP and provider-specific integrations.",
+    "uses": "Standardize traces, metrics and events for LLM inference, agent invocation and planning, tool calls, retrieval, token usage and evaluation; correlate GenAI behavior across observability backends.",
+    "audience": "AI platform engineers, LLM application developers, observability engineers, SRE teams and vendors building GenAI instrumentation",
+    "industry": "Artificial intelligence, enterprise software, cloud observability and developer infrastructure",
+    "organizationType": "Open-source standards and developer tooling project under the OpenTelemetry community",
+    "access": "Public source code and documentation",
+    "pricing": "Free and open source; telemetry storage, processing and observability backends may incur separate costs",
+    "evidence": [
+      "https://github.com/open-telemetry/semantic-conventions-genai",
+      "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md",
+      "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+    ],
+    "status": "Manually verified",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "GenAI",
+      "LLM observability",
+      "AI agents",
+      "MCP",
+      "traces",
+      "metrics",
+      "evaluation",
+      "OpenTelemetry",
+      "tool calls"
+    ],
+    "verificationNotes": "Official OpenTelemetry repository README describes GenAI spans, metrics and events for clients, MCP and provider-specific conventions. Its docs README lists inference, realtime inference, embeddings, agent creation/invocation, planning, tool execution, retrieval and evaluation. Prompt, output, tool-argument/result and memory-content capture is gated by explicit opt-in configuration. Conventions are marked Development; pin versions and check stability before relying on them as a fixed contract.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-749",
+    "name": "ANSI/ISA-62443-2-1-2024 — IACS Asset Owner Security Program Requirements",
+    "department": "industry",
+    "subcategory": "Industrial cybersecurity, OT governance and IACS asset-owner security programs",
+    "type": "Consensus industrial cybersecurity standard",
+    "url": "https://www.isa.org/standard/isa-62443-2-1",
+    "docs": "https://www.isa.org/standards/isa-62443-series-of-standards",
+    "description": "ISA standard specifying security program requirements for owners and operators of industrial automation and control systems, including governance of cyber risk and management of legacy IACS environments.",
+    "uses": "Establish an OT/IACS cybersecurity management program; assign asset-owner responsibilities; manage risk, coordinate supplier requirements and apply compensating measures where legacy systems cannot readily be upgraded.",
+    "audience": "Industrial asset owners, power and utility operators, manufacturing companies, OT cybersecurity leaders, system integrators and compliance teams",
+    "industry": "Manufacturing, electric power generation and distribution, oil and gas, chemicals, transportation, building automation and other IACS-dependent sectors",
+    "organizationType": "International professional standards developer and industrial automation standards body",
+    "access": "Official product page and scope description are public; full standard is commercially licensed",
+    "pricing": "USD 350 list price and USD 280 member price displayed on ISA product page when checked; confirm before purchase",
+    "pricingUrl": "https://www.isa.org/standard/isa-62443-2-1",
+    "evidence": [
+      "https://www.isa.org/standard/isa-62443-2-1",
+      "https://www.isa.org/standards/isa-62443-series-of-standards"
+    ],
+    "status": "Manually verified",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "ISA/IEC 62443",
+      "OT cybersecurity",
+      "IACS",
+      "asset owner",
+      "security program",
+      "legacy systems",
+      "risk management"
+    ],
+    "verificationNotes": "ISA official product page identifies the 2024 edition, describes asset-owner security program requirements, legacy-system compensating measures and supplier coordination, and lists USD 350 / USD 280 member pricing. The ISA series overview explains shared responsibilities of asset owners, product suppliers, integrators and service providers. Pricing is time-sensitive; full normative standard requires purchase. This is the specific Part 2-1 product, distinct from the existing general series overview.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
