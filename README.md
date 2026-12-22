@@ -43,7 +43,7 @@ No license has been selected yet; add one before accepting external contribution
 
 ## Verification status and directory audit
 
-The directory currently contains **1,334 resource records** across ten departments as of 2026-12-14. The latest structural audit found 0 duplicate IDs, 0 duplicate normalized primary URLs and 0 records missing the required core fields checked. **15 records** carry a manual primary-source review marker; the other records are not content-verified merely because their URLs respond. URL-check states are stored separately from content-verification status. See [the 2026-12-14 progress report](./PROGRESS_REPORT_2026-12-14.md) for department counts, new entries, status reconciliation, source evidence, limitations and next steps.
+The directory contains **1,355 resource records** across ten departments as of 2026-12-22. The latest structural audit found 0 duplicate IDs, 0 duplicate normalized primary URLs and 0 records missing the required core fields checked. **5 records** currently carry the explicit `Manual primary-source review` verification level; all other records must not be treated as content-verified merely because their URLs respond. URL-check states are stored separately from content-verification status. See [the 2026-12-22 progress report](./PROGRESS_REPORT_2026-12-22.md) for department counts, additions, updates, source evidence, limitations and next steps.
 
 ## AI development workbench
 
