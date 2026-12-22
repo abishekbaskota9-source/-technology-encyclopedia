@@ -37227,8 +37227,8 @@
       "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md",
       "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
     ],
-    "status": "URL reachable",
-    "lastChecked": "2026-12-21",
+    "status": "Verified",
+    "lastChecked": "2026-12-22",
     "tags": [
       "GenAI",
       "LLM observability",
@@ -37240,8 +37240,8 @@
       "OpenTelemetry",
       "tool calls"
     ],
-    "verificationNotes": "Official OpenTelemetry repository README describes GenAI spans, metrics and events for clients, MCP and provider-specific conventions. Its docs README lists inference, realtime inference, embeddings, agent creation/invocation, planning, tool execution, retrieval and evaluation. Prompt, output, tool-argument/result and memory-content capture is gated by explicit opt-in configuration. Conventions are marked Development; pin versions and check stability before relying on them as a fixed contract.",
-    "verificationLevel": "Automated URL check — content not manually reviewed",
+    "verificationNotes": "Manually reviewed the official OpenTelemetry GenAI semantic-conventions repository and its documentation index. The repository covers GenAI inference, agent creation/invocation/planning, tool execution, retrieval, evaluation and MCP-related instrumentation. The conventions are development-stage; pin versions and confirm stability. Sensitive prompt/output/tool/memory content is opt-in and must be governed carefully.",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-21T10:46:33+00:00",
       "httpStatus": 206,
@@ -37270,8 +37270,8 @@
       "https://www.isa.org/standard/isa-62443-2-1",
       "https://www.isa.org/standards/isa-62443-series-of-standards"
     ],
-    "status": "URL reachable",
-    "lastChecked": "2026-12-21",
+    "status": "Verified",
+    "lastChecked": "2026-12-22",
     "tags": [
       "ISA/IEC 62443",
       "OT cybersecurity",
@@ -37281,8 +37281,8 @@
       "legacy systems",
       "risk management"
     ],
-    "verificationNotes": "ISA official product page identifies the 2024 edition, describes asset-owner security program requirements, legacy-system compensating measures and supplier coordination, and lists USD 350 / USD 280 member pricing. The ISA series overview explains shared responsibilities of asset owners, product suppliers, integrators and service providers. Pricing is time-sensitive; full normative standard requires purchase. This is the specific Part 2-1 product, distinct from the existing general series overview.",
-    "verificationLevel": "Automated URL check — content not manually reviewed",
+    "verificationNotes": "Manually reviewed the ISA official product page and ISA-62443 series overview. Part 2-1:2024 specifies IACS asset-owner security-program requirements, including legacy-system considerations and coordination across asset owners, suppliers and integrators. Full normative text is commercially licensed. The displayed price may change and must be reconfirmed before purchase.",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-21T10:46:33+00:00",
       "httpStatus": 200,
@@ -37290,5 +37290,112 @@
       "result": "reachable",
       "note": "HTTP response received; content relevance not manually reviewed"
     }
+  },
+  {
+    "id": "ai-335",
+    "name": "NVIDIA TensorRT-LLM",
+    "department": "ai",
+    "subcategory": "LLM inference optimization, quantization and GPU serving",
+    "type": "Open-source inference framework and developer platform",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM",
+    "docs": "https://nvidia.github.io/TensorRT-LLM/latest/features/quantization.html",
+    "description": "Open-source library and runtime for optimizing and serving large language and visual-generation models on NVIDIA GPUs, with Python APIs, custom kernels and distributed inference support.",
+    "uses": "Optimize model inference with FP4, FP8, INT8 and weight-activation quantization recipes; deploy single-GPU through multi-node inference; integrate with NVIDIA Dynamo and Triton Inference Server.",
+    "audience": "LLM infrastructure engineers, AI platform teams, inference researchers and developers deploying models on NVIDIA GPU infrastructure",
+    "industry": "AI infrastructure, cloud computing and enterprise software",
+    "organizationType": "GPU vendor and open-source developer platform",
+    "access": "Open-source software and public documentation; compatible NVIDIA GPU required",
+    "pricing": "No framework license fee stated on project repository; compute and hardware costs are separate",
+    "evidence": [
+      "https://github.com/NVIDIA/TensorRT-LLM",
+      "https://nvidia.github.io/TensorRT-LLM/latest/features/quantization.html",
+      "https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/features/quantization.md"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-22",
+    "tags": [
+      "LLM inference",
+      "TensorRT",
+      "quantization",
+      "FP4",
+      "FP8",
+      "INT8",
+      "GPU",
+      "MLOps",
+      "model serving"
+    ],
+    "verificationNotes": "Manual review of NVIDIA's official TensorRT-LLM documentation and repository. Official docs enumerate FP4, FP8, INT8-related and GPTQ/AWQ quantization paths; repository describes optimized LLM and visual-generation inference, Python API, runtime and multi-GPU/multi-node deployment. Hardware-format support varies by GPU architecture; check compatibility matrix before deployment.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-750",
+    "name": "OPC Unified Architecture (OPC UA) — OPC 10000-1 and Companion Specifications",
+    "department": "industry",
+    "subcategory": "Industrial interoperability, IIoT, PLC-to-enterprise integration and semantic information models",
+    "type": "Industrial communication standard and technical specification family",
+    "url": "https://opcfoundation.org/about/opc-technologies/opc-ua/",
+    "docs": "https://reference.opcfoundation.org/specs/OPC-10000-1/full",
+    "description": "Platform-independent industrial interoperability architecture defining secure communication, information modelling, services and conformance mechanisms across devices, control systems, MES and ERP environments.",
+    "uses": "Exchange structured industrial data from sensors and PLCs to SCADA, MES, ERP and cloud applications; model device and process semantics; implement client-server and PubSub communication; apply authentication, encryption and integrity controls.",
+    "audience": "Industrial automation engineers, PLC/SCADA vendors, system integrators, MES/ERP developers, IIoT architects and manufacturing enterprises",
+    "industry": "Industrial automation and cross-sector enterprise integration",
+    "organizationType": "Industry standards foundation",
+    "access": "Public overview and selected specification pages; some specification downloads and companion materials may require registration or licensing",
+    "pricing": "OPC UA core specifications are published by the OPC Foundation; check the access terms of each document and any commercial product separately",
+    "evidence": [
+      "https://opcfoundation.org/about/opc-technologies/opc-ua/",
+      "https://reference.opcfoundation.org/specs/OPC-10000-1/full",
+      "https://opcfoundation.org/about/opc-technologies/opc-ua/ua-companion-specifications/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-22",
+    "tags": [
+      "OPC UA",
+      "IEC 62541",
+      "IIoT",
+      "PLC",
+      "SCADA",
+      "MES",
+      "ERP",
+      "PubSub",
+      "industrial cybersecurity",
+      "interoperability"
+    ],
+    "verificationNotes": "Manual review of OPC Foundation's official OPC UA overview, OPC 10000-1 specification and Companion Specifications page. Primary documentation explicitly covers sensors, actuators, control systems, MES, ERP and IIoT; describes information, message, communication and conformance models; and identifies authentication, encryption and integrity mechanisms. OPC UA is a family of specifications, not a single purchasable product; conformance and security depend on implementation and configuration.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-843",
+    "name": "Siemens SICAM A8000 CP-8010/12 Compact RTU",
+    "department": "electrical",
+    "subcategory": "Distribution-grid automation, substation RTU and secure power-system communications",
+    "type": "Industrial power automation product",
+    "url": "https://www.siemens.com/en-us/products/sicam/a8000-cp8010-12/",
+    "docs": "https://www.siemens.com/en-us/products/sicam/a8000/",
+    "description": "Compact remote terminal unit on the SICAM 8 platform for control, communication and engineering in low- and medium-voltage distribution-grid automation.",
+    "uses": "Monitor and control distribution switchgear and ring-main units; collect field signals; support LTE and wireless communications; connect power-distribution assets to secure cloud-based applications.",
+    "audience": "Electric utilities, distribution network operators, substation automation engineers, protection and control integrators and industrial power-system operators",
+    "industry": "Electric utilities and power distribution",
+    "organizationType": "Industrial automation and electrical equipment manufacturer",
+    "access": "Commercial product; public product information and downloadable profiles; sales quotation required",
+    "pricing": "Contact Siemens for quotation; no public list price confirmed",
+    "evidence": [
+      "https://www.siemens.com/en-us/products/sicam/a8000-cp8010-12/",
+      "https://www.siemens.com/en-us/products/sicam/a8000/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-22",
+    "tags": [
+      "SICAM A8000",
+      "RTU",
+      "distribution automation",
+      "substation automation",
+      "IEC 62443",
+      "IEC 62351",
+      "LTE",
+      "SCADA"
+    ],
+    "verificationNotes": "Manual review of Siemens official CP-8010/12 product page and SICAM A8000 family page. Siemens describes a compact RTU for low- and medium-voltage switchgear, optional local display, LTE with GPRS fallback on CP-8012, wireless communication and secure cloud connectivity. The page states IEC 62443 and IEC 62351 compliance; exact configuration and certification scope should be confirmed in the current technical datasheet and procurement documentation.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
