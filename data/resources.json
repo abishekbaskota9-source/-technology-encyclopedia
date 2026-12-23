@@ -37397,5 +37397,105 @@
     ],
     "verificationNotes": "Manual review of Siemens official CP-8010/12 product page and SICAM A8000 family page. Siemens describes a compact RTU for low- and medium-voltage switchgear, optional local display, LTE with GPRS fallback on CP-8012, wireless communication and secure cloud connectivity. The page states IEC 62443 and IEC 62351 compliance; exact configuration and certification scope should be confirmed in the current technical datasheet and procurement documentation.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "ai-336",
+    "name": "NVIDIA Dynamo — Distributed Generative AI Inference Framework",
+    "department": "ai",
+    "subcategory": "LLM serving and inference infrastructure",
+    "type": "Open-source framework",
+    "url": "https://docs.nvidia.com/dynamo/latest/",
+    "docs": "https://docs.nvidia.com/dynamo/latest/knowledge-base/overview",
+    "description": "Open-source framework for high-throughput, low-latency distributed serving of generative AI workloads, coordinating inference engines with routing, KV-cache management, disaggregation and autoscaling.",
+    "uses": "Deploy and scale LLM inference across local systems, Kubernetes clusters and Slurm environments; integrate vLLM, SGLang or TensorRT-LLM backends.",
+    "audience": "AI infrastructure engineers, ML platform teams, cloud operators and enterprise model-serving teams",
+    "status": "Manually verified — official documentation reviewed",
+    "lastChecked": "2026-12-23",
+    "tags": [
+      "LLM serving",
+      "distributed inference",
+      "KV cache",
+      "Kubernetes",
+      "MLOps"
+    ],
+    "industry": "Artificial intelligence infrastructure and cloud computing",
+    "organizationType": "Open-source project maintained by NVIDIA",
+    "access": "Public documentation and source repository; supported deployment depends on compatible compute, drivers and runtime configuration",
+    "pricing": "Framework source is open source; GPU infrastructure and any managed hosting are separately priced",
+    "pricingUrl": "https://github.com/ai-dynamo/dynamo",
+    "evidence": [
+      "https://docs.nvidia.com/dynamo/latest/",
+      "https://docs.nvidia.com/dynamo/latest/knowledge-base/overview",
+      "https://github.com/ai-dynamo/dynamo"
+    ],
+    "verificationNotes": "Official NVIDIA documentation describes Dynamo as an open-source distributed inference framework. Current documentation identifies v1.8.0 as Latest and lists vLLM, SGLang and TensorRT-LLM integration; supports NVIDIA and AMD GPUs and Intel XPUs, with Kubernetes, Slurm and local deployment options. Version and hardware compatibility should be checked before deployment.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-751",
+    "name": "OPC UA Field eXchange (UAFX) Controller-to-Device Release Candidates",
+    "department": "industry",
+    "subcategory": "Industrial automation interoperability and field-level communications",
+    "type": "Standards development and technical specification",
+    "url": "https://profiles.opcfoundation.org/document/25",
+    "docs": "https://reference.opcfoundation.org/specs/OPC-10000-80/full",
+    "description": "OPC Foundation UAFX specification family defining standardized information and connection models for interoperable industrial automation components. On 25 November 2026, the Foundation announced first Controller-to-Device release candidates covering base devices, I/O and motion.",
+    "uses": "Assess multi-vendor PLC/controller integration and emerging controller-to-device, decentralized I/O, motion-control and field-instrument interoperability.",
+    "audience": "Industrial automation OEMs, PLC/DCS vendors, system integrators, factory engineering teams and standards implementers",
+    "status": "Manually verified — official specification registry and announcement reviewed",
+    "lastChecked": "2026-12-23",
+    "tags": [
+      "OPC UA",
+      "UAFX",
+      "PLC",
+      "DCS",
+      "IIoT",
+      "industrial interoperability",
+      "motion control"
+    ],
+    "industry": "Manufacturing, process automation and industrial equipment",
+    "organizationType": "Industry standards consortium",
+    "access": "Public overview and registry; detailed specification access is subject to OPC Foundation registration and document terms",
+    "pricing": "No general product price; specification access terms vary by document and membership",
+    "evidence": [
+      "https://profiles.opcfoundation.org/document/25",
+      "https://reference.opcfoundation.org/specs/OPC-10000-80/full",
+      "https://opcfoundation.org/news/press-releases/opc-ua-fx-extends-unified-industrial-communication-from-controllers-to-field-devices/"
+    ],
+    "verificationNotes": "The OPC Foundation announcement dated 25 November 2026 says the first C2D release candidates for Parts 10000-85 (Base Device), 10000-86 (I/O) and 10000-88 (Motion) are ready for member review. They are release candidates, not to be misrepresented as final adopted specifications. Existing released UAFX material primarily covers Controller-to-Controller; the registry describes broader intended interaction models.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "hydropower-156",
+    "name": "DOE Hydropower Fleet Modernization, Maintenance and Cybersecurity — Cybersecurity Value-at-Risk Framework",
+    "department": "hydropower",
+    "subcategory": "Hydropower digitalization, asset modernization and OT cybersecurity",
+    "type": "Government research program and decision-support tool",
+    "url": "https://www.energy.gov/cmei/water/fleet-modernization-maintenance-and-cybersecurity",
+    "docs": "https://www.energy.gov/cmei/water/articles/new-tool-helps-hydropower-plants-assess-cybersecurity-risk",
+    "description": "U.S. Department of Energy Water Power Technologies Office program covering hydropower fleet modernization, digitalization, condition-based maintenance and cybersecurity; includes work on a public Cybersecurity Value-at-Risk Framework for facility-specific investment decisions.",
+    "uses": "Structure plant modernization programs, evaluate cyber risk and mitigation investments, guide sensor/data modernization and condition-based maintenance for hydropower assets.",
+    "audience": "Hydropower owners and operators, plant engineers, OT cybersecurity teams, utilities and research institutions",
+    "status": "Manually verified — DOE program and tool description reviewed",
+    "lastChecked": "2026-12-23",
+    "tags": [
+      "hydropower",
+      "OT cybersecurity",
+      "fleet modernization",
+      "digitalization",
+      "condition-based maintenance"
+    ],
+    "industry": "Hydroelectric generation and energy utilities",
+    "organizationType": "U.S. government research and development program; NREL and Argonne are identified project partners for the CVF tool",
+    "access": "Program information is public; DOE describes the Cybersecurity Value-at-Risk Framework as free and publicly available",
+    "pricing": "Free public tool according to DOE; implementation and consulting costs are not specified",
+    "pricingUrl": "https://www.energy.gov/cmei/water/articles/new-tool-helps-hydropower-plants-assess-cybersecurity-risk",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/fleet-modernization-maintenance-and-cybersecurity",
+      "https://www.energy.gov/cmei/water/articles/new-tool-helps-hydropower-plants-assess-cybersecurity-risk",
+      "https://www.energy.gov/cmei/water/articles/why-and-how-should-we-modernize-us-hydropower-facilities"
+    ],
+    "verificationNotes": "DOE program page last updated 6 May 2026. DOE's 1 March 2023 article identifies the Cybersecurity Value-at-Risk Framework as a free public tool and names NREL as lead with Argonne National Laboratory. This is a research/program resource, not a turbine-control product or mandatory standard.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
