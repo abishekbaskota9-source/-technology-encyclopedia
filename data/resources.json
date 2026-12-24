@@ -37497,5 +37497,470 @@
     ],
     "verificationNotes": "DOE program page last updated 6 May 2026. DOE's 1 March 2023 article identifies the Cybersecurity Value-at-Risk Framework as a free public tool and names NREL as lead with Argonne National Laboratory. This is a research/program resource, not a turbine-control product or mandatory standard.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "finance-001",
+    "name": "Nepal Rastra Bank",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.nrb.org.np/",
+    "docs": "https://www.nrb.org.np/category/statistics/",
+    "description": "Central bank of Nepal publishing monetary policy, banking supervision, payment-system and economic-statistics information.",
+    "uses": "Central banking, monetary policy, bank supervision and financial stability",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Nepal banking and monetary policy",
+    "organizationType": "Central bank",
+    "access": "Public institutional information and publications",
+    "pricing": "Specific reports and datasets have their own terms",
+    "evidence": [
+      "https://www.nrb.org.np/",
+      "https://www.nrb.org.np/category/statistics/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.nrb.org.np/"
+  },
+  {
+    "id": "finance-002",
+    "name": "Securities Board of Nepal (SEBON)",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.sebon.gov.np/",
+    "docs": "https://www.sebon.gov.np/",
+    "description": "Nepal's securities-market regulator publishing regulatory information, notices, directives and investor resources.",
+    "uses": "Capital-market regulation, issuer and intermediary oversight and investor education",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Nepal capital markets",
+    "organizationType": "Securities regulator",
+    "access": "Public regulatory information",
+    "pricing": "Not stated on reviewed landing page",
+    "evidence": [
+      "https://www.sebon.gov.np/",
+      "https://www.sebon.gov.np/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.sebon.gov.np/"
+  },
+  {
+    "id": "finance-003",
+    "name": "Nepal Stock Exchange (NEPSE)",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.nepalstock.com/",
+    "docs": "https://www.nepalstock.com/",
+    "description": "Nepal's stock exchange website providing market information and listed-company resources.",
+    "uses": "Listed securities research and market monitoring",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Nepal equity markets",
+    "organizationType": "Stock exchange operator",
+    "access": "Public market information; access and data-use terms should be checked",
+    "pricing": "Not stated on reviewed landing page",
+    "evidence": [
+      "https://www.nepalstock.com/",
+      "https://www.nepalstock.com/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.nepalstock.com/"
+  },
+  {
+    "id": "finance-004",
+    "name": "CDS and Clearing Limited (CDSC)",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://cdsc.com.np/",
+    "docs": "https://cdsc.com.np/",
+    "description": "Nepal's central depository and securities clearing infrastructure provider.",
+    "uses": "Demat, securities depository and settlement research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Nepal securities post-trade infrastructure",
+    "organizationType": "Central depository and clearing organization",
+    "access": "Public institutional information; participant services may require onboarding",
+    "pricing": "Not stated on reviewed landing page",
+    "evidence": [
+      "https://cdsc.com.np/",
+      "https://cdsc.com.np/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://cdsc.com.np/"
+  },
+  {
+    "id": "finance-005",
+    "name": "Nepal Clearing House Limited (NCHL)",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://nchl.com.np/",
+    "docs": "https://nchl.com.np/",
+    "description": "Nepal payment-system infrastructure organization providing interbank payment and digital-payment network information.",
+    "uses": "Payment rails and interbank transfer research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Nepal payments and banking infrastructure",
+    "organizationType": "Payment-system operator",
+    "access": "Public product information; participant access and transaction fees vary",
+    "pricing": "Not stated on reviewed landing page",
+    "evidence": [
+      "https://nchl.com.np/",
+      "https://nchl.com.np/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://nchl.com.np/"
+  },
+  {
+    "id": "finance-006",
+    "name": "Fonepay",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://fonepay.com/",
+    "docs": "https://fonepay.com/",
+    "description": "Nepal-based digital payment network providing merchant and consumer payment services.",
+    "uses": "Digital payments, QR acceptance and merchant payment ecosystem research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Nepal digital payments",
+    "organizationType": "Payment network and fintech company",
+    "access": "Public product information; merchant and bank terms apply",
+    "pricing": "Not stated on reviewed landing page",
+    "evidence": [
+      "https://fonepay.com/",
+      "https://fonepay.com/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://fonepay.com/"
+  },
+  {
+    "id": "finance-007",
+    "name": "IMF Data",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.imf.org/en/Data",
+    "docs": "https://www.imf.org/en/Data",
+    "description": "IMF data portal and statistical resources for macroeconomic and financial indicators across member economies.",
+    "uses": "Macroeconomic comparisons and financial-sector research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Global macroeconomics and financial statistics",
+    "organizationType": "Intergovernmental organization",
+    "access": "Public data resources; dataset-specific terms apply",
+    "pricing": "Many datasets are public; confirm terms per dataset",
+    "evidence": [
+      "https://www.imf.org/en/Data",
+      "https://www.imf.org/en/Data"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.imf.org/en/Data"
+  },
+  {
+    "id": "finance-008",
+    "name": "World Bank Data",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://data.worldbank.org/",
+    "docs": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589-developer-information",
+    "description": "Public portal for development indicators and country-level economic and financial datasets.",
+    "uses": "Country comparisons and financial-inclusion analysis",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Global development and financial inclusion",
+    "organizationType": "International development institution",
+    "access": "Public data portal; dataset licenses and attribution vary",
+    "pricing": "Many datasets are free to access; confirm license per dataset",
+    "evidence": [
+      "https://data.worldbank.org/",
+      "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589-developer-information"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://data.worldbank.org/"
+  },
+  {
+    "id": "finance-009",
+    "name": "Bank for International Settlements (BIS)",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.bis.org/",
+    "docs": "https://www.bis.org/statistics/",
+    "description": "International organization supporting central banks and publishing research, statistics and standards-related material.",
+    "uses": "Central-bank research, banking statistics and financial-stability analysis",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Global banking and financial markets",
+    "organizationType": "International financial institution",
+    "access": "Public research and statistical publications",
+    "pricing": "Not stated on reviewed landing page",
+    "evidence": [
+      "https://www.bis.org/",
+      "https://www.bis.org/statistics/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.bis.org/"
+  },
+  {
+    "id": "finance-010",
+    "name": "Federal Reserve Economic Data (FRED)",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://fred.stlouisfed.org/",
+    "docs": "https://fred.stlouisfed.org/docs/api/fred/",
+    "description": "Federal Reserve Bank of St. Louis database providing time-series economic and financial data.",
+    "uses": "Time-series analysis, macroeconomic dashboards and market context",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "US and global economic indicators",
+    "organizationType": "Central-bank research data service",
+    "access": "Public website and API documentation; source series have individual terms",
+    "pricing": "Free access to FRED; review API and source-specific terms",
+    "evidence": [
+      "https://fred.stlouisfed.org/",
+      "https://fred.stlouisfed.org/docs/api/fred/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://fred.stlouisfed.org/"
+  },
+  {
+    "id": "finance-011",
+    "name": "U.S. SEC EDGAR",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.sec.gov/edgar/search/",
+    "docs": "https://www.sec.gov/edgar/sec-api-documentation",
+    "description": "SEC filing search service providing public access to company submissions and disclosure documents.",
+    "uses": "Issuer filings, financial statements and corporate disclosure research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "US securities disclosure",
+    "organizationType": "Securities regulator",
+    "access": "Public filing search; automated access subject to SEC fair-access policies",
+    "pricing": "Public access; review SEC API policies",
+    "evidence": [
+      "https://www.sec.gov/edgar/search/",
+      "https://www.sec.gov/edgar/sec-api-documentation"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.sec.gov/edgar/search/"
+  },
+  {
+    "id": "finance-012",
+    "name": "Investor.gov",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.investor.gov/",
+    "docs": "https://www.investor.gov/introduction-investing",
+    "description": "SEC investor education resource covering investing basics, products and fraud awareness.",
+    "uses": "Investor education, risk literacy and fraud prevention",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "US investor education",
+    "organizationType": "Government investor-education portal",
+    "access": "Public educational resources",
+    "pricing": "Free public information",
+    "evidence": [
+      "https://www.investor.gov/",
+      "https://www.investor.gov/introduction-investing"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.investor.gov/"
+  },
+  {
+    "id": "finance-013",
+    "name": "Financial Conduct Authority (FCA)",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.fca.org.uk/",
+    "docs": "https://register.fca.org.uk/",
+    "description": "UK financial services regulator publishing firm registers, rules, consumer information and regulatory updates.",
+    "uses": "Firm authorization checks and consumer protection research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "UK financial services",
+    "organizationType": "Financial regulator",
+    "access": "Public registers and regulatory publications; legal applicability is jurisdiction-specific",
+    "pricing": "Free public information and register search",
+    "evidence": [
+      "https://www.fca.org.uk/",
+      "https://register.fca.org.uk/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.fca.org.uk/"
+  },
+  {
+    "id": "finance-014",
+    "name": "IOSCO",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.iosco.org/",
+    "docs": "https://www.iosco.org/library/",
+    "description": "International organization of securities regulators publishing principles, reports and policy work.",
+    "uses": "Securities regulation, market integrity and supervisory policy research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Global securities markets",
+    "organizationType": "International regulatory organization",
+    "access": "Public policy reports and standards resources",
+    "pricing": "Public materials; document terms apply",
+    "evidence": [
+      "https://www.iosco.org/",
+      "https://www.iosco.org/library/"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.iosco.org/"
+  },
+  {
+    "id": "finance-015",
+    "name": "SWIFT",
+    "department": "finance",
+    "subcategory": "Finance & FinTech",
+    "type": "Official platform / documentation",
+    "url": "https://www.swift.com/",
+    "docs": "https://www.swift.com/standards",
+    "description": "Financial messaging network provider publishing information about cross-border messaging and standards.",
+    "uses": "Cross-border payment messaging and bank connectivity research",
+    "audience": "Researchers, analysts, developers and finance professionals",
+    "industry": "Global banking and payments",
+    "organizationType": "Financial messaging network provider",
+    "access": "Public information; network services require institutional access and commercial agreements",
+    "pricing": "Commercial service; no general public list price stated",
+    "evidence": [
+      "https://www.swift.com/",
+      "https://www.swift.com/standards"
+    ],
+    "status": "Pending verification — candidate record",
+    "lastChecked": "2026-12-24",
+    "tags": [
+      "finance",
+      "fintech",
+      "official source",
+      "research"
+    ],
+    "verificationNotes": "Candidate record. Official source URL is recorded, but manual primary-source content review is still pending. Do not treat as verified.",
+    "verificationLevel": "Candidate — manual primary-source review pending",
+    "canonicalUrl": "https://www.swift.com/"
   }
 ]
