@@ -3,7 +3,7 @@
 A bilingual (English / नेपाली) searchable directory of technology websites, engineering knowledge, tools, standards, documentation and open-source projects.
 
 ## MVP features
-- 10 technology departments
+- 11 technology departments
 - Search by resource name, use case, department and keywords
 - Department and resource-type filters
 - Resource detail panels with official links and verification status
@@ -12,7 +12,7 @@ A bilingual (English / नेपाली) searchable directory of technology we
 - JSON-based directory data; no backend dependency
 
 ## Departments
-Artificial Intelligence; Industry & Corporate Technology; Electrical Engineering; Hydropower Engineering; Mechanical Engineering; Civil Engineering; Electronics & Embedded Systems; Robotics & Automation; Software & Computer Science; Cloud, Networking & Cybersecurity.
+Artificial Intelligence; Industry & Corporate Technology; Electrical Engineering; Hydropower Engineering; Mechanical Engineering; Civil Engineering; Electronics & Embedded Systems; Robotics & Automation; Software & Computer Science; Cloud, Networking & Cybersecurity; Finance & FinTech.
 
 Detailed AI, Industry & Corporate, electrical, hydropower and other engineering subdomains are defined in [TECHNOLOGY_TAXONOMY.md](./TECHNOLOGY_TAXONOMY.md).
 
@@ -22,7 +22,7 @@ This is a static website. From the repository folder run `python -m http.server 
 ## Add a resource
 Add a JSON object to `data/resources.json`. Required fields: `id`, `name`, `department`, `subcategory`, `type`, `url`, `description`, `status`, `lastChecked`. Optional fields: `docs`, `repository`, `uses`, `audience`, `tags`, `industry`, `organizationType`, `access`, `pricing`, `pricingUrl`, `evidence`, `verificationNotes`.
 
-Department IDs: `ai`, `industry`, `electrical`, `hydropower`, `mechanical`, `civil`, `electronics`, `robotics`, `software`, `cloud`.
+Department IDs: `ai`, `industry`, `electrical`, `hydropower`, `mechanical`, `civil`, `electronics`, `robotics`, `software`, `cloud`, `finance`.
 
 ## Editorial policy
 - Prefer official product pages, documentation, standards bodies, government publications and project repositories.
