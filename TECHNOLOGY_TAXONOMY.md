@@ -18,6 +18,7 @@
 | `robotics` | Robotics & Automation | Industrial/collaborative/mobile robots, autonomy, control, perception and safety |
 | `software` | Software & Computer Science | Programming, systems, databases, web/mobile, APIs, open source and software engineering |
 | `cloud` | Cloud, Networking & Cybersecurity | Cloud infrastructure, networking, identity, security, edge, storage and operations |
+| `finance` | Finance & FinTech | Banking, capital markets, payments, financial data, insurance, regulation, accounting, risk and financial AI |
 
 ## AI subdomains
 
