@@ -43,7 +43,7 @@ No license has been selected yet; add one before accepting external contribution
 
 ## Verification status and directory audit
 
-The directory contains **1,355 resource records** across ten departments as of 2026-12-22. The latest structural audit found 0 duplicate IDs, 0 duplicate normalized primary URLs and 0 records missing the required core fields checked. **5 records** currently carry the explicit `Manual primary-source review` verification level; all other records must not be treated as content-verified merely because their URLs respond. URL-check states are stored separately from content-verification status. See [the 2026-12-22 progress report](./PROGRESS_REPORT_2026-12-22.md) for department counts, additions, updates, source evidence, limitations and next steps.
+The public searchable directory contains **14 manually primary-source-reviewed records** as of 2026-12-25. The earlier 1,355-record figure refers to a historical full-export snapshot, not the current public database. The public app filters to approved manual-review records with documentation and evidence URLs. Automated URL reachability is tracked separately and must never promote or demote editorial verification. Run `python scripts/verify_public_database.py` to check the public dataset's required fields, approved status, manual-review level and duplicate IDs/URLs. This structural gate does not replace manual source review. See [the 2026-12-25 verified research report](./PROGRESS_REPORT_2026-12-25.md).
 
 ## AI development workbench
 
