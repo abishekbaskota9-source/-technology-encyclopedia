@@ -974,18 +974,18 @@
     "department": "finance",
     "subcategory": "Blockchain, DLT, tokenised assets, settlement and financial-market infrastructure",
     "type": "Central-bank research and financial-market infrastructure reference",
-    "url": "https://www.bis.org/publications/aer-2026.htm",
-    "docs": "https://www.bis.org/publ/arpdf/ar2026e.htm",
-    "description": "Bank for International Settlements research describing distributed-ledger infrastructure and tokenisation in financial applications, including programmable workflows, asset transfer and settlement considerations.",
-    "uses": "Understand DLT-based financial-market infrastructure, tokenised assets, programmable settlement and potential operational benefits and risks; distinguish institutional tokenisation research from speculative crypto-asset promotion.",
+    "url": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system",
+    "docs": "https://www.bis.org/publications/tokenisation-context-money-and-other-assets-concepts-and-implications-central-banks",
+    "description": "Bank for International Settlements research on tokenisation and the next-generation monetary and financial system. It examines programmable platforms that bring together tokenised central bank reserves, commercial bank money and financial assets; the infrastructure may or may not use distributed ledger technology (DLT).",
+    "uses": "Understand tokenisation of money and financial assets, programmable platforms, unified-ledger concepts, cross-border payments and securities settlement; assess governance, integrity, interoperability and operational risks. Distinguish tokenisation from the narrower use of blockchain or DLT.",
     "audience": "Financial infrastructure architects, banks, payment operators, regulators, fintech researchers and institutional technology teams",
     "industry": "Financial markets, banking infrastructure, payments and distributed systems",
     "organizationType": "Bank for International Settlements",
     "access": "Public official research and publications",
     "pricing": "Free public research; production infrastructure and services may have separate costs",
     "evidence": [
-      "https://www.bis.org/publications/aer-2026.htm",
-      "https://www.bis.org/publ/arpdf/ar2026e.htm"
+      "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system",
+      "https://www.bis.org/publications/tokenisation-context-money-and-other-assets-concepts-and-implications-central-banks"
     ],
     "status": "Verified",
     "lastChecked": "2026-12-25",
@@ -999,7 +999,7 @@
       "BIS"
     ],
     "verificationLevel": "Official primary-source review",
-    "verificationNotes": "Reviewed BIS official Annual Economic Report 2026 material on DLT and tokenisation. The source discusses programmable infrastructure, tokenised assets and settlement possibilities while noting that tokenisation does not automatically require DLT and that benefits depend on reliable forms of money on-ledger. This record is educational, not an investment endorsement."
+    "verificationNotes": "Manually reviewed the BIS Annual Economic Report 2025 chapter 'The next-generation monetary and financial system' and the 2024 CPMI report on tokenisation. BIS describes tokenisation as recording claims on traditional ledgers onto programmable platforms and explicitly notes a unified ledger may or may not use DLT. The record therefore treats blockchain/DLT as a possible implementation technology, not a requirement. Tokenisation benefits and risks depend on design, governance and regulation."
   },
   {
     "id": "finance-005",
@@ -1007,8 +1007,8 @@
     "department": "finance",
     "subcategory": "Financial AI, model governance, fraud detection, risk management and supervisory technology",
     "type": "Financial Stability Board policy and supervisory reference",
-    "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/",
-    "docs": "https://www.fsb.org/uploads/P101025.pdf",
+    "url": "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/",
+    "docs": "https://www.fsb.org/uploads/P151026-1.pdf",
     "description": "Financial Stability Board sound practices for responsible AI adoption in financial institutions, covering organisation-wide governance and management of risks throughout the AI lifecycle.",
     "uses": "Design AI governance and controls for financial services; assess use-case materiality, data governance, explainability, performance evaluation, human oversight, cyber risk and third-party AI dependencies.",
     "audience": "Banks, insurers, asset managers, financial regulators, model-risk teams, compliance leaders and financial AI developers",
@@ -1018,7 +1018,8 @@
     "pricing": "Free public guidance; implementation costs depend on institutional systems and controls",
     "evidence": [
       "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/",
-      "https://www.fsb.org/uploads/P101025.pdf"
+      "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/",
+      "https://www.fsb.org/uploads/P151026-1.pdf"
     ],
     "status": "Verified",
     "lastChecked": "2026-12-25",
@@ -1033,6 +1034,6 @@
       "third-party risk"
     ],
     "verificationLevel": "Official primary-source review",
-    "verificationNotes": "Reviewed the FSB's final October 2026 sound-practices publication and report. It sets out 12 practices covering organisation-wide governance and lifecycle controls including risk assessment, data governance, explainability, evaluation, human oversight, cyber risk and third-party dependencies. This is policy guidance, not a substitute for applicable local law or supervisory requirements."
+    "verificationNotes": "Reviewed the FSB's 15 October 2026 final report page, the linked PDF P151026-1.pdf and the official announcement. The report sets out 12 sound practices grouped around organisation-wide AI governance and management of risks across the AI lifecycle, including materiality assessment, model selection, data governance, explainability, performance evaluation, human oversight, cyber/ICT risk and third-party dependencies. The previously stored P101025.pdf was unrelated and has been replaced with the correct report."
   }
 ]
