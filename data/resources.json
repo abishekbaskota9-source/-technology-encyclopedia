@@ -35,11 +35,11 @@
     "verificationNotes": "Manually reviewed the official OpenTelemetry GenAI semantic-conventions repository and its documentation index. The repository covers GenAI inference, agent creation/invocation/planning, tool execution, retrieval, evaluation and MCP-related instrumentation. The conventions are development-stage; pin versions and confirm stability. Sensitive prompt/output/tool/memory content is opt-in and must be governed carefully.",
     "verificationLevel": "Manual primary-source review",
     "urlCheck": {
-      "checkedAt": "2026-12-21T10:46:33+00:00",
+      "checkedAt": "2026-12-25T10:09:13+00:00",
       "httpStatus": 206,
       "finalUrl": "https://github.com/open-telemetry/semantic-conventions-genai",
       "result": "reachable",
-      "note": "HTTP response received; content relevance not manually reviewed"
+      "note": "Reachability check only; content verification is unchanged."
     }
   },
   {
@@ -76,11 +76,11 @@
     "verificationNotes": "Manually reviewed the ISA official product page and ISA-62443 series overview. Part 2-1:2024 specifies IACS asset-owner security-program requirements, including legacy-system considerations and coordination across asset owners, suppliers and integrators. Full normative text is commercially licensed. The displayed price may change and must be reconfirmed before purchase.",
     "verificationLevel": "Manual primary-source review",
     "urlCheck": {
-      "checkedAt": "2026-12-21T10:46:33+00:00",
+      "checkedAt": "2026-12-25T10:09:13+00:00",
       "httpStatus": 200,
       "finalUrl": "https://www.isa.org/standard/isa-62443-2-1",
       "result": "reachable",
-      "note": "HTTP response received; content relevance not manually reviewed"
+      "note": "Reachability check only; content verification is unchanged."
     }
   },
   {
@@ -117,7 +117,14 @@
       "model serving"
     ],
     "verificationNotes": "Manual review of NVIDIA's official TensorRT-LLM documentation and repository. Official docs enumerate FP4, FP8, INT8-related and GPTQ/AWQ quantization paths; repository describes optimized LLM and visual-generation inference, Python API, runtime and multi-GPU/multi-node deployment. Hardware-format support varies by GPU architecture; check compatibility matrix before deployment.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://github.com/NVIDIA/TensorRT-LLM",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "industry-750",
@@ -154,7 +161,14 @@
       "interoperability"
     ],
     "verificationNotes": "Manual review of OPC Foundation's official OPC UA overview, OPC 10000-1 specification and Companion Specifications page. Primary documentation explicitly covers sensors, actuators, control systems, MES, ERP and IIoT; describes information, message, communication and conformance models; and identifies authentication, encryption and integrity mechanisms. OPC UA is a family of specifications, not a single purchasable product; conformance and security depend on implementation and configuration.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://opcfoundation.org/about/opc-technologies/opc-ua/",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "electrical-843",
@@ -188,7 +202,14 @@
       "SCADA"
     ],
     "verificationNotes": "Manual review of Siemens official CP-8010/12 product page and SICAM A8000 family page. Siemens describes a compact RTU for low- and medium-voltage switchgear, optional local display, LTE with GPRS fallback on CP-8012, wireless communication and secure cloud connectivity. The page states IEC 62443 and IEC 62351 compliance; exact configuration and certification scope should be confirmed in the current technical datasheet and procurement documentation.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://www.siemens.com/en-us/products/sicam/a8000-cp8010-12/",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "ai-336",
@@ -221,7 +242,14 @@
       "https://github.com/ai-dynamo/dynamo"
     ],
     "verificationNotes": "Official NVIDIA documentation describes Dynamo as an open-source distributed inference framework. Current documentation identifies v1.8.0 as Latest and lists vLLM, SGLang and TensorRT-LLM integration; supports NVIDIA and AMD GPUs and Intel XPUs, with Kubernetes, Slurm and local deployment options. Version and hardware compatibility should be checked before deployment.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.nvidia.com/dynamo/latest/",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "industry-751",
@@ -255,7 +283,14 @@
       "https://opcfoundation.org/news/press-releases/opc-ua-fx-extends-unified-industrial-communication-from-controllers-to-field-devices/"
     ],
     "verificationNotes": "The OPC Foundation announcement dated 25 November 2026 says the first C2D release candidates for Parts 10000-85 (Base Device), 10000-86 (I/O) and 10000-88 (Motion) are ready for member review. They are release candidates, not to be misrepresented as final adopted specifications. Existing released UAFX material primarily covers Controller-to-Controller; the registry describes broader intended interaction models.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://profiles.opcfoundation.org/document/25",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "hydropower-156",
@@ -288,7 +323,14 @@
       "https://www.energy.gov/cmei/water/articles/why-and-how-should-we-modernize-us-hydropower-facilities"
     ],
     "verificationNotes": "DOE program page last updated 6 May 2026. DOE's 1 March 2023 article identifies the Cybersecurity Value-at-Risk Framework as a free public tool and names NREL as lead with Argonne National Laboratory. This is a research/program resource, not a turbine-control product or mandatory standard.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://www.energy.gov/cmei/water/fleet-modernization-maintenance-and-cybersecurity",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "ai-337",
@@ -324,7 +366,14 @@
       "human in the loop"
     ],
     "verificationNotes": "Manually reviewed the official OpenAI Agents SDK documentation and its official GitHub repository. The repository identifies the project as a lightweight framework for multi-agent workflows and documents tools, handoffs, guardrails, sessions, tracing, human-in-the-loop, sandbox and realtime/voice workflows. The repository displays an MIT license. Model/provider credentials and infrastructure are separate prerequisites; no claim is made that model inference is free.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://github.com/openai/openai-agents-python",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "ai-338",
@@ -358,7 +407,14 @@
       "streaming"
     ],
     "verificationNotes": "Manually reviewed the current official LangChain documentation overview and persistence guide. The overview describes the graph model, deterministic and agentic steps, durable execution, streaming and human-in-the-loop. The persistence guide distinguishes thread-scoped checkpoints from longer-term stores and documents recovery/resume use cases. This is an orchestration runtime, not a complete agent model or hosted service by itself.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "ai-339",
@@ -391,7 +447,14 @@
       "state management"
     ],
     "verificationNotes": "Manually reviewed the official CrewAI v1.15.53 introduction. It describes Flows as stateful, event-driven process orchestration and Crews as collaborating teams of specialized agents, with explicit task delegation and flow-to-crew execution. This record covers the framework architecture described on the reviewed page; feature availability should be checked against the relevant versioned feature guide before implementation.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.crewai.com/v1.15.53/en/introduction",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "industry-752",
@@ -425,7 +488,14 @@
       "industrial automation"
     ],
     "verificationNotes": "Manually reviewed Siemens' official S7-1500 product page. The page describes modular CPU, signal, technology and communication modules; integrated motion control; PROFINET interfaces; SCADA connectivity; TIA Portal engineering; and OPC UA/Industrial Ethernet support. Product configuration, firmware and supported protocol details vary by CPU and should be confirmed in the exact technical manual before procurement or commissioning.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://www.siemens.com/en-us/products/simatic/s7-1500/",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "electrical-844",
@@ -462,7 +532,14 @@
       "simulation"
     ],
     "verificationNotes": "Manually reviewed EPRI's official OpenDSS capabilities, workflow and installation documentation. The capabilities page lists power flow, fault studies, harmonic flow, dynamics, load parameter variation and GIC analysis; the workflow guide documents circuit definition, solution modes, solving power flow and examining/exporting results; installation guidance covers 32-bit/64-bit packages. EPRI's official introduction identifies OpenDSS as an open-source distribution-system simulator. Do not treat simulation outputs as a substitute for validated utility network data or protection studies.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://opendss.epri.com/",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   },
   {
     "id": "hydropower-157",
@@ -497,6 +574,13 @@
       "grid flexibility"
     ],
     "verificationNotes": "Manually reviewed the U.S. Department of Energy's Hydropower Basics and How Hydropower Works pages. The official pages explain flow and elevation/head, diversion and dam facilities, penstocks, turbines and generators, run-of-river and pumped-storage systems, and grid flexibility. U.S.-specific generation percentages and cost/lifetime figures are not presented as global or Nepal-specific facts in this directory entry.",
-    "verificationLevel": "Manual primary-source review"
+    "verificationLevel": "Manual primary-source review",
+    "urlCheck": {
+      "checkedAt": "2026-12-25T10:09:13+00:00",
+      "httpStatus": 206,
+      "finalUrl": "https://www.energy.gov/cmei/water/hydropower-basics",
+      "result": "reachable",
+      "note": "Reachability check only; content verification is unchanged."
+    }
   }
 ]
