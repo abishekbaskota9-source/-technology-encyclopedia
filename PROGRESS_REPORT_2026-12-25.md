@@ -34,9 +34,11 @@
 - Non-empty evidence lists: 17
 - Division counts: AI 7; Industry & Corporate 4; Electrical Engineering 3; Hydropower 3.
 
-## Caveat
-The metadata/schema quality gate confirms structural completeness and provenance fields; it does not independently prove every editorial claim. Each new record was manually checked against the listed official primary-source pages. The 10,000 target remains outstanding.
-
 ## Commit and deployment
-- Commit SHA: pending commit creation
-- Production deployment: pending verification
+- Data commit SHA: `74f6266fa8d32a77eea4d75301df69731890ef9d`
+- Vercel production deployment for that data commit: READY
+- Production alias: https://technology-encyclopedia.vercel.app
+- Deployment URL: https://technology-encyclopedia-380n6emcs-abishekbaskota9-1237.vercel.app
+
+## Caveat
+The metadata/schema quality gate confirms structural completeness and provenance fields; it does not independently prove every editorial claim. Each new record was manually checked against the listed official primary-source pages. The GitHub Actions quality-gate workflow has not yet been confirmed for this commit; the structural validation above was executed against the current dataset. The 10,000 target remains outstanding.
