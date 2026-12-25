@@ -753,5 +753,108 @@
     ],
     "verificationNotes": "Manually reviewed the U.S. Department of Energy turbine technology page. The source distinguishes reaction and impulse turbines, identifies Francis and Kaplan/propeller examples, and describes Pelton and cross-flow impulse turbines, including selection considerations such as head and flow. The entry is a technology overview, not a claim that one turbine type suits every site.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-846",
+    "name": "IEC 60255-1:2022 — Measuring Relays and Protection Equipment: Common Requirements",
+    "department": "electrical",
+    "subcategory": "Power-system protection relays, distributed protection schemes and relay testing",
+    "type": "International Electrotechnical Commission standard",
+    "url": "https://webstore.iec.ch/en/publication/59762",
+    "docs": "https://webstore.iec.ch/en/publication/59762",
+    "description": "IEC International Standard defining common rules and requirements for measuring relays and protection equipment, including combinations of equipment forming distributed power-system protection schemes with control, monitoring and process-interface functions.",
+    "uses": "Specify common requirements and tests for protection relay systems; guide equipment selection and engineering for distributed protection schemes; account for merging units and communications as part of modern protection architectures.",
+    "audience": "Protection and control engineers, electrical utilities, relay manufacturers, substation integrators, testing laboratories and power-system consultants",
+    "industry": "Electrical engineering, electric power transmission and distribution, substation automation and industrial power systems",
+    "organizationType": "International standards development organization",
+    "access": "Public standard catalogue entry and scope summary; full normative standard is commercially licensed",
+    "pricing": "IEC Webstore listed CHF 295 for the base publication when reviewed; confirm current price and licensing terms before purchase.",
+    "evidence": [
+      "https://webstore.iec.ch/en/publication/59762",
+      "https://www.iec.ch/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "IEC 60255",
+      "protection relays",
+      "power system protection",
+      "distributed protection",
+      "merging units",
+      "relay testing",
+      "substation"
+    ],
+    "verificationNotes": "Manually reviewed the IEC Webstore's official IEC 60255-1:2022 product page. It states the scope covers common rules and requirements for measuring relays and protection equipment, including distributed protection schemes and control/monitoring/process interfaces. The edition notes merging units and communications as integral to protection. Catalogue lists edition 2.0, published 2022-12-15, valid status, and CHF 295 at review. This entry describes the standard's scope, not compliance certification of any particular relay.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-847",
+    "name": "SEL-700G Generator Protection Relay",
+    "department": "electrical",
+    "subcategory": "Generator protection, autosynchronization, unit protection and substation communications",
+    "type": "Commercial digital generator protection relay",
+    "url": "https://selinc.com/products/700g",
+    "docs": "https://selinc.com/products/700g",
+    "description": "Digital protection relay for synchronous utility and industrial generators, combining primary and backup generator protection with optional automatic synchronization, flexible I/O and serial/Ethernet communications.",
+    "uses": "Protect generators and generator step-up transformers; synchronize generator frequency, voltage and phase with the power system; monitor breaker wear; integrate relay data with substation and plant control systems through supported protocols.",
+    "audience": "Hydropower and thermal power plant operators, generator protection engineers, utility protection-and-control teams, electrical consultants and system integrators",
+    "industry": "Electric power generation, hydropower, industrial power systems and substation automation",
+    "organizationType": "Power-system protection equipment manufacturer",
+    "access": "Commercial product; official product specifications and configuration information are public; purchase through manufacturer or authorized channel",
+    "pricing": "SEL product page displayed a starting price of USD 3,740 when reviewed; final price depends on configuration and options.",
+    "evidence": [
+      "https://selinc.com/products/700g",
+      "https://selinc.com/products/categories/protective-relays/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "SEL-700G",
+      "generator protection",
+      "autosynchronizer",
+      "differential protection",
+      "stator ground protection",
+      "IEC 61850",
+      "Modbus",
+      "DNP3",
+      "hydropower"
+    ],
+    "verificationNotes": "Manually reviewed SEL's official SEL-700G product page and protective-relay category. The product page describes primary/backup generator protection, optional stator-ground protection, automatic synchronization of frequency/voltage/phase, generator and step-up transformer differential elements, breaker-wear monitoring, and supported protocols including IEC 61850, Modbus and DNP3. The displayed starting price was USD 3,740 at review; confirm current model options, firmware, certifications and quotation with SEL before procurement.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-848",
+    "name": "SEL-751 Feeder Protection Relay",
+    "department": "electrical",
+    "subcategory": "Distribution feeder protection, arc-flash mitigation, fault detection and feeder automation",
+    "type": "Commercial digital feeder protection relay",
+    "url": "https://selinc.com/products/751/",
+    "docs": "https://selinc.com/products/751/",
+    "description": "Digital protection relay for radial and looped utility or industrial distribution feeders, with overcurrent and voltage/frequency protection, optional arc-flash mitigation, fault location, high-impedance fault detection and automation I/O.",
+    "uses": "Protect distribution feeders; detect ground faults, broken conductors and high-impedance faults; mitigate arc-flash hazards; support autoreclosing and event analysis; integrate protection and control with IEC 61850, DNP3, Modbus and other supported protocols.",
+    "audience": "Electric distribution utilities, industrial power engineers, protection-and-control specialists, substation integrators and electrical consultants",
+    "industry": "Electric power distribution, industrial electrical systems and substation automation",
+    "organizationType": "Power-system protection equipment manufacturer",
+    "access": "Commercial product; official specifications and configuration information are public; purchase through manufacturer or authorized channel",
+    "pricing": "SEL product page displayed a starting price of USD 1,429 when reviewed; final price depends on configuration and options.",
+    "evidence": [
+      "https://selinc.com/products/751/",
+      "https://selinc.com/products/categories/protective-relays/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "SEL-751",
+      "feeder protection",
+      "distribution automation",
+      "arc flash",
+      "high-impedance fault",
+      "ground fault",
+      "IEC 61850",
+      "DNP3",
+      "Modbus"
+    ],
+    "verificationNotes": "Manually reviewed SEL's official SEL-751 product page and protective-relay category. The product page describes protection for radial and looped distribution circuits, time/directional overcurrent, autoreclosing, voltage/frequency functions, arc-flash detection, high-impedance fault and broken-conductor detection, event analysis and supported communications protocols. The displayed starting price was USD 1,429 at review; confirm current options and quotation with SEL before procurement.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
