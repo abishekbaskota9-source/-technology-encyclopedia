@@ -222,7 +222,7 @@
     "description": "Open-source framework for high-throughput, low-latency distributed serving of generative AI workloads, coordinating inference engines with routing, KV-cache management, disaggregation and autoscaling.",
     "uses": "Deploy and scale LLM inference across local systems, Kubernetes clusters and Slurm environments; integrate vLLM, SGLang or TensorRT-LLM backends.",
     "audience": "AI infrastructure engineers, ML platform teams, cloud operators and enterprise model-serving teams",
-    "status": "Manually verified — official documentation reviewed",
+    "status": "Verified",
     "lastChecked": "2026-12-23",
     "tags": [
       "LLM serving",
@@ -262,7 +262,7 @@
     "description": "OPC Foundation UAFX specification family defining standardized information and connection models for interoperable industrial automation components. On 25 November 2026, the Foundation announced first Controller-to-Device release candidates covering base devices, I/O and motion.",
     "uses": "Assess multi-vendor PLC/controller integration and emerging controller-to-device, decentralized I/O, motion-control and field-instrument interoperability.",
     "audience": "Industrial automation OEMs, PLC/DCS vendors, system integrators, factory engineering teams and standards implementers",
-    "status": "Manually verified — official specification registry and announcement reviewed",
+    "status": "Verified",
     "lastChecked": "2026-12-23",
     "tags": [
       "OPC UA",
@@ -303,7 +303,7 @@
     "description": "U.S. Department of Energy Water Power Technologies Office program covering hydropower fleet modernization, digitalization, condition-based maintenance and cybersecurity; includes work on a public Cybersecurity Value-at-Risk Framework for facility-specific investment decisions.",
     "uses": "Structure plant modernization programs, evaluate cyber risk and mitigation investments, guide sensor/data modernization and condition-based maintenance for hydropower assets.",
     "audience": "Hydropower owners and operators, plant engineers, OT cybersecurity teams, utilities and research institutions",
-    "status": "Manually verified — DOE program and tool description reviewed",
+    "status": "Verified",
     "lastChecked": "2026-12-23",
     "tags": [
       "hydropower",
@@ -864,5 +864,175 @@
     ],
     "verificationNotes": "Manually reviewed SEL's official SEL-751 product page and protective-relay category. The product page describes protection for radial and looped distribution circuits, time/directional overcurrent, autoreclosing, voltage/frequency functions, arc-flash detection, high-impedance fault and broken-conductor detection, event analysis and supported communications protocols. The displayed starting price was USD 1,429 at review; confirm current options and quotation with SEL before procurement.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "finance-001",
+    "name": "Digitalisation of Finance and Banking Technology",
+    "department": "finance",
+    "subcategory": "Banking technology, APIs, cloud, AI/ML and digital financial services",
+    "type": "Official supervisory research and banking technology reference",
+    "url": "https://www.bis.org/publications/digitalisation-finance",
+    "docs": "https://www.bis.org/media/releases/20240516-basel-committee-publishes-report-digitalisation-finance",
+    "description": "Basel Committee on Banking Supervision report examining how ongoing digitalisation and technology-enabled providers affect banks and banking supervision, including APIs, artificial intelligence and machine learning, distributed ledger technology and cloud computing.",
+    "uses": "Understand technology changes across the banking value chain; assess opportunities and risks from APIs, AI/ML, DLT, cloud services and new technology providers; inform digital banking architecture, operational resilience and supervisory planning.",
+    "audience": "Banking technology leaders, digital transformation teams, bank supervisors, risk managers, fintech architects and financial institutions",
+    "industry": "Banking, financial services, fintech and financial supervision",
+    "organizationType": "Basel Committee on Banking Supervision hosted by the Bank for International Settlements",
+    "access": "Public official publication and report summary",
+    "pricing": "Free public report; implementation and technology provider costs vary",
+    "evidence": [
+      "https://www.bis.org/publications/digitalisation-finance",
+      "https://www.bis.org/media/releases/20240516-basel-committee-publishes-report-digitalisation-finance"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "digital banking",
+      "banking technology",
+      "APIs",
+      "cloud computing",
+      "AI in banking",
+      "DLT",
+      "Basel Committee"
+    ],
+    "verificationLevel": "Official primary-source review",
+    "verificationNotes": "Reviewed the BIS/BCBS publication page and official release. The source explicitly covers APIs, AI/ML, distributed ledger technology and cloud computing in the banking value chain. This is a supervisory research report, not a technical implementation standard or endorsement of a specific vendor."
+  },
+  {
+    "id": "finance-002",
+    "name": "Nepal Digital Payments and Payment-System Oversight",
+    "department": "finance",
+    "subcategory": "FinTech, digital payments, PSOs, PSPs, RTGS and payment regulation in Nepal",
+    "type": "Central-bank regulatory and oversight resource",
+    "url": "https://www.nrb.org.np/departments/psd/",
+    "docs": "https://www.nrb.org.np/contents/uploads/2026/08/Payment-Oversight-Report-2024-25-1.pdf",
+    "description": "Nepal Rastra Bank Payment Systems Department publishes the regulatory framework, oversight reports, licensed payment-system operators and payment-service providers, and information about payment-system operations in Nepal.",
+    "uses": "Research Nepal's digital payment ecosystem; check payment-system oversight publications and licensed PSO/PSP lists; understand regulatory responsibilities for payment services and RTGS operations.",
+    "audience": "FinTech founders, payment operators, banks, compliance teams, researchers and financial technology developers in Nepal",
+    "industry": "Nepalese banking, digital payments, fintech and financial regulation",
+    "organizationType": "Nepal Rastra Bank central-bank department",
+    "access": "Public regulatory information, official reports and licensed-institution lists",
+    "pricing": "Free public regulatory information; commercial payment integration fees are set by providers",
+    "evidence": [
+      "https://www.nrb.org.np/departments/psd/",
+      "https://www.nrb.org.np/contents/uploads/2026/08/Payment-Oversight-Report-2024-25-1.pdf",
+      "https://www.nrb.org.np/category/licensed-institutions/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "FinTech",
+      "digital payments",
+      "Nepal Rastra Bank",
+      "PSO",
+      "PSP",
+      "RTGS",
+      "payment oversight",
+      "Nepal"
+    ],
+    "verificationLevel": "Official primary-source review",
+    "verificationNotes": "Reviewed NRB's official Payment Systems Department page and its published oversight-report and licensed-institution resources. The department describes policy, licensing, regulation and oversight of PSOs/PSPs and operation of RTGS. Live lists and regulatory requirements can change; re-check NRB before relying on current licensing status."
+  },
+  {
+    "id": "finance-003",
+    "name": "Nepal Securities Market and Investor Information",
+    "department": "finance",
+    "subcategory": "Stock market, NEPSE market data, securities regulation and investor education",
+    "type": "Official exchange and securities-regulator information resources",
+    "url": "https://www.nepalstock.com/",
+    "docs": "https://www.sebon.gov.np/",
+    "description": "Official Nepal Stock Exchange market-information portal and Securities Board of Nepal investor-protection and securities-market regulatory resources.",
+    "uses": "Access exchange-published market summaries, listed-security price information and market notices; study securities-market regulation and investor education using official SEBON materials.",
+    "audience": "Investors, market researchers, brokers, listed companies, securities professionals and students",
+    "industry": "Capital markets, securities trading and investment education in Nepal",
+    "organizationType": "Nepal Stock Exchange and Securities Board of Nepal",
+    "access": "Public market information and regulatory/investor education resources",
+    "pricing": "Public information access is free; brokerage, trading and market-data terms may differ by service",
+    "evidence": [
+      "https://www.nepalstock.com/",
+      "https://www.nepalstock.com/today-price",
+      "https://www.sebon.gov.np/",
+      "https://www.sebon.gov.np/uploads/uploads/8vjyqESdkGGheki88AA5NS2yremG1FMX8VpMw0ZO.pdf"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "NEPSE",
+      "stock market",
+      "securities",
+      "SEBON",
+      "market data",
+      "investor education",
+      "Nepal"
+    ],
+    "verificationLevel": "Official primary-source review",
+    "verificationNotes": "Reviewed NEPSE's official market-information pages and SEBON's official investor-education handbook. The exchange is the primary source for its own market information; SEBON is the securities regulator and primary source for its investor-protection and education material. Prices and trading data are time-sensitive and must be checked at source."
+  },
+  {
+    "id": "finance-004",
+    "name": "Distributed Ledger Technology and Tokenisation in Financial Markets",
+    "department": "finance",
+    "subcategory": "Blockchain, DLT, tokenised assets, settlement and financial-market infrastructure",
+    "type": "Central-bank research and financial-market infrastructure reference",
+    "url": "https://www.bis.org/publications/aer-2026.htm",
+    "docs": "https://www.bis.org/publ/arpdf/ar2026e.htm",
+    "description": "Bank for International Settlements research describing distributed-ledger infrastructure and tokenisation in financial applications, including programmable workflows, asset transfer and settlement considerations.",
+    "uses": "Understand DLT-based financial-market infrastructure, tokenised assets, programmable settlement and potential operational benefits and risks; distinguish institutional tokenisation research from speculative crypto-asset promotion.",
+    "audience": "Financial infrastructure architects, banks, payment operators, regulators, fintech researchers and institutional technology teams",
+    "industry": "Financial markets, banking infrastructure, payments and distributed systems",
+    "organizationType": "Bank for International Settlements",
+    "access": "Public official research and publications",
+    "pricing": "Free public research; production infrastructure and services may have separate costs",
+    "evidence": [
+      "https://www.bis.org/publications/aer-2026.htm",
+      "https://www.bis.org/publ/arpdf/ar2026e.htm"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "blockchain",
+      "distributed ledger technology",
+      "DLT",
+      "tokenisation",
+      "settlement",
+      "financial infrastructure",
+      "BIS"
+    ],
+    "verificationLevel": "Official primary-source review",
+    "verificationNotes": "Reviewed BIS official Annual Economic Report 2026 material on DLT and tokenisation. The source discusses programmable infrastructure, tokenised assets and settlement possibilities while noting that tokenisation does not automatically require DLT and that benefits depend on reliable forms of money on-ledger. This record is educational, not an investment endorsement."
+  },
+  {
+    "id": "finance-005",
+    "name": "Responsible Artificial Intelligence in Financial Services",
+    "department": "finance",
+    "subcategory": "Financial AI, model governance, fraud detection, risk management and supervisory technology",
+    "type": "Financial Stability Board policy and supervisory reference",
+    "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/",
+    "docs": "https://www.fsb.org/uploads/P101025.pdf",
+    "description": "Financial Stability Board sound practices for responsible AI adoption in financial institutions, covering organisation-wide governance and management of risks throughout the AI lifecycle.",
+    "uses": "Design AI governance and controls for financial services; assess use-case materiality, data governance, explainability, performance evaluation, human oversight, cyber risk and third-party AI dependencies.",
+    "audience": "Banks, insurers, asset managers, financial regulators, model-risk teams, compliance leaders and financial AI developers",
+    "industry": "Financial services, banking, insurance, asset management and financial supervision",
+    "organizationType": "Financial Stability Board",
+    "access": "Public official report and policy guidance",
+    "pricing": "Free public guidance; implementation costs depend on institutional systems and controls",
+    "evidence": [
+      "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/",
+      "https://www.fsb.org/uploads/P101025.pdf"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "financial AI",
+      "AI governance",
+      "model risk",
+      "fraud detection",
+      "RegTech",
+      "SupTech",
+      "human oversight",
+      "third-party risk"
+    ],
+    "verificationLevel": "Official primary-source review",
+    "verificationNotes": "Reviewed the FSB's final October 2026 sound-practices publication and report. It sets out 12 practices covering organisation-wide governance and lifecycle controls including risk assessment, data governance, explainability, evaluation, human oversight, cyber risk and third-party dependencies. This is policy guidance, not a substitute for applicable local law or supervisory requirements."
   }
 ]
