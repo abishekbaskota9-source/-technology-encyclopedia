@@ -686,5 +686,72 @@
     ],
     "verificationNotes": "Manually reviewed the DOE HydroWIRES initiative page and DOE Hydropower Program overview. DOE states the initiative's grid reliability, resilience and integration mission, its national-laboratory partnerships, and research focus areas. This is a research initiative, not a commercial product; the program's geographic remit is the U.S. and does not imply Nepal-specific funding or service availability.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "hydropower-159",
+    "name": "Pumped Storage Hydropower (PSH)",
+    "department": "hydropower",
+    "subcategory": "Long-duration electricity storage, grid flexibility and renewable integration",
+    "type": "Hydropower energy-storage technology",
+    "url": "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+    "docs": "https://www.energy.gov/cmei/water/how-pumped-storage-hydropower-works",
+    "description": "Hydroelectric energy-storage configuration using upper and lower reservoirs at different elevations. During discharge, water flows through turbines to generate electricity; during recharge, electricity drives pumps to return water to the upper reservoir.",
+    "uses": "Store surplus electricity and dispatch it during higher demand; provide grid flexibility and support integration of variable renewable generation; evaluate open-loop and closed-loop project configurations.",
+    "audience": "Hydropower developers, grid planners, utility engineers, energy-storage researchers, project financiers and environmental/permitting specialists",
+    "industry": "Hydropower, electric utilities, grid-scale energy storage and renewable energy",
+    "organizationType": "Technology category documented by a national energy department",
+    "access": "Public technical overview and educational documentation",
+    "pricing": "Not a single purchasable product; project costs depend on site, civil works, equipment, permitting and grid connection.",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+      "https://www.energy.gov/cmei/water/how-pumped-storage-hydropower-works"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "pumped storage",
+      "hydropower",
+      "long-duration storage",
+      "grid flexibility",
+      "upper reservoir",
+      "lower reservoir",
+      "renewable integration"
+    ],
+    "verificationNotes": "Manually reviewed the U.S. Department of Energy Pumped Storage Hydropower overview and its How It Works page. The primary source describes the two-reservoir arrangement, turbine-based generation during discharge, pumping during recharge, and open-loop versus closed-loop configurations. U.S.-specific market statistics are intentionally not generalized to other countries.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "hydropower-160",
+    "name": "Hydropower Turbine Technologies — Francis, Kaplan, Pelton and Cross-Flow",
+    "department": "hydropower",
+    "subcategory": "Hydraulic turbines, turbine selection and electromechanical plant design",
+    "type": "Hydropower equipment technology family",
+    "url": "https://www.energy.gov/cmei/water/types-hydropower-turbines",
+    "docs": "https://www.energy.gov/cmei/water/types-hydropower-turbines",
+    "description": "Hydropower turbine technology family that converts hydraulic energy into shaft rotation for electrical generation. Selection depends on available head, flow rate, installation conditions, efficiency and project economics.",
+    "uses": "Compare reaction and impulse turbine principles; shortlist Francis, Kaplan/propeller, Pelton and cross-flow designs for feasibility studies; inform turbine-generator specification and hydropower engineering education.",
+    "audience": "Hydropower engineers, mechanical and electrical engineering students, turbine manufacturers, plant operators, consultants and project developers",
+    "industry": "Hydropower generation, mechanical engineering, rotating machinery and electric utilities",
+    "organizationType": "Technology family documented by a national energy department",
+    "access": "Public technical overview and educational documentation",
+    "pricing": "Not a single purchasable product; equipment pricing depends on project-specific design, capacity, materials and supplier quotations.",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/types-hydropower-turbines",
+      "https://www.energy.gov/cmei/water/how-hydropower-works"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "Francis turbine",
+      "Kaplan turbine",
+      "Pelton turbine",
+      "cross-flow turbine",
+      "reaction turbine",
+      "impulse turbine",
+      "hydraulic head",
+      "flow rate"
+    ],
+    "verificationNotes": "Manually reviewed the U.S. Department of Energy turbine technology page. The source distinguishes reaction and impulse turbines, identifies Francis and Kaplan/propeller examples, and describes Pelton and cross-flow impulse turbines, including selection considerations such as head and flow. The entry is a technology overview, not a claim that one turbine type suits every site.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
