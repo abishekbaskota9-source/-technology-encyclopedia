@@ -582,5 +582,109 @@
       "result": "reachable",
       "note": "Reachability check only; content verification is unchanged."
     }
+  },
+  {
+    "id": "ai-340",
+    "name": "vLLM",
+    "department": "ai",
+    "subcategory": "LLM inference serving, distributed execution and model deployment",
+    "type": "Open-source LLM inference and serving engine",
+    "url": "https://github.com/vllm-project/vllm",
+    "docs": "https://docs.vllm.ai/en/latest/",
+    "description": "vLLM is an open-source library for large-language-model inference and serving. Its official documentation describes online and offline inference, an OpenAI-compatible serving API, multimodal inputs, distributed parallelism, quantization and integrations with model and deployment ecosystems.",
+    "uses": "Serve open-weight language models for application backends; run offline batch inference; expose OpenAI-compatible endpoints; scale inference with tensor, pipeline, data, expert or context parallelism; apply supported caching and quantization methods.",
+    "audience": "AI infrastructure engineers, ML platform teams, model-serving developers, researchers and organizations operating LLM workloads",
+    "industry": "Artificial intelligence, cloud infrastructure and developer platforms",
+    "organizationType": "Open-source software project maintained by the vLLM project community",
+    "access": "Public source repository and documentation",
+    "pricing": "No product price stated in the official project documentation; compute, GPU infrastructure and hosted deployment costs are separate.",
+    "evidence": [
+      "https://docs.vllm.ai/en/latest/",
+      "https://github.com/vllm-project/vllm"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "LLM inference",
+      "model serving",
+      "OpenAI-compatible API",
+      "distributed inference",
+      "multimodal",
+      "quantization",
+      "PagedAttention",
+      "MLOps"
+    ],
+    "verificationNotes": "Manually reviewed the official vLLM documentation and linked official project repository. Documentation identifies vLLM as an LLM inference/serving library and provides online/offline inference, API server, multimodal, distributed deployment, integrations and quantization sections. Feature availability depends on model, hardware, backend and release; verify compatibility for a specific deployment.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "electrical-845",
+    "name": "IEC 61850 — Communication Networks and Systems for Power Utility Automation",
+    "department": "electrical",
+    "subcategory": "Power utility automation, substation communications, semantic data models and interoperability",
+    "type": "International electrical power-system automation standards series",
+    "url": "https://iec61850.dvl.iec.ch/what-is-61850/",
+    "docs": "https://webstore.iec.ch/en/publication/6028",
+    "description": "IEC 61850 is an international standards series for power utility automation. The IEC's official overview describes semantic data modelling, System Configuration Language (SCL), communication services and protocols, and security using the IEC 62351 series. Its scope extends beyond substations to distributed energy resources, distribution automation, hydro and gas plants, wind power plants and electric vehicles.",
+    "uses": "Specify interoperable substation and utility automation systems; model electrical assets and functions; engineer system configurations with SCL; exchange real-time operational data among intelligent electronic devices; support automation across generation, distribution and distributed energy resources.",
+    "audience": "Electric utilities, protection and control engineers, substation automation specialists, system integrators, grid operators, equipment manufacturers and engineering consultants",
+    "industry": "Electric power generation, transmission, distribution, hydropower and grid automation",
+    "organizationType": "International standards series published by the International Electrotechnical Commission (IEC)",
+    "access": "IEC 61850 overview is publicly available; normative standards are catalogued by IEC and may require purchase or licensing.",
+    "pricing": "Not recorded; price varies by IEC publication and format.",
+    "evidence": [
+      "https://iec61850.dvl.iec.ch/what-is-61850/",
+      "https://webstore.iec.ch/en/publication/6028",
+      "https://webstore.iec.ch/en/publication/105222"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "IEC 61850",
+      "substation automation",
+      "IED",
+      "SCL",
+      "power utility automation",
+      "DER",
+      "hydropower",
+      "IEC 62351",
+      "grid interoperability"
+    ],
+    "verificationNotes": "Manually reviewed the IEC 61850 official explanatory site and IEC Webstore series catalogue. The IEC overview explicitly describes the data model, SCL, communication protocols, IEC 62351 security and the extended application domains. This record describes the standards series, not a specific implementation or certification; consult the applicable individual parts and current editions for project requirements.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "hydropower-158",
+    "name": "HydroWIRES — Water Innovation for a Resilient Electricity System",
+    "department": "hydropower",
+    "subcategory": "Hydropower flexibility, pumped-storage integration, grid reliability and applied R&D",
+    "type": "U.S. Department of Energy hydropower research initiative",
+    "url": "https://www.energy.gov/cmei/water/hydrowires-initiative",
+    "docs": "https://www.energy.gov/cmei/water/hydropower-program",
+    "description": "HydroWIRES is a U.S. Department of Energy initiative focused on understanding and improving hydropower's contributions to electricity-system reliability, resilience and integration. DOE describes research with national laboratories and work on hydropower flexibility, operating strategies and technology solutions for the evolving grid.",
+    "uses": "Inform hydropower and pumped-storage research priorities; investigate flexible plant operations and grid services; support analysis of hydropower's role in renewable integration, grid resilience and reliability; connect national-laboratory research with industry challenges.",
+    "audience": "Hydropower utilities and developers, plant operators, grid planners, researchers, national laboratories, technology suppliers and energy policymakers",
+    "industry": "Hydropower, pumped-storage energy storage, electric utilities and grid modernization",
+    "organizationType": "Government research and development initiative of the U.S. Department of Energy's Hydropower and Hydrokinetic Office",
+    "access": "Public program information and selected research publications are available on DOE websites.",
+    "pricing": "Not applicable to the public research initiative; individual funded projects and services have their own terms.",
+    "evidence": [
+      "https://www.energy.gov/cmei/water/hydrowires-initiative",
+      "https://www.energy.gov/cmei/water/hydropower-program",
+      "https://www.energy.gov/sites/default/files/2022-02/HydroWIRES%20Roadmap%20FINAL%20%28508%20Compliant%29_0.pdf"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-25",
+    "tags": [
+      "Hydropower",
+      "HydroWIRES",
+      "pumped storage",
+      "grid flexibility",
+      "grid resilience",
+      "national laboratories",
+      "hydropower R&D"
+    ],
+    "verificationNotes": "Manually reviewed the DOE HydroWIRES initiative page and DOE Hydropower Program overview. DOE states the initiative's grid reliability, resilience and integration mission, its national-laboratory partnerships, and research focus areas. This is a research initiative, not a commercial product; the program's geographic remit is the U.S. and does not imply Nepal-specific funding or service availability.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
