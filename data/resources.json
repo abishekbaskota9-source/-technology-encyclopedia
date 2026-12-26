@@ -1035,5 +1035,40 @@
     ],
     "verificationLevel": "Official primary-source review",
     "verificationNotes": "Reviewed the FSB's 15 October 2026 final report page, the linked PDF P151026-1.pdf and the official announcement. The report sets out 12 sound practices grouped around organisation-wide AI governance and management of risks across the AI lifecycle, including materiality assessment, model selection, data governance, explainability, performance evaluation, human oversight, cyber/ICT risk and third-party dependencies. The previously stored P101025.pdf was unrelated and has been replaced with the correct report."
+  },
+  {
+    "id": "industry-753",
+    "name": "NIST SP 800-82 Rev. 3 — Guide to Operational Technology (OT) Security",
+    "department": "industry",
+    "subcategory": "Operational technology cybersecurity, industrial control systems and cyber-physical systems",
+    "type": "Government technical cybersecurity guidance publication",
+    "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+    "docs": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf",
+    "description": "NIST technical guidance for securing operational technology while accounting for OT-specific performance, reliability and safety requirements. It covers programmable systems that monitor or control physical processes, including industrial control, building automation and transportation systems.",
+    "uses": "Use as a reference when assessing OT architectures and risk, developing OT cybersecurity programmes, selecting security controls, planning defence-in-depth, and improving monitoring, incident response and recovery for ICS, SCADA, DCS and PLC environments.",
+    "audience": "OT and ICS security engineers, control-system integrators, utility and manufacturing cybersecurity teams, risk managers, system architects and technical auditors",
+    "industry": "Industrial automation, electric utilities, manufacturing, transportation, building automation and critical infrastructure",
+    "organizationType": "U.S. government standards and technical research institution",
+    "access": "NIST publication is available free of charge; organizations outside the U.S. may use it voluntarily, subject to their own applicable requirements.",
+    "pricing": "No charge for the NIST publication.",
+    "evidence": [
+      "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+      "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-26",
+    "tags": [
+      "NIST SP 800-82",
+      "OT security",
+      "ICS",
+      "SCADA",
+      "DCS",
+      "PLC",
+      "cyber-physical systems",
+      "risk management",
+      "industrial cybersecurity"
+    ],
+    "verificationNotes": "Manually reviewed the NIST CSRC publication record and the official NIST-hosted PDF. The CSRC record identifies SP 800-82 Rev. 3, its September 2023 publication date, scope, OT examples and recommended security countermeasures; the PDF confirms free availability and details OT cybersecurity programme, risk-management and architecture material. NIST's page also notes an initial public draft of Revision 4, so this record is explicitly Rev. 3 and must not be presented as a final Rev. 4 publication.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
