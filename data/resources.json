@@ -455,7 +455,7 @@
       "primary documentation"
     ],
     "verificationNotes": "Reviewed the official CrewAI introduction supplied from docs.crewai.com. The documentation describes Flows as the backbone for state management, event-driven execution and conditional control flow, and Crews as teams of role-playing agents that collaborate and delegate tasks. It recommends starting production applications with a Flow and invoking a Crew inside a Flow step for complex autonomous work. Official first Flow, first Crew, installation and documentation index links are included as evidence. Product positioning claims such as 'leading' or 'standard' are not repeated as independently established facts.",
-    "verificationLevel": "Manual primary-source review of official documentation",
+    "verificationLevel": "Manual primary-source review",
     "urlCheck": {
       "checkedAt": "2026-12-25T10:09:13+00:00",
       "httpStatus": 200,
@@ -895,7 +895,7 @@
       "DLT",
       "Basel Committee"
     ],
-    "verificationLevel": "Official primary-source review",
+    "verificationLevel": "Manual primary-source review",
     "verificationNotes": "Reviewed the BIS/BCBS publication page and official release. The source explicitly covers APIs, AI/ML, distributed ledger technology and cloud computing in the banking value chain. This is a supervisory research report, not a technical implementation standard or endorsement of a specific vendor."
   },
   {
@@ -930,7 +930,7 @@
       "payment oversight",
       "Nepal"
     ],
-    "verificationLevel": "Official primary-source review",
+    "verificationLevel": "Manual primary-source review",
     "verificationNotes": "Reviewed NRB's official Payment Systems Department page and its published oversight-report and licensed-institution resources. The department describes policy, licensing, regulation and oversight of PSOs/PSPs and operation of RTGS. Live lists and regulatory requirements can change; re-check NRB before relying on current licensing status."
   },
   {
@@ -965,7 +965,7 @@
       "investor education",
       "Nepal"
     ],
-    "verificationLevel": "Official primary-source review",
+    "verificationLevel": "Manual primary-source review",
     "verificationNotes": "Reviewed NEPSE's official market-information pages and SEBON's official investor-education handbook. The exchange is the primary source for its own market information; SEBON is the securities regulator and primary source for its investor-protection and education material. Prices and trading data are time-sensitive and must be checked at source."
   },
   {
@@ -998,7 +998,7 @@
       "financial infrastructure",
       "BIS"
     ],
-    "verificationLevel": "Official primary-source review",
+    "verificationLevel": "Manual primary-source review",
     "verificationNotes": "Manually reviewed the BIS Annual Economic Report 2025 chapter 'The next-generation monetary and financial system' and the 2024 CPMI report on tokenisation. BIS describes tokenisation as recording claims on traditional ledgers onto programmable platforms and explicitly notes a unified ledger may or may not use DLT. The record therefore treats blockchain/DLT as a possible implementation technology, not a requirement. Tokenisation benefits and risks depend on design, governance and regulation."
   },
   {
@@ -1033,7 +1033,7 @@
       "human oversight",
       "third-party risk"
     ],
-    "verificationLevel": "Official primary-source review",
+    "verificationLevel": "Manual primary-source review",
     "verificationNotes": "Reviewed the FSB's 15 October 2026 final report page, the linked PDF P151026-1.pdf and the official announcement. The report sets out 12 sound practices grouped around organisation-wide AI governance and management of risks across the AI lifecycle, including materiality assessment, model selection, data governance, explainability, performance evaluation, human oversight, cyber/ICT risk and third-party dependencies. The previously stored P101025.pdf was unrelated and has been replaced with the correct report."
   },
   {
