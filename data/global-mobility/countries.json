@@ -1,0 +1,229 @@
+[
+  {
+    "code": "GB",
+    "name": {
+      "en": "United Kingdom",
+      "ne": "बेलायत"
+    },
+    "region": "Europe",
+    "summary": {
+      "en": "Official UK government information for visit, work, study, family and settlement routes.",
+      "ne": "भ्रमण, रोजगारी, अध्ययन, परिवार र settlement सम्बन्धी बेलायत सरकारको आधिकारिक जानकारी।"
+    },
+    "categories": [
+      "visit",
+      "work",
+      "study",
+      "family",
+      "settlement"
+    ],
+    "sources": [
+      {
+        "label": "GOV.UK — Visas and immigration",
+        "url": "https://www.gov.uk/browse/visas-immigration"
+      }
+    ]
+  },
+  {
+    "code": "AU",
+    "name": {
+      "en": "Australia",
+      "ne": "अस्ट्रेलिया"
+    },
+    "region": "Oceania",
+    "summary": {
+      "en": "Department of Home Affairs visa options, conditions and online services.",
+      "ne": "Department of Home Affairs का visa विकल्प, सर्त र online services।"
+    },
+    "categories": [
+      "visit",
+      "work",
+      "study",
+      "family"
+    ],
+    "sources": [
+      {
+        "label": "Department of Home Affairs",
+        "url": "https://immi.homeaffairs.gov.au/"
+      }
+    ]
+  },
+  {
+    "code": "CA",
+    "name": {
+      "en": "Canada",
+      "ne": "क्यानडा"
+    },
+    "region": "North America",
+    "summary": {
+      "en": "IRCC information for visitors, students, workers, permanent residence and citizenship.",
+      "ne": "Visitor, student, worker, permanent residence र citizenship सम्बन्धी IRCC जानकारी।"
+    },
+    "categories": [
+      "visit",
+      "work",
+      "study",
+      "permanent residence"
+    ],
+    "sources": [
+      {
+        "label": "Immigration, Refugees and Citizenship Canada",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+      }
+    ]
+  },
+  {
+    "code": "JP",
+    "name": {
+      "en": "Japan",
+      "ne": "जापान"
+    },
+    "region": "Asia",
+    "summary": {
+      "en": "Immigration Services Agency information on residence status, procedures and official notices.",
+      "ne": "Residence status, आवेदन प्रक्रिया र आधिकारिक सूचनासम्बन्धी Immigration Services Agency को जानकारी।"
+    },
+    "categories": [
+      "visit",
+      "work",
+      "study",
+      "residence"
+    ],
+    "sources": [
+      {
+        "label": "Immigration Services Agency of Japan",
+        "url": "https://www.moj.go.jp/isa/"
+      }
+    ]
+  },
+  {
+    "code": "KR",
+    "name": {
+      "en": "South Korea",
+      "ne": "दक्षिण कोरिया"
+    },
+    "region": "Asia",
+    "summary": {
+      "en": "Official visa information and the separate Employment Permit System (EPS) for eligible workers.",
+      "ne": "आधिकारिक visa जानकारी तथा योग्य कामदारका लागि छुट्टै Employment Permit System (EPS)।"
+    },
+    "categories": [
+      "visit",
+      "work",
+      "study",
+      "EPS"
+    ],
+    "sources": [
+      {
+        "label": "Korea Visa Portal",
+        "url": "https://www.visa.go.kr/"
+      },
+      {
+        "label": "Employment Permit System",
+        "url": "https://www.eps.go.kr/"
+      }
+    ]
+  },
+  {
+    "code": "AE",
+    "name": {
+      "en": "United Arab Emirates",
+      "ne": "संयुक्त अरब इमिरेट्स"
+    },
+    "region": "Middle East",
+    "summary": {
+      "en": "ICP residence and entry services plus MOHRE employment and work-permit information.",
+      "ne": "ICP का entry/residence services र MOHRE का रोजगार तथा work-permit जानकारी।"
+    },
+    "categories": [
+      "visit",
+      "work",
+      "residence",
+      "employment"
+    ],
+    "sources": [
+      {
+        "label": "Federal Authority for Identity, Citizenship, Customs & Port Security (ICP)",
+        "url": "https://icp.gov.ae/en/"
+      },
+      {
+        "label": "Ministry of Human Resources & Emiratisation (MOHRE)",
+        "url": "https://www.mohre.gov.ae/en/"
+      }
+    ]
+  },
+  {
+    "code": "US",
+    "name": {
+      "en": "United States",
+      "ne": "संयुक्त राज्य अमेरिका"
+    },
+    "region": "North America",
+    "summary": {
+      "en": "USCIS and Department of State resources for employment, study, exchange and visitor visa categories.",
+      "ne": "रोजगारी, अध्ययन, exchange र visitor visa का लागि USCIS तथा Department of State का स्रोतहरू।"
+    },
+    "categories": [
+      "visit",
+      "work",
+      "study",
+      "exchange",
+      "immigration"
+    ],
+    "sources": [
+      {
+        "label": "USCIS — Working in the United States",
+        "url": "https://www.uscis.gov/working-in-the-united-states"
+      },
+      {
+        "label": "US Department of State — Visas",
+        "url": "https://travel.state.gov/content/travel/en/us-visas.html"
+      }
+    ]
+  },
+  {
+    "code": "EU",
+    "name": {
+      "en": "Europe (country-by-country)",
+      "ne": "युरोप (देशअनुसार)"
+    },
+    "region": "Europe",
+    "summary": {
+      "en": "EU-level guidance is a starting point only. National visa and residence rules remain country-specific.",
+      "ne": "EU-स्तरको जानकारी सुरुवातका लागि मात्र हो। प्रत्येक देशका visa र residence नियम अलग हुन्छन्।"
+    },
+    "categories": [
+      "work",
+      "study",
+      "family",
+      "residence"
+    ],
+    "sources": [
+      {
+        "label": "European Commission — EU Immigration Portal",
+        "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal_en"
+      }
+    ]
+  },
+  {
+    "code": "OT",
+    "name": {
+      "en": "Other countries",
+      "ne": "अन्य देशहरू"
+    },
+    "region": "Global",
+    "summary": {
+      "en": "Country records will be added only after the responsible national immigration authority or embassy source is identified and reviewed.",
+      "ne": "सम्बन्धित देशको immigration authority वा embassy को आधिकारिक स्रोत पहिचान र समीक्षा भएपछि मात्र नयाँ देश थपिनेछ।"
+    },
+    "categories": [
+      "country-specific"
+    ],
+    "sources": [
+      {
+        "label": "Use the destination country's official immigration authority or embassy",
+        "url": "https://www.mea.gov.in/indian-missions-abroad.htm"
+      }
+    ]
+  }
+]
