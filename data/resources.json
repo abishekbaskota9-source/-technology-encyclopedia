@@ -1242,5 +1242,137 @@
     ],
     "verificationNotes": "Manually reviewed CME Group's official Develop to Globex page. It identifies iLink as the order-routing interface for CME-listed derivatives, EBS Market and BrokerTec, describes its FIX basis and two gateway models, and states that applications must complete certification before production access. The record does not imply that access is open to all retail users or that connectivity is free.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-005",
+    "name": "CME Group Trading Psychology Course",
+    "department": "trading",
+    "subcategory": "Trading psychology, emotional intelligence, trader discipline and loss acceptance",
+    "type": "Exchange-published trader education course",
+    "url": "https://www.cmegroup.com/education/courses/trading-psychology",
+    "docs": "https://www.cmegroup.com/education/courses/trading-psychology",
+    "description": "CME Group educational course covering the psychological barriers traders may face, emotional intelligence, self-confidence, mathematical expectations, planning for losses and trader qualities.",
+    "uses": "Study emotional responses to gains and losses; understand personal psychological barriers; connect trading behavior with an individualized trading plan; practice accepting that losses are part of trading.",
+    "audience": "Futures traders, trading students, educators and market participants studying trading behavior",
+    "industry": "Financial markets, derivatives and trader education",
+    "organizationType": "Regulated derivatives exchange and market education provider",
+    "access": "Public online course overview and lessons",
+    "pricing": "No fee stated on the official course page; confirm any account or access requirements on CME Group's site",
+    "evidence": [
+      "https://www.cmegroup.com/education/courses/trading-psychology",
+      "https://www.cmegroup.com/education/courses/trading-psychology/emotional-intelligence",
+      "https://www.cmegroup.com/education/courses/trading-psychology/planning-for-trading-losses"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "trading psychology",
+      "emotional intelligence",
+      "fear",
+      "loss aversion",
+      "self-confidence",
+      "discipline",
+      "futures"
+    ],
+    "verificationNotes": "Manually reviewed CME Group's official course overview and lesson pages. The course explicitly covers psychological barriers, emotional responses to losses, self-confidence and individualized trading plans. Educational content, not evidence that any specific psychological technique guarantees profitability.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-006",
+    "name": "CME Group Building a Trade Plan Course",
+    "department": "trading",
+    "subcategory": "Trading discipline, planning, risk psychology, execution rules and trader journaling",
+    "type": "Exchange-published trader education course",
+    "url": "https://www.cmegroup.com/education/courses/building-a-trade-plan",
+    "docs": "https://www.cmegroup.com/education/courses/building-a-trade-plan",
+    "description": "CME Group course explaining the components of a trading plan, including objectives, methodology, risk management, trading strategies and a trader log.",
+    "uses": "Create written entry and exit criteria; define risk controls before trading; document methodology and objectives; maintain a trader log to review decisions and behavior.",
+    "audience": "Futures traders, developing traders, trading educators and risk-management learners",
+    "industry": "Financial markets, derivatives and trader education",
+    "organizationType": "Regulated derivatives exchange and market education provider",
+    "access": "Public online course overview and lessons",
+    "pricing": "No fee stated on the official course page; confirm any account or access requirements on CME Group's site",
+    "evidence": [
+      "https://www.cmegroup.com/education/courses/building-a-trade-plan",
+      "https://www.cmegroup.com/education/courses/building-a-trade-plan/trading-strategies-in-your-trade-plan"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "trading plan",
+      "discipline",
+      "risk management",
+      "entry criteria",
+      "exit criteria",
+      "trader log",
+      "emotional control"
+    ],
+    "verificationNotes": "Manually reviewed CME Group's official course overview and strategy lesson. The overview lists objectives, methodology, risk management, strategies and trader log as plan components; the lesson explains why predefined criteria help reduce emotion-driven decisions. This is educational guidance, not a guarantee of trading outcomes.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-007",
+    "name": "CFA Institute — The Behavioral Biases of Individuals",
+    "department": "trading",
+    "subcategory": "Behavioral finance, cognitive biases, emotional biases and financial decision-making",
+    "type": "Professional curriculum reading and behavioral-finance learning resource",
+    "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/the-behavioral-biases-of-individuals",
+    "docs": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/the-behavioral-biases-of-individuals",
+    "description": "CFA Institute 2026 curriculum reading describing behavioral biases in financial decision-making and distinguishing cognitive errors from emotional biases.",
+    "uses": "Identify confirmation, representativeness, illusion-of-control, hindsight, anchoring, availability, loss-aversion, overconfidence, self-control and regret-aversion biases; assess how these may affect investment and trading decisions.",
+    "audience": "Investment professionals, portfolio managers, analysts, finance students and traders studying behavioral finance",
+    "industry": "Investment management, capital markets and professional financial education",
+    "organizationType": "Global investment professional association and education provider",
+    "access": "Public summary and learning outcomes; full curriculum reading is accessed through the CFA Institute Learning Ecosystem",
+    "pricing": "Full reading access may require CFA Program candidate or other eligible access; no standalone price confirmed on the reviewed page",
+    "evidence": [
+      "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/the-behavioral-biases-of-individuals"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "behavioral finance",
+      "cognitive bias",
+      "emotional bias",
+      "confirmation bias",
+      "loss aversion",
+      "overconfidence",
+      "anchoring",
+      "decision making"
+    ],
+    "verificationNotes": "Manually reviewed the official CFA Institute 2026 curriculum page, including introduction, learning outcomes and summary. The page distinguishes cognitive errors and emotional biases and lists specific examples. It is a finance/investment decision-making resource; the listed biases are not diagnoses and do not predict an individual's behavior with certainty.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-008",
+    "name": "American Psychological Association — The Psychology of Decision Making",
+    "department": "trading",
+    "subcategory": "Foundational human psychology, cognitive processes, decision-making and social influence in markets",
+    "type": "Professional psychology education course",
+    "url": "https://www.apa.org/education-career/training/psyclearn-everyday-life-decision-making.html",
+    "docs": "https://www.apa.org/education-career/training/psyclearn-everyday-life-decision-making.html",
+    "description": "American Psychological Association on-demand training describing psychological and environmental factors that shape decisions, including cognitive processes, motivation, interpersonal influence and group dynamics.",
+    "uses": "Build foundational understanding of decision-making processes and biases relevant to evaluating market narratives, crowd influence, social trading signals and emotionally charged choices.",
+    "audience": "Psychology learners, finance educators, traders and professionals interested in evidence-informed decision-making",
+    "industry": "Psychology education and behavioral science",
+    "organizationType": "Professional association for psychology",
+    "access": "Official course information is publicly accessible; training is offered on demand",
+    "pricing": "Course price or access conditions were not confirmed from the reviewed page",
+    "evidence": [
+      "https://www.apa.org/education-career/training/psyclearn-everyday-life-decision-making.html"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "human psychology",
+      "decision making",
+      "cognitive processes",
+      "motivation",
+      "social influence",
+      "group dynamics",
+      "bias"
+    ],
+    "verificationNotes": "Manually reviewed the APA's official course page, dated May 2025. The page explicitly describes cognitive and motivational processes, interpersonal influence and group dynamics in decision-making. This is foundational psychology education, not a trading-specific course; its inclusion supports the general psychology foundations of the Trading Psychology category.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
