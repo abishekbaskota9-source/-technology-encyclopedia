@@ -1070,5 +1070,41 @@
     ],
     "verificationNotes": "Manually reviewed the NIST CSRC publication record and the official NIST-hosted PDF. The CSRC record identifies SP 800-82 Rev. 3, its September 2023 publication date, scope, OT examples and recommended security countermeasures; the PDF confirms free availability and details OT cybersecurity programme, risk-management and architecture material. NIST's page also notes an initial public draft of Revision 4, so this record is explicitly Rev. 3 and must not be presented as a final Rev. 4 publication.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-754",
+    "name": "NIST SP 1339 — OT Backup Quick Start Guide",
+    "department": "industry",
+    "subcategory": "Operational technology backup management, incident recovery and industrial cybersecurity",
+    "type": "Government technical quick-start guide",
+    "url": "https://csrc.nist.gov/pubs/sp/1339/final",
+    "docs": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1339.pdf",
+    "description": "NIST guidance for developing an operational technology backup strategy to support reliable operations and recovery from cyber incidents or system failures. It addresses asset identification, backup planning, backup integrity and restoration testing.",
+    "uses": "Identify OT devices and configurations that need protection; prioritize assets by mission criticality; define backup frequency, media and storage locations; integrate backup-impacting changes with change management; protect backup integrity and test restoration procedures.",
+    "audience": "OT operators, industrial control-system engineers, manufacturing cybersecurity teams, system integrators, asset owners and incident-recovery planners",
+    "industry": "Manufacturing, industrial automation, utilities and critical infrastructure",
+    "organizationType": "U.S. government technical research and cybersecurity institution",
+    "access": "Public NIST publication and downloadable two-page guide",
+    "pricing": "No charge for the public NIST publication",
+    "evidence": [
+      "https://csrc.nist.gov/pubs/sp/1339/final",
+      "https://www.nist.gov/publications/ot-backup-quick-start-guide",
+      "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1339.pdf"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "NIST SP 1339",
+      "OT backups",
+      "backup management",
+      "ICS",
+      "PLC",
+      "SCADA",
+      "DCS",
+      "incident recovery",
+      "manufacturing cybersecurity"
+    ],
+    "verificationNotes": "Manually reviewed the NIST CSRC final publication record, NIST publication page and official NIST-hosted PDF. The sources identify SP 1339 as a final June 17, 2026 publication and explicitly recommend integrating backups with change management, identifying critical OT assets and configurations, defining backup frequency and storage, protecting integrity, and testing restoration. This is a concise quick-start guide, not a complete OT backup standard or a substitute for site-specific safety and recovery engineering.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
