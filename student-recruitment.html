@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b1b">
+<meta name="description" content="JAWAAF Student Recruitment — register for study abroad counselling and destination guidance.">
+<title>JAWAAF | Student Recruitment</title>
+<style>
+:root{color-scheme:dark;--bg:#080b1b;--panel:#11162b;--line:#283052;--text:#f4f5ff;--muted:#a9b0ca;--gold:#e8bd65;--purple:#9274ff;--green:#58d6a0;--red:#ff8585}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#24204d 0,transparent 36%),radial-gradient(ellipse at 90% 12%,#15284b 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.6 Inter,system-ui,sans-serif}a{color:var(--gold)}.wrap{width:min(1080px,calc(100% - 28px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #ffffff18;gap:12px}.brand{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:800;letter-spacing:.04em}.mark{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),#4733a4);font-weight:900}.brand small{display:block;color:var(--muted);font-weight:500;letter-spacing:.12em;font-size:10px}.nav{display:flex;gap:16px;align-items:center;color:var(--muted);font-size:13px}.nav a{text-decoration:none}.hero{padding:46px 0 22px;max-width:850px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.07;letter-spacing:-.04em;margin:12px 0}.hero h1 span{background:linear-gradient(90deg,#fff,var(--gold),#b69bff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:760px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}.stat,.panel{background:linear-gradient(150deg,#151b34,#0e1326);border:1px solid var(--line);border-radius:15px;padding:18px}.stat strong{display:block;font-size:24px;color:var(--gold)}.stat small{color:var(--muted)}.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;align-items:start}.panel h2{font-size:21px;margin:0 0 5px}.muted{color:var(--muted);font-size:13px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-size:12px;color:#d9def3;font-weight:650}input,select,textarea{width:100%;background:#0b1022;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px 12px;font:inherit;min-width:0}input:focus,select:focus{outline:2px solid #9274ff66;border-color:var(--purple)}.check{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);margin:12px 0}.check input{width:17px;height:17px;flex:none;margin-top:1px}.btn{border:0;border-radius:10px;padding:12px 18px;background:linear-gradient(100deg,#9274ff,#5e4bc3);color:white;font-weight:750;cursor:pointer}.btn.secondary{background:#202846;border:1px solid var(--line)}.btn:disabled{opacity:.55;cursor:not-allowed}.status{margin-top:12px;font-size:13px;min-height:20px}.success{color:var(--green)}.error{color:var(--red)}.hide{display:none!important}.note{border-left:3px solid var(--gold);padding:10px 12px;background:#e8bd6510;color:var(--muted);font-size:12px;margin-top:14px}.admin{margin:36px 0}.tablewrap{overflow:auto;margin-top:14px}table{width:100%;border-collapse:collapse;min-width:900px;font-size:12px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--gold)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.toolbar input,.toolbar select{max-width:230px}.honeypot{position:absolute;left:-9999px;opacity:0}.footer{margin:42px 0 24px;border-top:1px solid #ffffff18;padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.nav{gap:9px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./data/global-mobility/supabase-config.js"></script>
+</head>
+<body><div class="wrap">
+<header class="top"><a class="brand" href="./nepal-students.html"><span class="mark">J</span><span>JAWAAF<small>GLOBAL MOBILITY DATABASE</small></span></a><nav class="nav"><a href="./nepal-students.html">Student Database</a><a href="./global-mobility.html">Global Mobility</a><a href="#admin">Admin</a></nav></header>
+<section class="hero"><div class="eyebrow">STUDY ABROAD • STUDENT RECRUITMENT</div><h1>Build your <span>global study journey.</span></h1><p>Register for an initial study-abroad profile assessment. Share your study level, preferred destination and contact preference. JAWAAF will contact you only if you choose to receive marketing and counselling updates.</p>
+<div class="stats"><div class="stat"><strong>5,000</strong><small>Campaign registration target</small></div><div class="stat"><strong>All</strong><small>Study destinations</small></div><div class="stat"><strong>+2</strong><small>And higher education levels</small></div></div></section>
+<main class="layout">
+<section class="panel"><h2>Student Registration</h2><div class="muted">विद्यार्थी दर्ता फारम • Fields marked * are required.</div>
+<form id="leadForm" autocomplete="on"><div class="formgrid">
+<div class="field"><label for="fullName">Full name *</label><input id="fullName" maxlength="120" required placeholder="Your full name"></div>
+<div class="field"><label for="age">Age *</label><input id="age" type="number" min="16" max="100" required></div>
+<div class="field"><label for="mobile">Mobile number *</label><input id="mobile" type="tel" maxlength="24" required placeholder="+977..."></div>
+<div class="field"><label for="whatsapp">WhatsApp number</label><input id="whatsapp" type="tel" maxlength="24" placeholder="+977..."></div>
+<div class="field"><label for="email">Email</label><input id="email" type="email" maxlength="254" placeholder="name@example.com"></div>
+<div class="field"><label for="contactChannel">Preferred contact channel *</label><select id="contactChannel" required><option value="WhatsApp">WhatsApp</option><option value="Phone">Phone</option><option value="Email">Email</option></select></div>
+<div class="field"><label for="province">Province</label><input id="province" maxlength="80"></div>
+<div class="field"><label for="district">District</label><input id="district" maxlength="80"></div>
+<div class="field"><label for="education">Current / highest education *</label><select id="education" required><option value="">Select level</option><option>Plus Two</option><option>Diploma</option><option>Bachelor</option><option>Master</option><option>MPhil</option><option>PhD</option><option>Other</option></select></div>
+<div class="field"><label for="qualification">Qualification / stream</label><input id="qualification" maxlength="120" placeholder="e.g. Management, Science, IT"></div>
+<div class="field"><label for="institution">School / College / University</label><input id="institution" maxlength="180"></div>
+<div class="field"><label for="completionYear">Completion year</label><input id="completionYear" type="number" min="1990" max="2100" placeholder="2026"></div>
+<div class="field"><label for="gpa">GPA / Percentage</label><input id="gpa" maxlength="30"></div>
+<div class="field"><label for="englishTest">English test status</label><select id="englishTest"><option value="">Select</option><option>IELTS</option><option>PTE</option><option>TOEFL</option><option>Duolingo</option><option>Other</option><option>None</option><option>Preparing</option></select></div>
+<div class="field"><label for="englishScore">English test score</label><input id="englishScore" maxlength="30"></div>
+<div class="field"><label for="country">Preferred destination *</label><select id="country" required><option value="">Choose a country</option><option>UK</option><option>Australia</option><option>Canada</option><option>Japan</option><option>South Korea</option><option>USA</option><option>New Zealand</option><option>Europe</option><option>UAE</option><option>Other</option><option>Undecided</option></select></div>
+<div class="field"><label for="intake">Preferred intake</label><input id="intake" maxlength="60" placeholder="e.g. Sep 2027"></div>
+<div class="field"><label for="budget">Annual budget (NPR)</label><input id="budget" type="number" min="0" step="1000"></div>
+<div class="field"><label for="interest">Study subject / interest</label><input id="interest" maxlength="160"></div>
+<div class="field full hide" aria-hidden="true"><label for="website">Website</label><input id="website" tabindex="-1" autocomplete="off"></div>
+</div>
+<div id="guardianBox" class="note hide"><strong>Guardian involvement required for applicants under 18.</strong><div class="field" style="margin-top:8px"><label for="guardianName">Parent / guardian full name *</label><input id="guardianName" maxlength="120"></div><label class="check"><input id="guardianConsent" type="checkbox"> Parent/guardian confirms they have reviewed this registration and consent to JAWAAF contacting the student/guardian about study-abroad guidance.</label></div>
+<label class="check"><input id="marketingConsent" type="checkbox" required> I agree that JAWAAF may contact me through my selected channel about study programmes, admissions, scholarships and counselling. This is optional; I can withdraw consent at any time. My information will not be sold.</label>
+<div class="muted">For applicants under 18, parent/guardian consent is also required. Do not submit passport, citizenship, bank or visa documents through this form.</div>
+<div style="margin-top:15px"><button class="btn" id="submitBtn" type="submit">Submit Student Registration</button></div><div id="formStatus" class="status" role="status" aria-live="polite"></div>
+</form></section>
+<aside class="panel"><h2>What happens next?</h2><p class="muted">1. Submit your registration and contact consent.</p><p class="muted">2. JAWAAF reviews your education level and destination preference.</p><p class="muted">3. A counsellor contacts you through your selected channel.</p><p class="muted">4. You decide whether to proceed with counselling or application support.</p><div class="note">Admission, scholarship and visa decisions are made by institutions and government authorities. JAWAAF does not guarantee outcomes. Always verify current visa rules on official government websites.</div><p class="muted" style="margin-top:18px">Privacy: your lead is stored in a private database. Public visitors cannot browse student contact details.</p><a href="./nepal-students.html">Explore verified education information →</a></aside>
+</main>
+<section class="panel admin" id="admin"><h2>JAWAAF Admin CRM</h2><p class="muted">Authorized team members only. Admin access requires a Supabase account with app metadata role set to admin.</p>
+<div id="adminLogin"><div class="formgrid"><div class="field"><label for="adminEmail">Admin email</label><input id="adminEmail" type="email" autocomplete="username"></div><div class="field"><label for="adminPassword">Password</label><input id="adminPassword" type="password" autocomplete="current-password"></div></div><div class="toolbar"><button class="btn secondary" id="loginBtn" type="button">Admin Sign in</button></div><div id="adminStatus" class="status" role="status"></div></div>
+<div id="adminApp" class="hide"><div class="stats"><div class="stat"><strong id="totalLeads">0</strong><small>Total leads</small></div><div class="stat"><strong id="qualifiedLeads">0</strong><small>Qualified</small></div><div class="stat"><strong id="enrolledLeads">0</strong><small>Enrolled</small></div></div>
+<div class="toolbar"><input id="searchLeads" placeholder="Search name / phone / email"><select id="filterStatus"><option value="">All statuses</option><option>New</option><option>Contacted</option><option>Qualified</option><option>Counselling</option><option>Application</option><option>Offer</option><option>Visa</option><option>Enrolled</option><option>Not interested</option><option>Opted out</option></select><button class="btn secondary" id="refreshBtn" type="button">Refresh</button><button class="btn secondary" id="exportBtn" type="button">Export CSV</button><button class="btn secondary" id="logoutBtn" type="button">Sign out</button></div>
+<div class="tablewrap"><table><thead><tr><th>Lead</th><th>Contact</th><th>Education</th><th>Destination</th><th>Budget</th><th>Consent</th><th>Status</th><th>Action</th></tr></thead><tbody id="leadRows"><tr><td colspan="8">Sign in to load records.</td></tr></tbody></table></div><div id="crmStatus" class="status"></div></div></section>
+<footer class="footer">© <span id="year"></span> JAWAAF Global Mobility Database. Private student data is accessible only to authorized administrators.</footer>
+</div>
+<script>
+const cfg=window.JAWAAF_SUPABASE_CONFIG;
+const db=(cfg?.url&&cfg?.publishableKey&&window.supabase?.createClient)?window.supabase.createClient(cfg.url,cfg.publishableKey):null;
+const $=id=>document.getElementById(id);
+let leadCache=[];
+const setStatus=(id,msg,kind="")=>{$(id).textContent=msg;$(id).className="status "+kind;};
+const val=id=>$(id).value.trim();
+$("year").textContent=new Date().getFullYear();
+$("age").addEventListener("input",()=>{$("guardianBox").classList.toggle("hide",!(Number($("age").value)>0&&Number($("age").value)<18));});
+$("leadForm").addEventListener("submit",async e=>{
+ e.preventDefault(); if(!db){setStatus("formStatus","Database configuration unavailable.","error");return;}
+ if(val("website"))return;
+ const age=Number(val("age")),under=age<18;
+ if(!val("mobile")||(!val("email")&&!val("mobile"))){setStatus("formStatus","Please provide a valid mobile number.","error");return;}
+ if(under&&(!val("guardianName")||!$("guardianConsent").checked)){setStatus("formStatus","Parent/guardian name and consent are required for applicants under 18.","error");return;}
+ if(!$("marketingConsent").checked){setStatus("formStatus","Marketing consent is required to submit this contact request.","error");return;}
+ const payload={full_name:val("fullName"),age,mobile_number:val("mobile"),whatsapp_number:val("whatsapp")||null,email:val("email")||null,province:val("province")||null,district:val("district")||null,education_level:val("education"),qualification:val("qualification")||null,institution_name:val("institution")||null,completion_year:val("completionYear")?Number(val("completionYear")):null,gpa_or_percentage:val("gpa")||null,english_test:val("englishTest")||null,english_score:val("englishScore")||null,preferred_country:val("country"),preferred_intake:val("intake")||null,annual_budget_npr:val("budget")?Number(val("budget")):null,study_interest:val("interest")||null,lead_source:"JAWAAF Website",preferred_contact_channel:val("contactChannel"),marketing_consent:true,guardian_consent_attested:under&&$("guardianConsent").checked,guardian_name:under?val("guardianName"):null};
+ $("submitBtn").disabled=true;setStatus("formStatus","Submitting securely…");
+ const {error}=await db.from("ns_recruitment_leads").insert(payload);
+ $("submitBtn").disabled=false;
+ if(error){setStatus("formStatus","Could not submit: "+error.message,"error");return;}
+ $("leadForm").reset();$("guardianBox").classList.add("hide");setStatus("formStatus","Registration received. JAWAAF may contact you using your selected channel. Thank you!","success");
+});
+async function adminLoad(){
+ const {data:{user},error:userErr}=await db.auth.getUser();
+ if(userErr||!user){$("adminLogin").classList.remove("hide");$("adminApp").classList.add("hide");return;}
+ if(user.app_metadata?.role!=="admin"){setStatus("adminStatus","This account is not authorized for JAWAAF CRM. Ask the project owner to grant app_metadata.role = admin.","error");await db.auth.signOut();return;}
+ $("adminLogin").classList.add("hide");$("adminApp").classList.remove("hide");await loadLeads();
+}
+async function loadLeads(){
+ setStatus("crmStatus","Loading leads…");
+ const {data,error}=await db.from("ns_recruitment_leads").select("*").order("created_at",{ascending:false}).limit(1000);
+ if(error){setStatus("crmStatus","Could not load leads: "+error.message,"error");return;}
+ leadCache=data||[];$("totalLeads").textContent=leadCache.length;$("qualifiedLeads").textContent=leadCache.filter(x=>x.status==="Qualified").length;$("enrolledLeads").textContent=leadCache.filter(x=>x.status==="Enrolled").length;renderLeads();setStatus("crmStatus","Loaded "+leadCache.length+" leads.");
+}
+function renderLeads(){
+ const term=val("searchLeads").toLowerCase(),status=val("filterStatus");
+ const rows=leadCache.filter(x=>(!status||x.status===status)&&(!term||[x.full_name,x.mobile_number,x.email,x.lead_code].some(v=>(v||"").toLowerCase().includes(term))));
+ $("leadRows").innerHTML=rows.map(x=>{const opts=["New","Contacted","Qualified","Counselling","Application","Offer","Visa","Enrolled","Not interested","Opted out"].map(s=>'<option '+(x.status===s?'selected':'')+'>'+s+'</option>').join("");return '<tr><td><strong>'+esc(x.full_name)+'</strong><br><span class="muted">'+esc(x.lead_code)+' · '+new Date(x.created_at).toLocaleDateString()+'</span></td><td>'+esc(x.mobile_number)+'<br>'+esc(x.email||"")+'</td><td>'+esc(x.education_level)+'<br>'+esc(x.qualification||"")+'</td><td>'+esc(x.preferred_country)+'<br>'+esc(x.preferred_intake||"")+'</td><td>'+esc(x.annual_budget_npr||"—")+'</td><td>'+ (x.marketing_consent?"Yes":"No")+'<br><span class="muted">'+new Date(x.consent_at).toLocaleDateString()+'</span></td><td><select data-status="'+x.id+'">'+opts+'</select></td><td><button class="btn secondary" data-save="'+x.id+'" type="button">Save</button></td></tr>';}).join("")||'<tr><td colspan="8">No matching leads.</td></tr>';
+}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+$("loginBtn").onclick=async()=>{if(!db){setStatus("adminStatus","Database configuration unavailable.","error");return;}setStatus("adminStatus","Signing in…");const {error}=await db.auth.signInWithPassword({email:val("adminEmail"),password:$("adminPassword").value});if(error){setStatus("adminStatus",error.message,"error");return;}await adminLoad();};
+$("refreshBtn").onclick=loadLeads;$("searchLeads").oninput=renderLeads;$("filterStatus").onchange=renderLeads;
+$("logoutBtn").onclick=async()=>{await db.auth.signOut();$("adminApp").classList.add("hide");$("adminLogin").classList.remove("hide");};
+$("leadRows").addEventListener("click",async e=>{const id=e.target.dataset.save;if(!id)return;const status=document.querySelector('[data-status="'+id+'"]').value;const {error}=await db.from("ns_recruitment_leads").update({status,updated_at:new Date().toISOString(),...(status==="Opted out"?{opted_out_at:new Date().toISOString()}: {})}).eq("id",id);if(error){setStatus("crmStatus",error.message,"error");return;}await loadLeads();});
+$("exportBtn").onclick=()=>{const cols=["lead_code","created_at","full_name","age","mobile_number","whatsapp_number","email","province","district","education_level","qualification","institution_name","preferred_country","preferred_intake","annual_budget_npr","preferred_contact_channel","marketing_consent","consent_at","status"];const csv=[cols.join(","),...leadCache.map(r=>cols.map(c=>'"'+String(r[c]??"").replace(/"/g,'""')+'"').join(","))].join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));a.download="JAWAAF-consented-student-leads.csv";a.click();URL.revokeObjectURL(a.href);};
+if(db){db.auth.getSession().then(({data})=>{if(data.session)adminLoad();});}else{setStatus("adminStatus","Supabase configuration unavailable. Please check the public project configuration.","error");}
+</script></body></html>
