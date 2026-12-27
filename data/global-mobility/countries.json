@@ -213,17 +213,12 @@
     },
     "region": "Global",
     "summary": {
-      "en": "Country records will be added only after the responsible national immigration authority or embassy source is identified and reviewed.",
-      "ne": "सम्बन्धित देशको immigration authority वा embassy को आधिकारिक स्रोत पहिचान र समीक्षा भएपछि मात्र नयाँ देश थपिनेछ।"
+      "en": "Coverage expansion queue. Each country will be added only after its responsible national immigration authority or embassy source is identified and reviewed.",
+      "ne": "थप देश समावेश गर्ने सूची। सम्बन्धित देशको सरकारी immigration authority वा embassy स्रोत पहिचान र समीक्षा भएपछि मात्र विवरण थपिनेछ।"
     },
     "categories": [
       "country-specific"
     ],
-    "sources": [
-      {
-        "label": "Use the destination country's official immigration authority or embassy",
-        "url": "https://www.mea.gov.in/indian-missions-abroad.htm"
-      }
-    ]
+    "sources": []
   }
 ]
