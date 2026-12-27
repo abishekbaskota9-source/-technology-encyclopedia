@@ -50,7 +50,8 @@ async function loadDirectory(){
     const presentation=await response.json();
     const byCode=new Map(presentation.map(c=>[c.code,c]));
     data=(dbRows||[]).map(row=>{
-      const base=byCode.get(row.code)||{};
+      const metadataCode=row.code==="EUROPE"?"EU":row.code==="OTHER"?"OT":row.code;
+      const base=byCode.get(metadataCode)||{};
       const categories=base.categories||[
         ...(row.study_destination?["study"]:[]),
         ...(row.employment_destination?["work"]:[])
