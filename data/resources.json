@@ -1106,5 +1106,141 @@
     ],
     "verificationNotes": "Manually reviewed the NIST CSRC final publication record, NIST publication page and official NIST-hosted PDF. The sources identify SP 1339 as a final June 17, 2026 publication and explicitly recommend integrating backups with change management, identifying critical OT assets and configurations, defining backup frequency and storage, protecting integrity, and testing restoration. This is a concise quick-start guide, not a complete OT backup standard or a substitute for site-specific safety and recovery engineering.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-001",
+    "name": "FIX Protocol — Financial Information eXchange",
+    "department": "trading",
+    "subcategory": "Electronic trading standards, order routing, market data and trade lifecycle messaging",
+    "type": "Open, technology-neutral financial-market messaging standard",
+    "url": "https://fixtrading.org/standards/fix-protocol/",
+    "docs": "https://fixtrading.org/standards/fix-protocol/",
+    "description": "The FIX Protocol is an industry-developed, technology-neutral messaging standard for exchanging structured trading information across financial institutions and market participants. Its specifications define message fields, components, workflows and business semantics for pre-trade, trade and post-trade activities.",
+    "uses": "Connect trading counterparties and venues; represent and transmit orders and executions; exchange market data and quoting information; support RFQs, allocations, confirmations, settlement instructions, reporting and related trade-processing workflows.",
+    "audience": "Broker-dealers, exchanges, asset managers, banks, trading-platform developers, market-infrastructure engineers, integration teams and financial-technology vendors",
+    "industry": "Capital markets, securities trading, foreign exchange, derivatives, digital-asset markets and post-trade infrastructure",
+    "organizationType": "Independent non-profit financial-market standards body",
+    "access": "Public overview and technical standards information; specific specification materials and member resources may have their own access terms",
+    "pricing": "Not stated as a product price in the reviewed official standard page; membership and any implementation/vendor costs are separate.",
+    "evidence": [
+      "https://fixtrading.org/standards/fix-protocol/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "FIX",
+      "Financial Information eXchange",
+      "electronic trading",
+      "order routing",
+      "market data",
+      "trade processing",
+      "capital markets",
+      "messaging standard"
+    ],
+    "verificationNotes": "Manually reviewed the FIX Trading Community's official FIX Protocol standard page. It identifies the organization as an independent non-profit standards body and describes FIX standards as open, technology-neutral specifications spanning pre-trade, execution, clearing, settlement and reporting. The page explains that the protocol defines business-message structure and workflows rather than a particular network transport. No claims about a broker's support, free implementation, or venue access are implied.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-002",
+    "name": "Interactive Brokers Trader Workstation (TWS) API",
+    "department": "trading",
+    "subcategory": "Broker APIs, automated order execution, market data and trading-system integration",
+    "type": "Broker-provided trading API and developer interface",
+    "url": "https://www.interactivebrokers.com/campus/ibkr-api-page/twsapi-doc/",
+    "docs": "https://www.interactivebrokers.com/docs",
+    "description": "Interactive Brokers' TWS API is a TCP-socket-based interface for integrating software with Trader Workstation or IB Gateway. The official documentation describes API access to trading-platform functionality, order types and market data, with client libraries for several programming languages.",
+    "uses": "Build custom trading interfaces; submit and manage orders through supported TWS functionality; consume market data and portfolio updates; connect Python, Java, C++, C# and other supported applications to Trader Workstation or IB Gateway.",
+    "audience": "Retail and professional traders, financial advisors, quantitative developers, brokerage integration teams and third-party trading-platform developers",
+    "industry": "Brokerage, capital markets, financial software and trading infrastructure",
+    "organizationType": "Brokerage and financial-services technology provider",
+    "access": "Official developer documentation is publicly accessible; account eligibility, market-data subscriptions, permissions and API use are subject to IBKR terms and configuration",
+    "pricing": "Not stated as a standalone API price in the reviewed official API documentation; brokerage commissions, market-data subscriptions and other account charges may apply separately.",
+    "evidence": [
+      "https://www.interactivebrokers.com/docs",
+      "https://www.interactivebrokers.com/campus/ibkr-api-page/twsapi-doc/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "Interactive Brokers",
+      "TWS API",
+      "IB Gateway",
+      "broker API",
+      "automated trading",
+      "market data",
+      "Python",
+      "Java",
+      "C++",
+      "C#"
+    ],
+    "verificationNotes": "Manually reviewed Interactive Brokers' official API documentation index. It states that TWS API uses a TCP socket, integrates with Trader Workstation or IB Gateway, is available for Python, Java, C++, C# and VB.NET (with platform qualifications), and is intended for retail/professional traders, financial advisors and third-party platform developers. Access and data permissions depend on the user's IBKR account and market-data subscriptions; no universal availability or price is asserted.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-003",
+    "name": "Nasdaq OUCH — Native Order Entry Protocol",
+    "department": "trading",
+    "subcategory": "Exchange connectivity, low-latency order entry and execution messaging",
+    "type": "Exchange-specific electronic trading protocol",
+    "url": "https://www.nasdaqtrader.com/Trader.aspx?id=OUCH",
+    "docs": "https://www.nasdaqtrader.com/Trader.aspx?id=OUCH",
+    "description": "Nasdaq describes OUCH as its low-level native protocol for connecting to Nasdaq and as a simple protocol through which participants enter, replace and cancel orders and receive executions.",
+    "uses": "Connect eligible market participants' trading systems to supported Nasdaq markets for order entry, order replacement, cancellation and execution/status message handling.",
+    "audience": "Exchange members, broker-dealers, electronic-trading engineers, low-latency systems developers, market-connectivity teams and trading-platform vendors",
+    "industry": "Equities and exchange-traded securities markets",
+    "organizationType": "Stock exchange and market-technology operator",
+    "access": "Official protocol information is publicly described; production connectivity is subject to Nasdaq participant requirements, technical specifications, testing and exchange onboarding",
+    "pricing": "Not stated on the reviewed official protocol overview; connectivity, membership, certification and market-access charges must be checked separately.",
+    "evidence": [
+      "https://www.nasdaqtrader.com/Trader.aspx?id=OUCH",
+      "https://www.nasdaqtrader.com/content/ProductsServices/Trading/Protocols_quickref.pdf"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "Nasdaq",
+      "OUCH",
+      "native order entry",
+      "exchange connectivity",
+      "order management",
+      "execution reports",
+      "low latency"
+    ],
+    "verificationNotes": "Manually reviewed Nasdaq Trader's official OUCH page and official protocol quick-reference PDF. Nasdaq explicitly describes OUCH as a native low-level connection protocol and documents order entry, replace, cancel and execution handling. This is an exchange-specific interface, not a universal broker API; production access and supported markets are subject to Nasdaq's current technical and participant requirements.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "trading-004",
+    "name": "CME Globex iLink — Electronic Order Routing Interface",
+    "department": "trading",
+    "subcategory": "Derivatives exchange connectivity, order routing and certification",
+    "type": "Exchange electronic order-routing interface",
+    "url": "https://www.cmegroup.com/solutions/market-access/globex/develop-to-globex.html",
+    "docs": "https://www.cmegroup.com/solutions/market-access/globex/develop-to-globex.html",
+    "description": "CME Group identifies iLink as the Globex order-routing interface for CME Group listed derivatives, EBS Market and BrokerTec markets. It is built on the FIX protocol and offers Convenience Gateway and Market Segment Gateway access models.",
+    "uses": "Develop trading applications that route orders to supported Globex market segments; integrate with CME Group electronic markets; implement gateway connectivity and complete required application certification before production access.",
+    "audience": "Futures and derivatives brokers, clearing firms, exchange members, electronic-trading developers, market-connectivity engineers and institutional trading-platform teams",
+    "industry": "Listed derivatives, futures, fixed income and foreign-exchange electronic markets",
+    "organizationType": "Derivatives exchange and electronic-market infrastructure operator",
+    "access": "Official development and certification information is public; production access requires CME Group onboarding and application certification",
+    "pricing": "No general iLink API price stated on the reviewed official page; market access, connectivity, certification and related service fees may be separate.",
+    "evidence": [
+      "https://www.cmegroup.com/solutions/market-access/globex/develop-to-globex.html"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-27",
+    "tags": [
+      "CME Group",
+      "Globex",
+      "iLink",
+      "FIX",
+      "order routing",
+      "derivatives",
+      "futures",
+      "exchange connectivity",
+      "certification"
+    ],
+    "verificationNotes": "Manually reviewed CME Group's official Develop to Globex page. It identifies iLink as the order-routing interface for CME-listed derivatives, EBS Market and BrokerTec, describes its FIX basis and two gateway models, and states that applications must complete certification before production access. The record does not imply that access is open to all retail users or that connectivity is free.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
