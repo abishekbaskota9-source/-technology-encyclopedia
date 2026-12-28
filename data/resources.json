@@ -1374,5 +1374,76 @@
     ],
     "verificationNotes": "Manually reviewed the APA's official course page, dated May 2025. The page explicitly describes cognitive and motivational processes, interpersonal influence and group dynamics in decision-making. This is foundational psychology education, not a trading-specific course; its inclusion supports the general psychology foundations of the Trading Psychology category.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-755",
+    "name": "OpenTelemetry Semantic Conventions",
+    "department": "industry",
+    "subcategory": "Software engineering, observability, distributed tracing, metrics and logs",
+    "type": "Open-source observability semantic specification",
+    "url": "https://opentelemetry.io/docs/specs/semconv/",
+    "docs": "https://opentelemetry.io/docs/specs/otel/semantic-conventions/",
+    "description": "OpenTelemetry specification family defining standardized semantic attributes and conventions for commonly observed application concepts, protocols and operations, including cloud, database, HTTP, messaging, network, hardware, runtime and system telemetry.",
+    "uses": "Standardize attribute names, meanings and values across instrumentation libraries and services; improve correlation and interpretation of traces, metrics, logs and resource data across applications and observability systems.",
+    "audience": "Software engineers, SREs, platform engineers, observability vendors, instrumentation-library maintainers and cloud infrastructure teams",
+    "industry": "Software development, cloud computing, enterprise IT and observability",
+    "organizationType": "Open-source observability specification maintained by the OpenTelemetry project",
+    "access": "Public specification and registry documentation",
+    "pricing": "No specification price stated on the official documentation; commercial observability platforms and hosted telemetry services are separate offerings.",
+    "evidence": [
+      "https://opentelemetry.io/docs/specs/semconv/",
+      "https://opentelemetry.io/docs/specs/otel/semantic-conventions/",
+      "https://github.com/open-telemetry/semantic-conventions"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-28",
+    "tags": [
+      "OpenTelemetry",
+      "semantic conventions",
+      "observability",
+      "distributed tracing",
+      "metrics",
+      "logs",
+      "software engineering",
+      "cloud"
+    ],
+    "verificationNotes": "Manually reviewed the official OpenTelemetry semantic-conventions 1.46.0 index and the core specification page. The official registry enumerates conventions for cloud providers, databases, HTTP, messaging, networking, hardware, runtimes and system telemetry; the core specification defines conventions as common keys and values for concepts, protocols and operations. Registry content has mixed maturity/status; implementers must check the status and stability of each convention before relying on it.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-756",
+    "name": "Apache Kafka — Distributed Event Streaming Platform",
+    "department": "industry",
+    "subcategory": "Distributed systems, event streaming, messaging, data integration and stream processing",
+    "type": "Open-source distributed event-streaming platform and software project",
+    "url": "https://kafka.apache.org/",
+    "docs": "https://kafka.apache.org/documentation/",
+    "description": "Apache Kafka is a distributed event-streaming platform that enables applications to publish and subscribe to event streams, store them durably and process them in real time or retrospectively.",
+    "uses": "Build event-driven services and microservices; move data between systems; stream payment and financial events; process fleet, logistics and IoT sensor events; integrate databases and applications with Kafka Connect; transform streams with Kafka Streams.",
+    "audience": "Backend and data engineers, distributed-systems architects, platform teams, data-platform operators and application developers",
+    "industry": "Software infrastructure, financial services, logistics, manufacturing, retail, healthcare and cloud computing",
+    "organizationType": "Apache Software Foundation open-source software project",
+    "access": "Public source code, project documentation and community-maintained client ecosystem",
+    "pricing": "The Apache Kafka project documentation does not state a software purchase price; infrastructure, operations and third-party managed services may have separate costs.",
+    "evidence": [
+      "https://kafka.apache.org/",
+      "https://kafka.apache.org/intro/",
+      "https://kafka.apache.org/documentation/",
+      "https://github.com/apache/kafka"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-28",
+    "tags": [
+      "Apache Kafka",
+      "event streaming",
+      "distributed systems",
+      "message broker",
+      "Kafka Connect",
+      "Kafka Streams",
+      "data pipelines",
+      "microservices"
+    ],
+    "verificationNotes": "Manually reviewed Apache Kafka's official introduction and documentation index. The official introduction defines event streaming and Kafka's publish/subscribe, durable storage and stream-processing capabilities; it documents brokers, producers, consumers, topics, partitions, replication, Kafka Connect and Kafka Streams, and gives concrete use cases spanning payments, logistics, IoT, retail and patient monitoring. Deployment topology, delivery guarantees and operational behavior depend on configuration and application design.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
