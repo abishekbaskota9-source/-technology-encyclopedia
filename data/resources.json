@@ -1445,5 +1445,109 @@
     ],
     "verificationNotes": "Manually reviewed Apache Kafka's official introduction and documentation index. The official introduction defines event streaming and Kafka's publish/subscribe, durable storage and stream-processing capabilities; it documents brokers, producers, consumers, topics, partitions, replication, Kafka Connect and Kafka Streams, and gives concrete use cases spanning payments, logistics, IoT, retail and patient monitoring. Deployment topology, delivery guarantees and operational behavior depend on configuration and application design.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "csit-001",
+    "name": "Kubernetes",
+    "department": "csit",
+    "subcategory": "Container orchestration, cluster management and cloud-native infrastructure",
+    "type": "Open-source container orchestration platform",
+    "url": "https://kubernetes.io/",
+    "docs": "https://kubernetes.io/docs/concepts/overview/",
+    "description": "Kubernetes is a portable, extensible, open-source platform for managing containerized workloads and services through declarative configuration and automation.",
+    "uses": "Deploy and manage containerized applications; maintain desired workload state; perform service discovery and load balancing; orchestrate storage; manage rollouts and rollbacks; schedule workloads and scale applications.",
+    "audience": "Platform engineers, DevOps and SRE teams, cloud architects, software developers and cluster administrators",
+    "industry": "Cloud computing, software infrastructure and enterprise IT",
+    "organizationType": "Open-source project hosted by the Cloud Native Computing Foundation",
+    "access": "Public documentation and open-source project; infrastructure and managed-service costs depend on the chosen environment",
+    "evidence": [
+      "https://kubernetes.io/docs/concepts/overview/",
+      "https://kubernetes.io/docs/concepts/architecture/",
+      "https://kubernetes.io/docs/concepts/workloads/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-28",
+    "tags": [
+      "Kubernetes",
+      "containers",
+      "orchestration",
+      "cloud native",
+      "cluster",
+      "DevOps",
+      "SRE",
+      "workloads"
+    ],
+    "verificationNotes": "Manually reviewed official Kubernetes documentation. The overview defines Kubernetes as a portable, extensible, open-source platform for containerized workloads and services and documents declarative configuration, automation, scaling, failover, service discovery, load balancing, storage orchestration, rollouts/rollbacks and self-healing. The architecture page documents control-plane and worker-node components; the workloads page defines Pods and workload controllers. No claim is made that Kubernetes itself supplies CI/CD, a database, or an all-inclusive PaaS.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "csit-002",
+    "name": "Python Programming Language",
+    "department": "csit",
+    "subcategory": "Programming languages, scripting, application development and language runtime",
+    "type": "General-purpose programming language and reference implementation",
+    "url": "https://www.python.org/",
+    "docs": "https://docs.python.org/3/",
+    "description": "Python is a high-level programming language with dynamic typing and high-level data structures, supported by an interpreter, a standard library and documented language and C-extension interfaces.",
+    "uses": "Develop scripts and automation; build applications; process data; use standard-library modules; extend or embed the interpreter through supported C/C++ interfaces; integrate third-party packages.",
+    "audience": "Software developers, data engineers, researchers, educators, system administrators and C/C++ application developers",
+    "industry": "Software development, data engineering, scientific computing, education and automation",
+    "organizationType": "Open-source programming-language project stewarded by the Python Software Foundation and its community",
+    "access": "Official interpreter and documentation are publicly available; the official tutorial states that the interpreter and standard library are freely available in source or binary form",
+    "evidence": [
+      "https://docs.python.org/3/",
+      "https://docs.python.org/3/tutorial/",
+      "https://docs.python.org/3/library/",
+      "https://www.python.org/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-28",
+    "tags": [
+      "Python",
+      "programming language",
+      "scripting",
+      "automation",
+      "standard library",
+      "C API",
+      "software development"
+    ],
+    "verificationNotes": "Manually reviewed the official Python documentation index, tutorial and standard-library reference. The tutorial explicitly describes Python as powerful, with high-level data structures, object-oriented programming, dynamic typing and interpreted execution, and notes suitability for scripting and rapid application development. The official documentation index exposes the language reference, built-ins, library reference, setup and C API documentation. Access wording is limited to the official tutorial's statement about interpreter and standard-library availability; no third-party package pricing is implied.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "csit-003",
+    "name": "PostgreSQL",
+    "department": "csit",
+    "subcategory": "Relational database management, SQL, transactions, replication and data integrity",
+    "type": "Open-source object-relational database management system",
+    "url": "https://www.postgresql.org/",
+    "docs": "https://www.postgresql.org/docs/current/",
+    "description": "PostgreSQL is an open-source object-relational database system that uses and extends SQL and provides capabilities for data integrity, concurrency, indexing, transactions, replication, security and extensibility.",
+    "uses": "Store and query relational application data; enforce constraints and referential integrity; execute transactional workloads; index and partition datasets; replicate data; recover to a point in time; implement row- and column-level access controls; extend functionality with procedural languages and extensions.",
+    "audience": "Database administrators, backend engineers, data engineers, application developers, architects and organizations operating transactional or analytical data systems",
+    "industry": "Enterprise software, cloud services, financial services, public services, research and data infrastructure",
+    "organizationType": "Open-source database project maintained by the PostgreSQL Global Development Group and community",
+    "access": "Official project describes PostgreSQL as free and open source; public documentation is available",
+    "evidence": [
+      "https://www.postgresql.org/about/",
+      "https://www.postgresql.org/docs/current/",
+      "https://www.postgresql.org/about/featurematrix/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-28",
+    "tags": [
+      "PostgreSQL",
+      "SQL",
+      "database",
+      "ACID",
+      "MVCC",
+      "replication",
+      "WAL",
+      "indexing",
+      "data integrity",
+      "open source"
+    ],
+    "verificationNotes": "Manually reviewed PostgreSQL's official About page and official documentation/feature-matrix entry points. The About page identifies PostgreSQL as an open-source object-relational database using and extending SQL and lists documented capabilities including constraints, indexes, transactions, MVCC, partitioning, write-ahead logging, synchronous/asynchronous/logical replication, point-in-time recovery, authentication, access control, row-level security and extensibility. No hosted-service pricing or performance guarantee is inferred.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
