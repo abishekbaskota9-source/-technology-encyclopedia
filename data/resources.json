@@ -1549,5 +1549,74 @@
     ],
     "verificationNotes": "Manually reviewed PostgreSQL's official About page and official documentation/feature-matrix entry points. The About page identifies PostgreSQL as an open-source object-relational database using and extending SQL and lists documented capabilities including constraints, indexes, transactions, MVCC, partitioning, write-ahead logging, synchronous/asynchronous/logical replication, point-in-time recovery, authentication, access control, row-level security and extensibility. No hosted-service pricing or performance guarantee is inferred.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-757",
+    "name": "Prometheus",
+    "department": "industry",
+    "subcategory": "Infrastructure monitoring, metrics collection, time-series databases and alerting",
+    "type": "Open-source systems monitoring and alerting toolkit",
+    "url": "https://prometheus.io/",
+    "docs": "https://prometheus.io/docs/introduction/overview/",
+    "description": "Prometheus is an open-source monitoring and alerting toolkit that collects and stores numeric measurements as timestamped time series with optional key-value labels.",
+    "uses": "Scrape metrics from instrumented services over HTTP; query and aggregate time-series data with PromQL; discover monitoring targets; define recording and alerting rules; expose operational metrics for infrastructure and service monitoring.",
+    "audience": "Site reliability engineers, DevOps teams, platform engineers, software developers and infrastructure operators",
+    "industry": "Cloud infrastructure, software operations, telecommunications and enterprise IT",
+    "organizationType": "Open-source monitoring project hosted by the Cloud Native Computing Foundation",
+    "access": "Official project documentation and open-source project information are publicly accessible.",
+    "evidence": [
+      "https://prometheus.io/docs/introduction/overview/",
+      "https://prometheus.io/docs/introduction/first_steps/",
+      "https://prometheus.io/docs/concepts/data_model/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-29",
+    "tags": [
+      "Prometheus",
+      "monitoring",
+      "metrics",
+      "time series",
+      "PromQL",
+      "alerting",
+      "observability",
+      "infrastructure"
+    ],
+    "verificationNotes": "Manually reviewed the official Prometheus overview, first-steps guide and data-model documentation. The overview documents labeled time-series storage, PromQL, HTTP pull collection, service discovery, exporters, Alertmanager and alert/recording rules. The first-steps guide describes scraping metrics endpoints from monitored targets. The data-model page defines time series using metric names and labeled dimensions. The official overview cautions that Prometheus is not appropriate as a 100%-accurate per-request billing system; no such billing use is claimed.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-758",
+    "name": "Grafana",
+    "department": "industry",
+    "subcategory": "Observability dashboards, telemetry visualization, data-source integration and alerting",
+    "type": "Open-source observability and data-visualization software",
+    "url": "https://grafana.com/",
+    "docs": "https://grafana.com/docs/grafana/latest/introduction/",
+    "description": "Grafana is software for querying, visualizing, alerting on and exploring metrics, logs and traces stored in connected data sources; its dashboards organize visualizations into panels.",
+    "uses": "Build operational dashboards; query and explore telemetry; compare metrics, logs and traces; configure alert rules and notification channels; connect SQL, time-series and other supported data sources through plugins; investigate application and infrastructure behavior.",
+    "audience": "SREs, DevOps engineers, platform teams, data engineers, developers, IT administrators and operations leaders",
+    "industry": "Cloud computing, enterprise IT, software operations, telecommunications and data infrastructure",
+    "organizationType": "Open-source observability software project and commercial software vendor ecosystem maintained by Grafana Labs",
+    "access": "Grafana documentation distinguishes Grafana OSS, a self-managed open-source edition, from Grafana Enterprise and Grafana Cloud. The reviewed documentation states Grafana OSS can be self-hosted at no software charge; commercial offerings are separate.",
+    "evidence": [
+      "https://grafana.com/docs/grafana/latest/introduction/",
+      "https://grafana.com/docs/grafana/latest/visualizations/",
+      "https://grafana.com/docs/grafana/latest/visualizations/dashboards/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-29",
+    "tags": [
+      "Grafana",
+      "observability",
+      "dashboards",
+      "metrics",
+      "logs",
+      "traces",
+      "alerting",
+      "visualization",
+      "data sources"
+    ],
+    "verificationNotes": "Manually reviewed Grafana's official About documentation and visualization/dashboard documentation. The About page explicitly describes querying, visualizing, alerting on and exploring metrics, logs and traces, and documents data-source plugins and alert notifiers. The visualization guide defines dashboards and panels and describes querying and transforming data. The official FAQ distinguishes Grafana OSS from Enterprise and Cloud; the record does not conflate OSS access with paid hosted or enterprise offerings.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
