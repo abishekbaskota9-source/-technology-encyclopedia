@@ -1618,5 +1618,41 @@
     ],
     "verificationNotes": "Manually reviewed Grafana's official About documentation and visualization/dashboard documentation. The About page explicitly describes querying, visualizing, alerting on and exploring metrics, logs and traces, and documents data-source plugins and alert notifiers. The visualization guide defines dashboards and panels and describes querying and transforming data. The official FAQ distinguishes Grafana OSS from Enterprise and Cloud; the record does not conflate OSS access with paid hosted or enterprise offerings.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-759",
+    "name": "OpenTelemetry — Vendor-Neutral Observability Framework",
+    "department": "industry",
+    "subcategory": "Cloud observability, telemetry instrumentation and distributed systems monitoring",
+    "type": "Open-source observability framework and technical specification ecosystem",
+    "url": "https://opentelemetry.io/",
+    "docs": "https://opentelemetry.io/docs/what-is-opentelemetry/",
+    "description": "OpenTelemetry is a vendor-neutral, open-source observability framework and toolkit for instrumenting software and infrastructure to generate, collect and export telemetry including traces, metrics and logs. It defines APIs, SDKs, semantic conventions and a Collector; it is not itself an observability storage or visualization backend.",
+    "uses": "Instrument applications and services; generate and correlate traces, metrics and logs; collect, process and export telemetry through the OpenTelemetry Collector; standardize telemetry across languages and infrastructure; connect instrumented systems to separate observability backends.",
+    "audience": "Application developers, platform engineers, SRE teams, cloud architects, observability engineers and software vendors",
+    "industry": "Cloud computing, enterprise software, developer infrastructure and distributed systems",
+    "organizationType": "Open-source community project under the Cloud Native Computing Foundation",
+    "access": "Public documentation and open-source project materials",
+    "evidence": [
+      "https://opentelemetry.io/docs/what-is-opentelemetry/",
+      "https://opentelemetry.io/docs/concepts/components/",
+      "https://opentelemetry.io/docs/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-30",
+    "tags": [
+      "OpenTelemetry",
+      "observability",
+      "telemetry",
+      "traces",
+      "metrics",
+      "logs",
+      "OTLP",
+      "Collector",
+      "cloud native",
+      "distributed systems"
+    ],
+    "verificationNotes": "Manually reviewed the official OpenTelemetry explanation, components documentation and documentation index. The primary pages explicitly define the framework's generation, collection and export of traces, metrics and logs; identify APIs, SDKs, semantic conventions and Collector components; and distinguish OpenTelemetry from an observability backend. No product pricing or commercial service price is asserted.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
