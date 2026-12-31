@@ -1654,5 +1654,108 @@
     ],
     "verificationNotes": "Manually reviewed the official OpenTelemetry explanation, components documentation and documentation index. The primary pages explicitly define the framework's generation, collection and export of traces, metrics and logs; identify APIs, SDKs, semantic conventions and Collector components; and distinguish OpenTelemetry from an observability backend. No product pricing or commercial service price is asserted.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "csit-004",
+    "name": "Zephyr Project — Real-Time Operating System",
+    "department": "csit",
+    "subcategory": "Embedded systems, real-time operating systems and device-driver frameworks",
+    "type": "Open-source real-time operating system and embedded development project",
+    "url": "https://www.zephyrproject.org/",
+    "docs": "https://docs.zephyrproject.org/latest/index.html",
+    "description": "Zephyr is an open-source RTOS project with a configurable kernel, application-development APIs, device-driver model, devicetree-based hardware description and board/SoC porting documentation for embedded products.",
+    "uses": "Build firmware for embedded sensor hubs, wearables, wireless IoT gateways and other microcontroller-based devices; use kernel threads, scheduling, synchronization, message queues, device drivers and hardware-specific board support.",
+    "audience": "Embedded firmware engineers, IoT developers, device manufacturers, hardware bring-up teams and RTOS researchers",
+    "industry": "Embedded systems, electronics, IoT, industrial devices and connected products",
+    "organizationType": "Open-source project hosted by the Linux Foundation",
+    "access": "Public project documentation and source code",
+    "evidence": [
+      "https://docs.zephyrproject.org/latest/index.html",
+      "https://docs.zephyrproject.org/latest/kernel/services/",
+      "https://docs.zephyrproject.org/latest/kernel/drivers/index.html"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-31",
+    "tags": [
+      "Zephyr",
+      "RTOS",
+      "embedded",
+      "firmware",
+      "device drivers",
+      "devicetree",
+      "IoT",
+      "kernel"
+    ],
+    "verificationNotes": "Manually reviewed the official Zephyr documentation index, kernel services page and device-driver model page. The docs describe kernel scheduling/synchronization and data-passing services, example embedded and wearable use cases, generic UART/SPI/I2C driver APIs, device initialization and board-dependent driver availability. No blanket claim is made that every driver works on every board; the official docs explicitly say availability depends on the board and driver.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "csit-005",
+    "name": "NVIDIA CUDA — GPU Parallel Computing Platform",
+    "department": "csit",
+    "subcategory": "GPU programming, parallel computing and accelerated application development",
+    "type": "GPU computing platform and programming model",
+    "url": "https://developer.nvidia.com/cuda-zone",
+    "docs": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+    "description": "CUDA is NVIDIA's parallel computing platform and programming model for accelerating compute-intensive applications on GPUs. Its official programming guide documents GPU execution concepts and programming in C++ and Python, as well as advanced multi-GPU and memory features.",
+    "uses": "Develop GPU kernels and accelerate deep learning, scientific computing and high-performance computing workloads; use host/device execution, CUDA APIs, memory management, CUDA graphs and multi-GPU programming where supported.",
+    "audience": "GPU software developers, HPC engineers, scientific researchers, AI infrastructure teams and performance engineers",
+    "industry": "GPU computing, software development, artificial intelligence infrastructure and scientific computing",
+    "organizationType": "Technology platform developed by NVIDIA",
+    "access": "Public official programming documentation; actual execution requires compatible NVIDIA hardware and software components",
+    "evidence": [
+      "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+      "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html",
+      "https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/intro-to-cuda-cpp.html"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-31",
+    "tags": [
+      "CUDA",
+      "GPU",
+      "parallel computing",
+      "HPC",
+      "GPU kernels",
+      "C++",
+      "Python",
+      "accelerated computing"
+    ],
+    "verificationNotes": "Manually reviewed NVIDIA's official CUDA Programming Guide and its programming-model and CUDA C++ chapters. NVIDIA describes CUDA as a GPU parallel-computing platform/programming model and explicitly documents deep learning, scientific computing and HPC applications; the guide covers C++ and Python GPU programming, host/device execution, CUDA APIs and multi-GPU features. Hardware compatibility and feature availability depend on the GPU and software versions; no universal device support is claimed.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "industry-760",
+    "name": "Modbus — Industrial Application-Layer Messaging Protocol",
+    "department": "industry",
+    "subcategory": "Industrial communications, PLC/SCADA integration and field-device data exchange",
+    "type": "Industrial application-layer communication protocol and specification family",
+    "url": "https://www.modbus.org/modbus-specifications",
+    "docs": "https://www.modbus.org/docs/Modbus_Application_Protocol_V1_1b3.pdf",
+    "description": "Modbus is an application-layer request/reply messaging protocol for client-server communication between industrial devices over supported serial and TCP/IP network mappings. The application protocol defines transaction function codes and protocol data units.",
+    "uses": "Read and write discrete inputs, coils and register data between PLCs, HMIs, drives, sensors, gateways and other control devices; integrate serial and Ethernet/TCP networks using compatible client/server implementations.",
+    "audience": "Industrial automation engineers, PLC and SCADA developers, control-system integrators, device manufacturers and OT network engineers",
+    "industry": "Industrial automation, manufacturing, energy, building systems, transport and infrastructure",
+    "organizationType": "Protocol steward and industry association",
+    "access": "Protocol specifications and implementation guides are published by the Modbus Organization subject to its stated document licence terms",
+    "evidence": [
+      "https://www.modbus.org/modbus-specifications",
+      "https://www.modbus.org/docs/Modbus_Application_Protocol_V1_1b3.pdf",
+      "https://www.modbus.org/introduction-to-modbus",
+      "https://www.modbus.org/faq"
+    ],
+    "status": "Verified",
+    "lastChecked": "2026-12-31",
+    "tags": [
+      "Modbus",
+      "Modbus TCP",
+      "PLC",
+      "SCADA",
+      "industrial protocol",
+      "serial communications",
+      "registers",
+      "OT"
+    ],
+    "verificationNotes": "Manually reviewed the Modbus Organization's specification index, Application Protocol V1.1b3, introduction and FAQ. The protocol specification defines application-layer client/server request/reply transactions and function codes; the introduction documents process-data exchange; the FAQ identifies monitoring/programming devices, sensors/instruments, PC/HMI field monitoring and RTU applications. The Organization marks the 1996 serial-line document as legacy-only; this record does not recommend that obsolete document for new implementations. Access is described subject to the Organization's published licence terms.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
