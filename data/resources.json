@@ -1757,5 +1757,72 @@
     ],
     "verificationNotes": "Manually reviewed the Modbus Organization's specification index, Application Protocol V1.1b3, introduction and FAQ. The protocol specification defines application-layer client/server request/reply transactions and function codes; the introduction documents process-data exchange; the FAQ identifies monitoring/programming devices, sensors/instruments, PC/HMI field monitoring and RTU applications. The Organization marks the 1996 serial-line document as legacy-only; this record does not recommend that obsolete document for new implementations. Access is described subject to the Organization's published licence terms.",
     "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "csit-006",
+    "name": "Arduino UNO R3 — ATmega328P Microcontroller Board",
+    "department": "csit",
+    "subcategory": "Embedded systems, microcontroller hardware and physical computing",
+    "type": "Microcontroller development board",
+    "url": "https://docs.arduino.cc/hardware/uno-rev3",
+    "docs": "https://docs.arduino.cc/learn/starting-guide/getting-started-arduino",
+    "description": "Arduino UNO R3 is a microcontroller development board based on the ATmega328P, with digital I/O, analog inputs, USB connectivity, a power jack, ICSP header and reset button.",
+    "uses": "Prototype sensor and actuator interfaces; read digital and analog signals; control LEDs, motors and peripherals; teach embedded programming and circuit fundamentals.",
+    "audience": "Embedded developers, electronics students, educators, makers, prototyping teams and robotics learners",
+    "industry": "Electronics, embedded systems, education, prototyping and robotics",
+    "organizationType": "Electronics hardware and software platform provider",
+    "access": "Public hardware documentation, datasheet, pinout and schematic links",
+    "evidence": [
+      "https://docs.arduino.cc/hardware/uno-rev3",
+      "https://docs.arduino.cc/learn/starting-guide/getting-started-arduino",
+      "https://docs.arduino.cc/programming/"
+    ],
+    "status": "Verified",
+    "lastChecked": "2027-01-01",
+    "tags": [
+      "Arduino UNO R3",
+      "ATmega328P",
+      "microcontroller",
+      "embedded systems",
+      "GPIO",
+      "analog input",
+      "PWM",
+      "electronics"
+    ],
+    "verificationNotes": "Manually reviewed Arduino's official UNO R3 hardware page and official Getting Started and Programming documentation. The hardware page identifies the ATmega328P and specifies 14 digital I/O pins (six PWM-capable), six analog inputs, 16 MHz resonator, USB connection, power jack, ICSP header and reset button. No regional price or Nepal availability is asserted.",
+    "verificationLevel": "Manual primary-source review"
+  },
+  {
+    "id": "ai-341",
+    "name": "OpenCV — Open Source Computer Vision Library",
+    "department": "ai",
+    "subcategory": "Computer vision, image processing, video analysis and machine learning",
+    "type": "Open-source software library",
+    "url": "https://opencv.org/",
+    "docs": "https://docs.opencv.org/5.x/",
+    "description": "OpenCV is an open-source computer vision and machine learning software library providing algorithms and modules for image processing, video analysis, object detection, camera calibration and related vision tasks.",
+    "uses": "Build image-processing pipelines; detect and recognize objects; analyze video; track motion; calibrate cameras; support computer-vision and machine-learning applications.",
+    "audience": "Computer-vision engineers, robotics developers, researchers, software developers, educators and machine-learning teams",
+    "industry": "Artificial intelligence, robotics, industrial inspection, healthcare research, transport and imaging software",
+    "organizationType": "Open-source software project",
+    "access": "Public documentation and source code",
+    "evidence": [
+      "https://opencv.org/",
+      "https://docs.opencv.org/5.x/",
+      "https://docs.opencv.org/ref/master/index.html"
+    ],
+    "status": "Verified",
+    "lastChecked": "2027-01-01",
+    "tags": [
+      "OpenCV",
+      "computer vision",
+      "image processing",
+      "video analysis",
+      "object detection",
+      "camera calibration",
+      "machine learning"
+    ],
+    "verificationNotes": "Manually reviewed the official OpenCV project and documentation. The official documentation identifies OpenCV as an open-source computer-vision and machine-learning library and documents core, image-processing, video I/O, video analysis, calibration, object-detection, DNN and ML modules. No unsupported performance, deployment or pricing claims are made.",
+    "verificationLevel": "Manual primary-source review"
   }
 ]
